@@ -1,8 +1,24 @@
 {
-  "next_slot_index": 0,
-  "last_post_at": "",
-  "posts_log": [],
+  "next_slot_index": 1,
+  "last_post_at": "2026-12-23T07:45:03.966807+00:00",
+  "posts_log": [
+    {
+      "slot": "normal_video",
+      "item": "Bản Tin Truyền Hình VTV: Tiềm Năng Bất Động Sản Trị Liệu Khoáng Nóng Lynn Times Onsen Retreat Nam Hà Nội",
+      "post_url": "https://www.facebook.com/1564472036745686/videos/2305396730410142",
+      "uploaded_at": "2026-12-23T07:45:03.966807+00:00"
+    }
+  ],
   "short_video_history": [],
-  "normal_video_history": [],
+  "normal_video_history": [
+    {
+      "id": "1cZ783iVcv-MG85uYznAE4rtWg5JwqylZ",
+      "name": "ban-tin-vtv.mp4",
+      "title": "Bản Tin Truyền Hình VTV: Tiềm Năng Bất Động Sản Trị Liệu Khoáng Nóng Lynn Times Onsen Retreat Nam Hà Nội",
+      "uploaded_at": "2026-12-23T07:45:03.966777+00:00",
+      "destination": "facebook_video",
+      "post_url": "https://www.facebook.com/1564472036745686/videos/2305396730410142"
+    }
+  ],
   "image_post_history": []
 }
