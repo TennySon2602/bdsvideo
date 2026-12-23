@@ -28,6 +28,9 @@ from config import (
     CATALOG_PATH,
     DEFAULT_HOTLINE_MODE,
     DOWNLOAD_DIR,
+    ENABLE_FIRST_COMMENT,
+    FIRST_COMMENT_DELAY_MAX_S,
+    FIRST_COMMENT_DELAY_MIN_S,
     HISTORY_PATH,
     MAX_IMAGE_DIMENSION,
     MAX_IMAGE_UPLOAD_MB,
@@ -37,6 +40,7 @@ from config import (
     SHORT_DEDUP_WINDOW,
 )
 from content_generator import (
+    generate_first_comment,
     generate_image_posts,
     generate_normal_video_content,
     load_knowledge_base,
@@ -51,6 +55,7 @@ from drive_catalog import build_catalog
 from facebook_uploader import (
     list_accessible_pages,
     load_meta_credentials,
+    post_facebook_comment,
     resolve_page_access_token,
     upload_facebook_photo_album,
     upload_facebook_reel,
@@ -299,6 +304,31 @@ def _finalize_post_state(
     save_history(history)
 
 
+def _maybe_post_first_comment(
+    object_id: str,
+    slot: str,
+    context_key: str,
+    history: dict[str, Any],
+    enable_comment: bool = ENABLE_FIRST_COMMENT,
+    skip_delay: bool = False,
+) -> dict[str, Any] | None:
+    if not enable_comment or not object_id:
+        return None
+    seed = len(history.get("posts_log", []))
+    comment_text = generate_first_comment(slot=slot, context_key=context_key, rotation_seed=seed)
+    if not skip_delay:
+        wait_s = random.randint(FIRST_COMMENT_DELAY_MIN_S, FIRST_COMMENT_DELAY_MAX_S)
+        print(f"[First Comment] Waiting {wait_s}s naturally before commenting on {object_id}...", flush=True)
+        time.sleep(wait_s)
+    try:
+        res = post_facebook_comment(object_id=object_id, message=comment_text)
+        print(f"[First Comment] Posted comment_id={res['comment_id']} on {object_id}", flush=True)
+        return {**res, "message": comment_text}
+    except Exception as exc:
+        print(f"[First Comment] Warning (post still succeeded): {exc}", flush=True)
+        return {"success": False, "error": str(exc), "object_id": object_id}
+
+
 def run_fb_short(
     catalog: dict[str, Any],
     hotline_mode: str,
@@ -306,6 +336,7 @@ def run_fb_short(
     caption: str = "",
     cleanup: bool = True,
     advance_rotation: bool = False,
+    enable_comment: bool = ENABLE_FIRST_COMMENT,
 ) -> dict[str, Any]:
     history = load_history()
     decision = select_next_short_video(
@@ -328,9 +359,16 @@ def run_fb_short(
         if cleanup and local_file.exists():
             local_file.unlink()
 
+    comment_res = _maybe_post_first_comment(
+        object_id=res.get("video_id", ""),
+        slot="short_video",
+        context_key=vid.get("script_key", ""),
+        history=history,
+        enable_comment=enable_comment,
+    )
     record_short_upload(vid, history, destination="facebook_reels", post_url=res["url"])
     _finalize_post_state(history, "short_video", vid["name"], res["url"], advance_rotation=advance_rotation)
-    result = {"slot": "short_video", "decision": decision, "publish_result": res}
+    result = {"slot": "short_video", "decision": decision, "publish_result": res, "first_comment": comment_res}
     print(json.dumps(result, ensure_ascii=False, indent=2), flush=True)
     return result
 
@@ -340,6 +378,7 @@ def run_fb_normal(
     index: int | None = None,
     cleanup: bool = True,
     advance_rotation: bool = False,
+    enable_comment: bool = ENABLE_FIRST_COMMENT,
 ) -> dict[str, Any]:
     kb = load_knowledge_base()
     history = load_history()
@@ -364,6 +403,13 @@ def run_fb_normal(
         if cleanup and local_file.exists():
             local_file.unlink()
 
+    comment_res = _maybe_post_first_comment(
+        object_id=res.get("video_id", ""),
+        slot="normal_video",
+        context_key=vid["name"],
+        history=history,
+        enable_comment=enable_comment,
+    )
     history.setdefault("normal_video_history", []).append(
         {
             "id": vid["id"],
@@ -372,10 +418,11 @@ def run_fb_normal(
             "uploaded_at": datetime.now(timezone.utc).isoformat(),
             "destination": "facebook_video",
             "post_url": res["url"],
+            "first_comment_id": (comment_res or {}).get("comment_id", ""),
         }
     )
     _finalize_post_state(history, "normal_video", content["title"], res["url"], advance_rotation=advance_rotation)
-    result = {"slot": "normal_video", "content": content, "publish_result": res}
+    result = {"slot": "normal_video", "content": content, "publish_result": res, "first_comment": comment_res}
     print(json.dumps(result, ensure_ascii=False, indent=2), flush=True)
     return result
 
@@ -386,6 +433,7 @@ def run_fb_images(
     max_photos: int = 5,
     cleanup: bool = True,
     advance_rotation: bool = False,
+    enable_comment: bool = ENABLE_FIRST_COMMENT,
 ) -> dict[str, Any]:
     kb = load_knowledge_base()
     history = load_history()
@@ -436,6 +484,13 @@ def run_fb_images(
                 if p.exists():
                     p.unlink()
 
+    comment_res = _maybe_post_first_comment(
+        object_id=res.get("post_id", ""),
+        slot="image_album",
+        context_key=match["topic_key"],
+        history=history,
+        enable_comment=enable_comment,
+    )
     history.setdefault("image_post_history", []).append(
         {
             "topic_key": match["topic_key"],
@@ -444,10 +499,17 @@ def run_fb_images(
             "uploaded_at": datetime.now(timezone.utc).isoformat(),
             "destination": "facebook_photo_album",
             "post_url": res["url"],
+            "first_comment_id": (comment_res or {}).get("comment_id", ""),
         }
     )
     _finalize_post_state(history, "image_album", match["topic_label"], res["url"], advance_rotation=advance_rotation)
-    result = {"slot": "image_album", "topic": match["topic_label"], "photo_count": len(optimized), "publish_result": res}
+    result = {
+        "slot": "image_album",
+        "topic": match["topic_label"],
+        "photo_count": len(optimized),
+        "publish_result": res,
+        "first_comment": comment_res,
+    }
     print(json.dumps(result, ensure_ascii=False, indent=2), flush=True)
     return result
 
@@ -460,6 +522,7 @@ def run_fb_auto(
     jitter_max_seconds: int = 0,
     force: bool = False,
     cleanup: bool = True,
+    enable_comment: bool = ENABLE_FIRST_COMMENT,
 ) -> dict[str, Any]:
     """Execute the strict alternating rotation: Video thường -> Short -> Ảnh."""
     history = load_history()
@@ -484,11 +547,15 @@ def run_fb_auto(
     print(f"[FB Auto Rotation] Executing slot: {slot} (next_slot_index={history.get('next_slot_index', 0)})", flush=True)
 
     if slot == "normal_video":
-        return run_fb_normal(catalog, cleanup=cleanup, advance_rotation=advance)
+        return run_fb_normal(catalog, cleanup=cleanup, advance_rotation=advance, enable_comment=enable_comment)
     if slot == "short_video":
-        return run_fb_short(catalog, hotline_mode=hotline_mode, cleanup=cleanup, advance_rotation=advance)
+        return run_fb_short(
+            catalog, hotline_mode=hotline_mode, cleanup=cleanup, advance_rotation=advance, enable_comment=enable_comment
+        )
     if slot == "image_album":
-        return run_fb_images(catalog, max_photos=max_photos, cleanup=cleanup, advance_rotation=advance)
+        return run_fb_images(
+            catalog, max_photos=max_photos, cleanup=cleanup, advance_rotation=advance, enable_comment=enable_comment
+        )
     raise ValueError(f"Unknown slot: {slot}")
 
 
@@ -505,6 +572,7 @@ def main() -> None:
             "fb-short",
             "fb-normal",
             "fb-images",
+            "fb-comment",
         ],
         default="dry-run",
     )
@@ -517,6 +585,8 @@ def main() -> None:
     parser.add_argument("--topic", default=None, help="Image topic key (default: least recently posted)")
     parser.add_argument("--max-photos", type=int, default=5, help="Max photos per Facebook album post")
     parser.add_argument("--jitter-max-seconds", type=int, default=0, help="Random anti-spam delay before posting")
+    parser.add_argument("--object-id", default=None, help="Facebook Video/Post ID for --mode fb-comment")
+    parser.add_argument("--no-first-comment", action="store_true", help="Skip auto first comment after posting")
     parser.add_argument("--force", action="store_true", help="Bypass anti-spam minimum interval guard (manual trigger)")
     parser.add_argument("--keep-downloads", action="store_true", help="Keep downloaded Drive files after upload")
     parser.add_argument("--commit-history", action="store_true", help="Persist upload into state/upload_history.json")
@@ -524,6 +594,22 @@ def main() -> None:
 
     if args.mode == "fb-check":
         run_fb_check()
+        return
+
+    if args.mode == "fb-comment":
+        if not args.object_id:
+            raise SystemExit("Please pass --object-id for --mode fb-comment")
+        history = load_history()
+        slot_name = args.slot if args.slot != "auto" else "normal_video"
+        res = _maybe_post_first_comment(
+            object_id=args.object_id,
+            slot=slot_name,
+            context_key=args.topic or "",
+            history=history,
+            enable_comment=True,
+            skip_delay=True,
+        )
+        print(json.dumps(res, ensure_ascii=False, indent=2))
         return
 
     if args.mode == "scan":
@@ -552,6 +638,8 @@ def main() -> None:
             print("Saved to", HISTORY_PATH)
         return
 
+    enable_comment = ENABLE_FIRST_COMMENT and not args.no_first_comment
+
     if args.mode == "fb-auto":
         run_fb_auto(
             catalog,
@@ -561,6 +649,7 @@ def main() -> None:
             jitter_max_seconds=args.jitter_max_seconds,
             force=args.force,
             cleanup=not args.keep_downloads,
+            enable_comment=enable_comment,
         )
         return
 
@@ -571,11 +660,12 @@ def main() -> None:
             candidate_id=args.candidate_id,
             caption=args.caption,
             cleanup=not args.keep_downloads,
+            enable_comment=enable_comment,
         )
         return
 
     if args.mode == "fb-normal":
-        run_fb_normal(catalog, index=args.index, cleanup=not args.keep_downloads)
+        run_fb_normal(catalog, index=args.index, cleanup=not args.keep_downloads, enable_comment=enable_comment)
         return
 
     if args.mode == "fb-images":
@@ -584,6 +674,7 @@ def main() -> None:
             topic=args.topic,
             max_photos=args.max_photos,
             cleanup=not args.keep_downloads,
+            enable_comment=enable_comment,
         )
         return
 

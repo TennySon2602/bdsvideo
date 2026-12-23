@@ -59,6 +59,16 @@ ROTATION_ORDER = ("normal_video", "short_video", "image_album")
 # Anti-spam safety guardrails for Facebook Page
 MIN_POST_INTERVAL_HOURS = 4.0
 
+# First Comment settings (waits naturally after publishing before dropping 1 rotating comment)
+ENABLE_FIRST_COMMENT = True
+FIRST_COMMENT_DELAY_MIN_S = 45
+FIRST_COMMENT_DELAY_MAX_S = 90
+
+# Contact info shown in rotating first comments
+CONTACT_HOTLINE_DISPLAY = "0912 216 201"
+CONTACT_HOTLINE_INTL = "+84 91 221 62 01"
+CONTACT_ZALO_URL = "https://zalo.me/0912216201"
+
 # Max image size (MB) before auto-compression for web/social uploads
 MAX_IMAGE_UPLOAD_MB = 6.0
 MAX_IMAGE_DIMENSION = 2048

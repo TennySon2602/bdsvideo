@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import os
+import time
 from pathlib import Path
 from typing import Any
 
@@ -260,3 +261,67 @@ def upload_facebook_photo_album(
         "url": f"https://www.facebook.com/{post_id}",
         "success": True,
     }
+
+
+def post_facebook_comment(
+    object_id: str,
+    message: str,
+    page_id: str | None = None,
+    raw_token: str | None = None,
+    retries: int = 3,
+    retry_delay_s: int = 20,
+) -> dict[str, Any]:
+    """Post a single first comment on a published Facebook Video, Reel, or Photo Album post.
+
+    Requires Meta permission `pages_manage_engagement` on the token.
+    Uses retry/backoff because newly published Reels/Videos sometimes need ~20-60s
+    before Facebook attaches the commentable node.
+    """
+    def_page, def_tok = load_meta_credentials()
+    page_id = page_id or def_page
+    raw_token = raw_token or def_tok
+    if not page_id:
+        raise ValueError("Chua cau hinh BDS_FB_PAGE_ID.")
+    token = resolve_page_access_token(page_id, raw_token)
+
+    targets = [object_id]
+    # For videos/reels without underscore, also check the latest Page feed post ID as fallback
+    if "_" not in str(object_id):
+        try:
+            r_latest = requests.get(
+                f"{GRAPH_BASE}/{page_id}/posts",
+                params={"fields": "id", "limit": 1, "access_token": token},
+                timeout=15,
+            )
+            latest_data = r_latest.json().get("data", [])
+            if latest_data and latest_data[0].get("id"):
+                targets.append(latest_data[0]["id"])
+        except Exception:
+            pass
+
+    last_err = None
+    for attempt in range(1, retries + 1):
+        for target_id in targets:
+            res = requests.post(
+                f"{GRAPH_BASE}/{target_id}/comments",
+                data={"message": message, "access_token": token},
+                timeout=30,
+            )
+            data = res.json()
+            if res.status_code == 200 and data.get("id"):
+                return {
+                    "comment_id": data["id"],
+                    "object_id": target_id,
+                    "success": True,
+                }
+            last_err = data
+            # Fail fast if token explicitly lacks pages_manage_engagement permission
+            if isinstance(data, dict) and data.get("error", {}).get("code") == 200:
+                raise RuntimeError(
+                    "Token thieu quyen 'pages_manage_engagement' de tu dong binh luan. "
+                    f"Chi tiet: {data}"
+                )
+        if attempt < retries:
+            time.sleep(retry_delay_s)
+
+    raise RuntimeError(f"Dang First Comment that bai cho object {object_id}: {last_err}")

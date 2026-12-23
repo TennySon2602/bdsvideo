@@ -23,7 +23,12 @@ from typing import Any
 
 import requests
 
-from config import KNOWLEDGE_BASE_PATH
+from config import (
+    CONTACT_HOTLINE_DISPLAY,
+    CONTACT_HOTLINE_INTL,
+    CONTACT_ZALO_URL,
+    KNOWLEDGE_BASE_PATH,
+)
 
 
 def load_knowledge_base(path: Path = KNOWLEDGE_BASE_PATH) -> dict[str, Any]:
@@ -388,6 +393,99 @@ def generate_image_posts(
     for topic, imgs in sorted(grouped.items()):
         posts.append(_build_brochure_post_by_topic(topic, imgs, kb))
     return posts
+
+
+# ---------------------------------------------------------------------------
+# 2B. ROTATING FIRST-COMMENT GENERATOR (ANTI-SPAM, TOPIC-MATCHED, HOTLINE/ZALO)
+# ---------------------------------------------------------------------------
+
+def generate_first_comment(
+    slot: str,
+    context_key: str = "",
+    rotation_seed: int = 0,
+) -> str:
+    """Generate a natural, non-repetitive first comment with Hotline & Zalo contact."""
+    hl = CONTACT_HOTLINE_DISPLAY
+    intl = CONTACT_HOTLINE_INTL
+    zalo = CONTACT_ZALO_URL
+
+    if slot == "short_video":
+        templates = [
+            (
+                f"Anh/chị muốn nhận trọn bộ mặt bằng & bảng giá mới nhất của Lynn Times Onsen Retreat Nam Hà Nội "
+                f"(cách BV Bạch Mai CS2 chỉ 2km)?\n"
+                f"📞 Hotline / Zalo tư vấn trực tiếp: {hl} ({intl})\n"
+                f"💬 Nhắn Zalo nhanh: {zalo}"
+            ),
+            (
+                f"Anh/chị đang quan tâm phân khu Thấp tầng Premier Villas (120–170m²) hay Căn hộ trị liệu Thera Home (32–86m²)? "
+                f"Comment hoặc nhắn trực tiếp để bên em gửi Brochure & quỹ căn đẹp nhất nhé!\n"
+                f"📞 Hotline / Zalo: {hl} ({intl})\n"
+                f"💬 Zalo: {zalo}"
+            ),
+            (
+                f"Đăng ký nhận bảng hàng đợt đầu & lịch tham quan thực tế dự án Lynn Times Nam Hà Nội:\n"
+                f"📞 Hotline / Zalo hỗ trợ 24/7: {hl} ({intl})\n"
+                f"💬 Kết nối Zalo: {zalo}"
+            ),
+            (
+                f"Làng trị liệu khoáng nóng Onsen chuẩn Nhật ngay mặt đường QL 21B (lộ giới 73m) – cách BV Bạch Mai CS2 2km, Việt Đức CS2 4km.\n"
+                f"Anh/chị cần bảng tính dòng tiền & chính sách ưu đãi liên hệ trực tiếp:\n"
+                f"📞 Hotline / Zalo: {hl} ({intl}) | {zalo}"
+            ),
+            (
+                f"Mọi thông tin chi tiết về thiết kế, pháp lý và tiến độ Lynn Times Onsen Retreat Nam Hà Nội, anh/chị nhắn trực tiếp để được gửi tài liệu đầy đủ nhất ạ:\n"
+                f"📞 Hotline / Zalo: {hl} ({intl})\n"
+                f"💬 Zalo: {zalo}"
+            ),
+        ]
+        return templates[rotation_seed % len(templates)]
+
+    if slot == "normal_video":
+        templates = [
+            (
+                f"📌 Để nhận trọn bộ Brochure chính thức, mặt bằng chi tiết & bảng giá mới nhất của Lynn Times Onsen Retreat Nam Hà Nội, anh/chị để lại bình luận hoặc liên hệ trực tiếp:\n"
+                f"📞 Hotline / Zalo: {hl} ({intl})\n"
+                f"💬 Nhắn Zalo nhanh: {zalo}"
+            ),
+            (
+                f"Anh/chị đánh giá sao về tiềm năng khu vực cửa ngõ phía Nam Hà Nội cạnh BV Bạch Mai CS2 (2km) & Việt Đức CS2 (4km)?\n"
+                f"Cần tư vấn chuyên sâu phân khu Premier Villas hoặc Căn hộ trị liệu Thera Home liên hệ ngay:\n"
+                f"📞 Hotline / Zalo: {hl} ({intl})\n"
+                f"💬 Zalo: {zalo}"
+            ),
+            (
+                f"♨️ Quỹ căn đẹp nhất phân khu Thấp tầng (130 căn biệt thự/shoptel) & Cao tầng Thera Home (1.040 căn hộ trị liệu y tế 24/7) đang mở nhận thông tin.\n"
+                f"📞 Hotline / Zalo tư vấn 1-1: {hl} ({intl})\n"
+                f"💬 Zalo trực tiếp: {zalo}"
+            ),
+            (
+                f"Anh/chị cần nhận bảng hàng cập nhật hôm nay, chính sách thanh toán và lịch hẹn xem thực tế dự án vui lòng liên hệ:\n"
+                f"📞 Hotline / Zalo: {hl} ({intl})\n"
+                f"💬 Zalo: {zalo}"
+            ),
+        ]
+        return templates[rotation_seed % len(templates)]
+
+    # image_album (tailored slightly by topic_key)
+    low = context_key.lower()
+    if "thap_tang" in low:
+        hook = "Anh/chị muốn nhận mặt bằng chia lô chi tiết & bảng giá 130 căn Biệt thự – Shoptel Premier Villas (90–170m²)?"
+    elif "cao_tang" in low or "can_ho_mau" in low:
+        hook = "Anh/chị quan tâm căn hộ trị liệu Thera Home diện tích 32–38m² (Suite) hay 69–86m² (Premier / Premier+)?"
+    elif "vi_tri" in low:
+        hook = "Anh/chị muốn nhận file bản đồ quy hoạch & lịch hẹn tham quan thực tế trục QL 21B gần BV Bạch Mai CS2?"
+    elif "tien_ich" in low:
+        hook = "Anh/chị muốn nhận trọn bộ Brochure hệ tiện ích khoáng nóng Sora Onsen Park & dịch vụ Y tế 24/7?"
+    else:
+        hook = "Anh/chị cần bộ tài liệu Brochure PDF đầy đủ & bảng hàng đẹp nhất Lynn Times Onsen Retreat Nam Hà Nội?"
+
+    endings = [
+        f"Comment bên dưới hoặc nhắn trực tiếp để bên em gửi ngay ạ!\n📞 Hotline / Zalo: {hl} ({intl})\n💬 Zalo: {zalo}",
+        f"Liên hệ ngay để được tư vấn 1-1 và nhận chính sách ưu đãi mới nhất:\n📞 Hotline / Zalo: {hl} ({intl})\n💬 Nhắn Zalo: {zalo}",
+        f"Inbox Page hoặc kết nối Zalo để nhận mặt bằng nét gốc & bảng giá chi tiết:\n📞 Hotline / Zalo: {hl} ({intl}) | {zalo}",
+    ]
+    return f"{hook}\n{endings[rotation_seed % len(endings)]}"
 
 
 # ---------------------------------------------------------------------------
