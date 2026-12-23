@@ -1,0 +1,70 @@
+{
+  "project_name": "Lynn Times Onsen Retreat Nam Hà Nội",
+  "tagline": "Làng trị liệu giữa trung tâm y tế vùng Thủ đô",
+  "developer": "Công ty Cổ phần Tập đoàn Onsen Fuji",
+  "location": {
+    "address": "Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m)",
+    "connections": [
+      "Cách Bệnh viện Bạch Mai cơ sở 2 chỉ 2km",
+      "Cách Bệnh viện Việt Đức cơ sở 2 chỉ 4km",
+      "Cách Trung tâm Phủ Lý 6km",
+      "Cách KCN Châu Sơn 9km, KCN Thanh Liêm 11km, KCN Đồng Văn 19km, KCN Thái Hà 21km",
+      "Cách Trung tâm hành chính Ninh Bình 40km",
+      "Cách Trung tâm TP. Hà Nội 50km"
+    ]
+  },
+  "scale": {
+    "total_area": "5,9 ha",
+    "green_ratio": "> 30% diện tích cây xanh & cảnh quan chuẩn Nhật Bản",
+    "total_units": "Trên 1.200 sản phẩm bất động sản trị liệu",
+    "three_pillars": "3 trụ cột trị liệu: Y học – Tinh thần – Tự nhiên (nuôi dưỡng Thân – Tâm – Trí)"
+  },
+  "zones": {
+    "premier_villas": {
+      "name": "Phân khu Thấp tầng Premier Villas",
+      "area": "3,2 ha",
+      "total_units": 130,
+      "products": [
+        "Biệt Thự Song Lập Premier Villas: 54 căn | 2 tầng | 120m² (8x15m)",
+        "Biệt Thự Liền Kề Grand Villas: 28 căn | 2 tầng | 120m² (8x15m)",
+        "Biệt Thự Song Lập Master Villas: 12 căn | 2 tầng | 170m² (10x17m)",
+        "Shoptel Thương Mại Elite Shop: 36 căn | 3 tầng | 90m² (6x15m)"
+      ],
+      "highlights": [
+        "Mỗi căn villa như một phòng dưỡng sinh thu nhỏ với sân vườn riêng (linh hoạt cải tạo bể bơi/BBQ)",
+        "Kiến trúc mở tối giản chuẩn Nhật (gỗ, đá tự nhiên, thiết bị kháng khuẩn), đón nắng gió tự nhiên",
+        "Thiết kế thân thiện người cao tuổi & xe lăn: không bậc cấp, tay vịn hỗ trợ, sàn chống trơn, nút gọi y tế khẩn cấp 24/7"
+      ],
+      "amenities": [
+        "Central Park & Healing Stream",
+        "Thera Retreat & Spa (Thera Spa, xông hơi ướt Steam, đá muối Himalaya, gỗ Hinoki, thảo dược Herbal, xông lạnh Ice Sauna)",
+        "Onsen Wellness Center (Bể bơi khoáng nóng 4 mùa, Natural/Japanese/Vitality/Mizuburi Onsen, Foot Therapy)",
+        "Thera Garden (Vườn thiền 5 giác quan, thiền đá thạch anh, đi bộ chân trần trên sỏi, Yoga & Tai Chi)",
+        "Flavor Garden (BBQ, Tea Break, Picnic) & Green Space (sân khấu Acoustic ngoài trời)"
+      ]
+    },
+    "thera_home": {
+      "name": "Phân khu Cao tầng Thera Home",
+      "area": "2,7 ha",
+      "positioning": "Tổ hợp căn hộ trị liệu có chăm sóc y tế 24/7 phía Nam Hà Nội",
+      "total_apartments": 1040,
+      "shoptel_podium": 82,
+      "products": [
+        "Căn hộ Suite: 900 căn | 32,33m² – 38,52m²",
+        "Căn hộ Grand: 34 căn | 48,48m² – 68,21m²",
+        "Căn hộ Premier: 36 căn | 69,23m²",
+        "Căn hộ Premier+: 70 căn | 85,36m² – 86,54m²",
+        "Shoptel khối đế: 82 căn"
+      ],
+      "amenities": [
+        "Sora Onsen Park — Tổ hợp trị liệu khoáng nóng cao cấp: Herbal/Pure/Icy/Hinoki/High-Tech Micro Bubble/Hydro Onsen, Botanic Bath, Thera Onsen Pool 4 mùa",
+        "Thera Sauna 5 liệu pháp (Dry, Gemstone, Herbal, Igloo tuyết lạnh, Oxygen Therapy) & Thera High-Tech Center trị liệu xương khớp – phục hồi sức khỏe",
+        "Hệ dịch vụ Y tế & Trị liệu 24/7 tầng 1-2: Health Care 24/7 (phòng khám nội khu, bác sĩ/điều dưỡng trực, nút bấm khẩn cấp), Nhà hàng Thực dưỡng organic 24/7, Detox Lab 24/7, Oxy Healing Lounge, Thera Center xung điện, Thera Sound & Deep Sound",
+        "Tiện ích ngoài trời: Đường dạo Sakura Path, Zen Garden, Serenity Garden, Chòi nghỉ Torii, Galaxy Square, Green Lake",
+        "Rooftop Thera Home & Sân vườn mái Sora Onsen Park: Sky Garden, Sky Coffee, Sky Yoga, Starlight Path, Camping Garden, Cloud Coffee"
+      ]
+    }
+  },
+  "contact_office": "Số 2 Ngõ 95 Chùa Bộc, Kim Liên, Hà Nội",
+  "source_brochure": "Brochure Nam Ha Noi _ 260804.pdf (_view folder)"
+}

@@ -1,0 +1,795 @@
+{
+  "generated_at": "2026-12-23T07:41:33.560769+00:00",
+  "project": "Lynn Times Onsen Retreat Nam Hà Nội",
+  "rotation_order": [
+    "normal_video",
+    "short_video",
+    "image_album"
+  ],
+  "hotline_mode": "no_hotline",
+  "short_dedup_window": 10,
+  "catalog_summary": {
+    "short_videos": 21,
+    "normal_videos": 16,
+    "images_mat_bang": 13,
+    "images_phoi_canh": 52,
+    "skipped_non_media": 56
+  },
+  "short_video_simulation": [
+    {
+      "step": 1,
+      "test_note": "",
+      "selected_id": "1T312l5rkcNUk66qgVsMIDofvD3uKUtHY",
+      "selected_name": "Copy of BRAND 7 ( KHÔNG HOTLINE ).mov",
+      "script_key": "brand 7",
+      "hotline_variant": "no_hotline",
+      "drive_url": "https://drive.google.com/file/d/1T312l5rkcNUk66qgVsMIDofvD3uKUtHY/view",
+      "swapped": false,
+      "reason": "Chon video chua tung dang trong kho short."
+    },
+    {
+      "step": 2,
+      "test_note": "",
+      "selected_id": "1h9HrwCBqDhx-PCejIIbd5JkBHXwhpAiu",
+      "selected_name": "Copy of BRAND 8 ( KHÔNG HOTLINE ).mov",
+      "script_key": "brand 8",
+      "hotline_variant": "no_hotline",
+      "drive_url": "https://drive.google.com/file/d/1h9HrwCBqDhx-PCejIIbd5JkBHXwhpAiu/view",
+      "swapped": false,
+      "reason": "Chon video chua tung dang trong kho short."
+    },
+    {
+      "step": 3,
+      "test_note": "",
+      "selected_id": "1vWzk8I9U1N9V03MMBds0NKiegpX9mrSL",
+      "selected_name": "Copy of brand 9 không hotline.mp4",
+      "script_key": "brand 9",
+      "hotline_variant": "no_hotline",
+      "drive_url": "https://drive.google.com/file/d/1vWzk8I9U1N9V03MMBds0NKiegpX9mrSL/view",
+      "swapped": false,
+      "reason": "Chon video chua tung dang trong kho short."
+    },
+    {
+      "step": 4,
+      "test_note": "",
+      "selected_id": "1kAsRh5cAGprdpLOpQ5ypPlvM04O2VLDZ",
+      "selected_name": "Copy of Lynn Times onsen retreas nam hà nội _sale 11 - không hotline.mp4",
+      "script_key": "lynn times onsen retreas nam hà nội _sale 11",
+      "hotline_variant": "no_hotline",
+      "drive_url": "https://drive.google.com/file/d/1kAsRh5cAGprdpLOpQ5ypPlvM04O2VLDZ/view",
+      "swapped": false,
+      "reason": "Chon video chua tung dang trong kho short."
+    },
+    {
+      "step": 5,
+      "test_note": "TEST_COLLISION_WITHIN_10",
+      "selected_id": "1gIrLmD7K3l8AbH8dGp_utpnWqEtIC_1T",
+      "selected_name": "Copy of Lynn Times onsen retreas nam hà nội _sale 12 không hotline.mp4",
+      "script_key": "lynn times onsen retreas nam hà nội _sale 12",
+      "hotline_variant": "no_hotline",
+      "drive_url": "https://drive.google.com/file/d/1gIrLmD7K3l8AbH8dGp_utpnWqEtIC_1T/view",
+      "swapped": true,
+      "reason": "Da tu dong doi video vi 'Copy of BRAND 7 ( KHÔNG HOTLINE ).mov' bi trung (Trung file ID voi 10 video short gan nhat) -> chuyen sang 'Copy of Lynn Times onsen retreas nam hà nội _sale 12 không hotline.mp4'."
+    },
+    {
+      "step": 6,
+      "test_note": "",
+      "selected_id": "17ecwalEjtedE1Ny0RkFbHbCgiIOCbQ_b",
+      "selected_name": "Copy of Lynn Times onsen retreas nam hà nội _sale 13 ( không hotline).mp4",
+      "script_key": "lynn times onsen retreas nam hà nội _sale 13",
+      "hotline_variant": "no_hotline",
+      "drive_url": "https://drive.google.com/file/d/17ecwalEjtedE1Ny0RkFbHbCgiIOCbQ_b/view",
+      "swapped": false,
+      "reason": "Chon video chua tung dang trong kho short."
+    },
+    {
+      "step": 7,
+      "test_note": "",
+      "selected_id": "1jCw6FRm2615eHQQiES0ySzCU1dlyObaQ",
+      "selected_name": "Copy of Lynn Times onsen retreas nam hà nội _sale 9",
+      "script_key": "lynn times onsen retreas nam hà nội _sale 9",
+      "hotline_variant": "unspecified",
+      "drive_url": "https://drive.google.com/file/d/1jCw6FRm2615eHQQiES0ySzCU1dlyObaQ/view",
+      "swapped": false,
+      "reason": "Chon video chua tung dang trong kho short."
+    },
+    {
+      "step": 8,
+      "test_note": "",
+      "selected_id": "1uIXE6ns35dNyJsA2HVXIDguaOiYjY2mK",
+      "selected_name": "Copy of ONSEN_KB1_No_Hotline.mp4",
+      "script_key": "onsen_kb1",
+      "hotline_variant": "no_hotline",
+      "drive_url": "https://drive.google.com/file/d/1uIXE6ns35dNyJsA2HVXIDguaOiYjY2mK/view",
+      "swapped": false,
+      "reason": "Chon video chua tung dang trong kho short."
+    },
+    {
+      "step": 9,
+      "test_note": "",
+      "selected_id": "1e0jk99JiOeP4Vxvngf10Bcz666O3oOvm",
+      "selected_name": "Copy of ONSEN_KB5_No_Hotline.mp4",
+      "script_key": "onsen_kb5",
+      "hotline_variant": "no_hotline",
+      "drive_url": "https://drive.google.com/file/d/1e0jk99JiOeP4Vxvngf10Bcz666O3oOvm/view",
+      "swapped": false,
+      "reason": "Chon video chua tung dang trong kho short."
+    },
+    {
+      "step": 10,
+      "test_note": "",
+      "selected_id": "1Dsh3Nk9RIkymU6HncnR_wgtLdnUHElD2",
+      "selected_name": "Copy of OS_brand2.mp4",
+      "script_key": "os_brand2",
+      "hotline_variant": "unspecified",
+      "drive_url": "https://drive.google.com/file/d/1Dsh3Nk9RIkymU6HncnR_wgtLdnUHElD2/view",
+      "swapped": false,
+      "reason": "Chon video chua tung dang trong kho short."
+    },
+    {
+      "step": 11,
+      "test_note": "",
+      "selected_id": "1P4OvldGqGEOsikhKdJFKQyi8UvveyAqk",
+      "selected_name": "NHN reel led nội đô sân bay.mp4",
+      "script_key": "nhn reel led nội đô sân bay",
+      "hotline_variant": "unspecified",
+      "drive_url": "https://drive.google.com/file/d/1P4OvldGqGEOsikhKdJFKQyi8UvveyAqk/view",
+      "swapped": false,
+      "reason": "Chon video chua tung dang trong kho short."
+    },
+    {
+      "step": 12,
+      "test_note": "TEST_REUSE_AFTER_10",
+      "selected_id": "1T312l5rkcNUk66qgVsMIDofvD3uKUtHY",
+      "selected_name": "Copy of BRAND 7 ( KHÔNG HOTLINE ).mov",
+      "script_key": "brand 7",
+      "hotline_variant": "no_hotline",
+      "drive_url": "https://drive.google.com/file/d/1T312l5rkcNUk66qgVsMIDofvD3uKUtHY/view",
+      "swapped": false,
+      "reason": "Video de xuat hop le (khong trung trong 10 video gan nhat)."
+    },
+    {
+      "step": 13,
+      "test_note": "",
+      "selected_id": "1pS8OHavWlKwuJr2aYYjVnb4brU65oRZC",
+      "selected_name": "TOKYU reel led nội đô sân bay.mp4",
+      "script_key": "tokyu reel led nội đô sân bay",
+      "hotline_variant": "unspecified",
+      "drive_url": "https://drive.google.com/file/d/1pS8OHavWlKwuJr2aYYjVnb4brU65oRZC/view",
+      "swapped": false,
+      "reason": "Chon video chua tung dang trong kho short."
+    },
+    {
+      "step": 14,
+      "test_note": "",
+      "selected_id": "1h9HrwCBqDhx-PCejIIbd5JkBHXwhpAiu",
+      "selected_name": "Copy of BRAND 8 ( KHÔNG HOTLINE ).mov",
+      "script_key": "brand 8",
+      "hotline_variant": "no_hotline",
+      "drive_url": "https://drive.google.com/file/d/1h9HrwCBqDhx-PCejIIbd5JkBHXwhpAiu/view",
+      "swapped": false,
+      "reason": "Video da qua chu ky >= 10 video khac, duoc phep tai su dung ma khong tinh trung lap."
+    }
+  ],
+  "normal_video_posts": [
+    {
+      "video_id": "1cZ783iVcv-MG85uYznAE4rtWg5JwqylZ",
+      "video_name": "ban-tin-vtv.mp4",
+      "folder_path": "Video - TVC/Bản tin VTV",
+      "drive_url": "https://drive.google.com/file/d/1cZ783iVcv-MG85uYznAE4rtWg5JwqylZ/view",
+      "media_type": "normal_video",
+      "title": "Bản Tin Truyền Hình VTV: Tiềm Năng Bất Động Sản Trị Liệu Khoáng Nóng Lynn Times Onsen Retreat Nam Hà Nội",
+      "title_length": 104,
+      "description": "Bản tin truyền hình VTV bảo chứng uy tín & tầm nhìn bất động sản trị liệu vùng Thủ đô.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "14xPUqsYWH0cGQYKsVdCxeo8B3b7tdBir",
+      "video_name": "BẢN TIN VTV3 DỰ ÁN LYNN TIMES NAM HÀ NỘI logo.mp4",
+      "folder_path": "Video - TVC/Bản tin VTV",
+      "drive_url": "https://drive.google.com/file/d/14xPUqsYWH0cGQYKsVdCxeo8B3b7tdBir/view",
+      "media_type": "normal_video",
+      "title": "Bản Tin VTV3: Lynn Times Onsen Retreat Nam Hà Nội – Làng Trị Liệu Khoáng Nóng Cạnh BV Bạch Mai & Việt Đức CS2",
+      "title_length": 109,
+      "description": "Bản tin truyền hình VTV bảo chứng uy tín & tầm nhìn bất động sản trị liệu vùng Thủ đô.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "1XdB6KkHPLJTUDO27ZWkt24fvLd7HdMhC",
+      "video_name": "Năng lực vận hành của CĐT.mp4",
+      "folder_path": "Video - TVC/Bảo chứng năng lực vận hành của CĐT",
+      "drive_url": "https://drive.google.com/file/d/1XdB6KkHPLJTUDO27ZWkt24fvLd7HdMhC/view",
+      "media_type": "normal_video",
+      "title": "Bảo Chứng Năng Lực Vận Hành Tập Đoàn Onsen Fuji – Khẳng Định Giá Trị Bền Vững Lynn Times Onsen Retreat Nam Hà Nội",
+      "title_length": 113,
+      "description": "Minh chứng năng lực phát triển và vận hành thực tế các tổ hợp nghỉ dưỡng khoáng nóng của Tập đoàn Onsen Fuji.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "1C4bI2QKXBTDBT_FLsJhc9W_BtLaxIWda",
+      "video_name": "Trải nghiệm tiện ích khoáng nóng.mp4",
+      "folder_path": "Video - TVC/Bảo chứng năng lực vận hành của CĐT",
+      "drive_url": "https://drive.google.com/file/d/1C4bI2QKXBTDBT_FLsJhc9W_BtLaxIWda/view",
+      "media_type": "normal_video",
+      "title": "Trải Nghiệm Tiện Ích Khoáng Nóng Onsen Chuẩn Nhật – Bảo Chứng Chất Lượng Vận Hành Tại Lynn Times Nam Hà Nội",
+      "title_length": 107,
+      "description": "Khám phá thực tế hệ sinh thái khoáng nóng Onsen và năng lực vận hành thực chứng của Onsen Fuji.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "1Q1hjwUExZ5fbJLmT9SgAkW6EpnzbaOPn",
+      "video_name": "TVC LYNNTIMES NAM HÀ NỘI 2026.mp4",
+      "folder_path": "Video - TVC/Giới thiệu dự án Lynn Times Onsen Retreat",
+      "drive_url": "https://drive.google.com/file/d/1Q1hjwUExZ5fbJLmT9SgAkW6EpnzbaOPn/view",
+      "media_type": "normal_video",
+      "title": "TVC Chính Thức 2026: Lynn Times Onsen Retreat Nam Hà Nội – Bất Động Sản Trị Liệu Đột Phá Phía Nam Thủ Đô",
+      "title_length": 104,
+      "description": "TVC tổng quan quy mô 5,9ha, kiến trúc chuẩn Nhật và 2 phân khu Premier Villas & Thera Home.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "15moZxULUvGHkBw4OIlc_G4dcrrQxDXVg",
+      "video_name": "TVC LYNNTIMES ONSEN RETREAT bản cắt.mp4",
+      "folder_path": "Video - TVC/Giới thiệu dự án Lynn Times Onsen Retreat",
+      "drive_url": "https://drive.google.com/file/d/15moZxULUvGHkBw4OIlc_G4dcrrQxDXVg/view",
+      "media_type": "normal_video",
+      "title": "Khám Phá Nhanh Lynn Times Onsen Retreat Nam Hà Nội – Làng Trị Liệu Khoáng Nóng 5,9ha Giữa Trung Tâm Y Tế Vùng Thủ Đô",
+      "title_length": 116,
+      "description": "TVC tổng quan quy mô 5,9ha, kiến trúc chuẩn Nhật và 2 phân khu Premier Villas & Thera Home.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "1B-ZZItDKxdRQEtpr6iUOGD6swRHTdWrq",
+      "video_name": "TVC LYNNTIMES ONSEN RETREAT NAM HÀ NỘI VER FN.mp4",
+      "folder_path": "Video - TVC/Giới thiệu dự án Lynn Times Onsen Retreat",
+      "drive_url": "https://drive.google.com/file/d/1B-ZZItDKxdRQEtpr6iUOGD6swRHTdWrq/view",
+      "media_type": "normal_video",
+      "title": "Giới Thiệu Dự Án Lynn Times Onsen Retreat Nam Hà Nội – Làng Trị Liệu Khoáng Nóng Và Y Tế 24/7 Cửa Ngõ Thủ Đô",
+      "title_length": 108,
+      "description": "TVC tổng quan quy mô 5,9ha, kiến trúc chuẩn Nhật và 2 phân khu Premier Villas & Thera Home.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "1xL58cpXsN93v0AtO1rkgodkclmMI2xsG",
+      "video_name": "KHÁCH SẠN LYNNTIMES THANH THỦY.mp4",
+      "folder_path": "Video - TVC",
+      "drive_url": "https://drive.google.com/file/d/1xL58cpXsN93v0AtO1rkgodkclmMI2xsG/view",
+      "media_type": "normal_video",
+      "title": "Thực Tế Vận Hành Khách Sạn Lynn Times Thanh Thủy – Minh Chứng Đẳng Cấp Của Chủ Đầu Tư Onsen Fuji Tại Nam Hà Nội",
+      "title_length": 111,
+      "description": "Dự án vận hành thành công thực tế tạo niềm tin vững chắc cho khách hàng đầu tư Lynn Times Nam Hà Nội.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "1oKmLb_SMnnMKj2SwYgRGwemT5LODO3x6",
+      "video_name": "kv chieu tang 2.mp4",
+      "folder_path": "Video - TVC",
+      "drive_url": "https://drive.google.com/file/d/1oKmLb_SMnnMKj2SwYgRGwemT5LODO3x6/view",
+      "media_type": "normal_video",
+      "title": "Key Visual Trình Chiếu Chính Thức: Lynn Times Onsen Retreat Nam Hà Nội – Làng Trị Liệu Giữa Trung Tâm Y Tế Vùng Thủ Đô",
+      "title_length": 118,
+      "description": "Video Key Visual giới thiệu nhận diện dự án Lynn Times Onsen Retreat Nam Hà Nội.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "1vRuDTjsr6FF_1pbqDjkIPVxNPGb1sJ8i",
+      "video_name": "TIEN DO DU AN T8_NAM HA NOI_MSH.mp4",
+      "folder_path": "Video - TVC/Tiến độ dự án",
+      "drive_url": "https://drive.google.com/file/d/1vRuDTjsr6FF_1pbqDjkIPVxNPGb1sJ8i/view",
+      "media_type": "normal_video",
+      "title": "Cập Nhật Tiến Độ Thực Tế Lynn Times Onsen Retreat Nam Hà Nội – Hạ Tầng Đồng Bộ Sát Bệnh Viện Bạch Mai & Việt Đức CS2",
+      "title_length": 116,
+      "description": "Cập nhật tiến độ thi công thực tế tại công trường dự án trên trục QL 21B lộ giới 73m.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "16ZMPF2BUnVEiDfw_i0I_g8BRvN3X8ZmF",
+      "video_name": "căn nhật bản.mp4",
+      "folder_path": "Video - TVC/Video căn hộ mẫu Thanh Thủy",
+      "drive_url": "https://drive.google.com/file/d/16ZMPF2BUnVEiDfw_i0I_g8BRvN3X8ZmF/view",
+      "media_type": "normal_video",
+      "title": "Tham Quan Căn Hộ Mẫu Phong Cách Nhật Bản – Không Gian Trị Liệu Tinh Tế Của Hệ Thống Lynn Times Onsen Fuji",
+      "title_length": 105,
+      "description": "Trải nghiệm thực tế vật liệu gỗ, đá tự nhiên, ánh sáng mở và công năng trị liệu chuẩn Nhật.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "1IMxVU5UG4vRAm30WT8Scp6bhZ6l3ZMLV",
+      "video_name": "TVC ONSEN 4.mp4",
+      "folder_path": "Video - TVC/Video OFG",
+      "drive_url": "https://drive.google.com/file/d/1IMxVU5UG4vRAm30WT8Scp6bhZ6l3ZMLV/view",
+      "media_type": "normal_video",
+      "title": "Hệ Sinh Thái Nghỉ Dưỡng Khoáng Nóng Onsen Fuji – Chuẩn Sống Trị Liệu Thân Tâm Trí Tại Lynn Times Nam Hà Nội",
+      "title_length": 107,
+      "description": "TVC tổng quan quy mô 5,9ha, kiến trúc chuẩn Nhật và 2 phân khu Premier Villas & Thera Home.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "1YWPbtobheODYBqCk9pXnc8hF82xp12zo",
+      "video_name": "RECAP HA NAM (1).mp4",
+      "folder_path": "Video - TVC/Video sự kiện",
+      "drive_url": "https://drive.google.com/file/d/1YWPbtobheODYBqCk9pXnc8hF82xp12zo/view",
+      "media_type": "normal_video",
+      "title": "Recap Sự Kiện Nổi Bật Lynn Times Onsen Retreat Nam Hà Nội – Sức Hút Dòng Sản Phẩm Bất Động Sản Trị Liệu Vùng Thủ Đô",
+      "title_length": 115,
+      "description": "Không khí sôi động và sự quan tâm lớn từ nhà đầu tư, khách hàng tại sự kiện giới thiệu dự án.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "1LQIrHsY7JIUiLCDEAgS28LcWuldqD32u",
+      "video_name": "RECAP HA NAM 4-7 (2).mp4",
+      "folder_path": "Video - TVC/Video sự kiện",
+      "drive_url": "https://drive.google.com/file/d/1LQIrHsY7JIUiLCDEAgS28LcWuldqD32u/view",
+      "media_type": "normal_video",
+      "title": "Recap Sự Kiện Hà Nam 4/7: Sức Nóng Dự Án Làng Trị Liệu Khoáng Nóng Lynn Times Onsen Retreat Nam Hà Nội",
+      "title_length": 102,
+      "description": "Không khí sôi động và sự quan tâm lớn từ nhà đầu tư, khách hàng tại sự kiện giới thiệu dự án.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "1LVGj7wN9g3HLlbdRXeUGqQQVXF_P04xb",
+      "video_name": "Bản sao của THI TRUONG NAM HA NOI.mp4",
+      "folder_path": "Video - TVC/Video thị trường",
+      "drive_url": "https://drive.google.com/file/d/1LVGj7wN9g3HLlbdRXeUGqQQVXF_P04xb/view",
+      "media_type": "normal_video",
+      "title": "Toàn Cảnh Thị Trường BĐS Nam Hà Nội – Cơ Hội Đón Đầu Làn Sóng An Cư & Đầu Tư Làng Trị Liệu Lynn Times Onsen Retreat",
+      "title_length": 115,
+      "description": "Phân tích động lực tăng trưởng hạ tầng, y tế và nhu cầu lưu trú chuyên gia tại khu vực Nam Hà Nội.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    },
+    {
+      "video_id": "1RKF7gFsBBspydMRV69C3eZ6TTFw2Kfcz",
+      "video_name": "NHN _ vị trí.mp4",
+      "folder_path": "Video - TVC/Video vị trí",
+      "drive_url": "https://drive.google.com/file/d/1RKF7gFsBBspydMRV69C3eZ6TTFw2Kfcz/view",
+      "media_type": "normal_video",
+      "title": "Phân Tích Vị Trí Chiến Lược Lynn Times Nam Hà Nội – Kết Nối 2km Bạch Mai CS2, 4km Việt Đức CS2 & Chuỗi KCN Trọng Điểm",
+      "title_length": 117,
+      "description": "Tâm điểm kết nối y tế tuyến Trung ương, giao thông QL 21B và khu công nghiệp phía Nam Hà Nội.\n\n✨ Lynn Times Onsen Retreat Nam Hà Nội – \"Làng trị liệu giữa trung tâm y tế vùng Thủ đô\" do Công ty Cổ phần Tập đoàn Onsen Fuji phát triển:\n• Quy mô: 5,9 ha (>30% cây xanh & cảnh quan chuẩn Nhật), hơn 1.200 sản phẩm.\n• Vị trí: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m) – cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km, cách TP. Hà Nội 50km.\n• 2 Phân khu đẳng cấp:\n  - Premier Villas (Thấp tầng 3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề Grand Villas 120m², Shoptel Elite Shop 90m².\n  - Thera Home (Cao tầng 2,7ha): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n• Hệ tiện ích khoáng nóng Sora Onsen Park, Thera Retreat & Spa, Nhà hàng Thực dưỡng & Detox Lab 24/7.\n\n📩 Liên hệ ngay để nhận bảng hàng, mặt bằng chi tiết và chính sách ưu đãi mới nhất!\n#LynnTimesNamHaNoi #LynnTimesOnsenRetreat #OnsenFuji #BatDongSanTriLieu #NamHaNoi #KhoangNongOnsen"
+    }
+  ],
+  "image_posts": [
+    {
+      "topic_key": "mat_bang_cao_tang",
+      "topic_label": "Mặt bằng Phân khu Cao tầng Thera Home",
+      "image_count": 5,
+      "sample_images": [
+        {
+          "id": "16n3lfRhaHI14zHFOqBzofmJi30hOOXG0",
+          "name": "Hà Nam - Mặt bằng Khối đế.jpg",
+          "folder_path": "3. Mặt bằng/Cao tầng/Khối đế",
+          "drive_url": "https://drive.google.com/file/d/16n3lfRhaHI14zHFOqBzofmJi30hOOXG0/view"
+        },
+        {
+          "id": "1ejat29YjM1LrUnY15AzlSiIMuHOtPnhf",
+          "name": "Hà Nam - Mặt bằng tầng 2 web.jpg",
+          "folder_path": "3. Mặt bằng/Cao tầng/Tầng 2",
+          "drive_url": "https://drive.google.com/file/d/1ejat29YjM1LrUnY15AzlSiIMuHOtPnhf/view"
+        },
+        {
+          "id": "1Y-HggiZwt53_Fzs7ojC9PCWHlTzBxxYO",
+          "name": "Hà Nam - Mặt bằng tầng 2.jpg",
+          "folder_path": "3. Mặt bằng/Cao tầng/Tầng 2",
+          "drive_url": "https://drive.google.com/file/d/1Y-HggiZwt53_Fzs7ojC9PCWHlTzBxxYO/view"
+        },
+        {
+          "id": "1naWe95xO95ZMCWkMSeUY9l3Orwx8d2Qh",
+          "name": "Hà Nam - Mặt bằng tầng 3-10 web.jpg",
+          "folder_path": "3. Mặt bằng/Cao tầng/Tầng 3-10",
+          "drive_url": "https://drive.google.com/file/d/1naWe95xO95ZMCWkMSeUY9l3Orwx8d2Qh/view"
+        },
+        {
+          "id": "1VCi7G4UMRKnOjcmZo3dVeGtwhRSZf3q-",
+          "name": "Hà Nam - Mặt bằng tầng 3-10.jpg",
+          "folder_path": "3. Mặt bằng/Cao tầng/Tầng 3-10",
+          "drive_url": "https://drive.google.com/file/d/1VCi7G4UMRKnOjcmZo3dVeGtwhRSZf3q-/view"
+        }
+      ],
+      "all_image_ids": [
+        "16n3lfRhaHI14zHFOqBzofmJi30hOOXG0",
+        "1ejat29YjM1LrUnY15AzlSiIMuHOtPnhf",
+        "1Y-HggiZwt53_Fzs7ojC9PCWHlTzBxxYO",
+        "1naWe95xO95ZMCWkMSeUY9l3Orwx8d2Qh",
+        "1VCi7G4UMRKnOjcmZo3dVeGtwhRSZf3q-"
+      ],
+      "san_bds_titles": [
+        "Mặt bằng Căn hộ trị liệu Thera Home Lynn Times Nam Hà Nội 32-86m², chăm sóc y tế 24/7, 2km Bạch Mai CS2",
+        "Ra mắt Căn hộ khoáng nóng Thera Home Nam Hà Nội (Suite 32m² – Premier+ 86m²) mặt QL 21B 73m",
+        "Sở hữu Căn hộ trị liệu Thera Home Onsen Fuji – 1.040 căn chuẩn Nhật tích hợp Sora Onsen Park & Y tế 24/7"
+      ],
+      "website_article": "# MẶT BẰNG PHÂN KHU CAO TẦNG THERA HOME – TỔ HỢP CĂN HỘ TRỊ LIỆU CÓ CHĂM SÓC Y TẾ 24/7 PHÍA NAM HÀ NỘI\n\nTọa lạc trên quỹ đất 2,7 ha mặt đường QL 21B (lộ giới 73m), Phân khu Cao tầng Thera Home cung cấp 1040 căn hộ trị liệu cùng 82 căn shoptel khối đế — đón trọn nhu cầu an dưỡng đa thế hệ và lưu trú của đội ngũ y bác sĩ, chuyên gia.\n\n📐 CƠ CẤU DIỆN TÍCH CĂN HỘ THERA HOME:\n• Căn hộ Suite: 900 căn | 32,33m² – 38,52m²\n• Căn hộ Grand: 34 căn | 48,48m² – 68,21m²\n• Căn hộ Premier: 36 căn | 69,23m²\n• Căn hộ Premier+: 70 căn | 85,36m² – 86,54m²\n• Shoptel khối đế: 82 căn\n\n🏥 HỆ SINH THÁI CHĂM SÓC SỨC KHỎE & KHOÁNG NÓNG ĐẶC QUYỀN:\n• Sora Onsen Park — Tổ hợp trị liệu khoáng nóng cao cấp: Herbal/Pure/Icy/Hinoki/High-Tech Micro Bubble/Hydro Onsen, Botanic Bath, Thera Onsen Pool 4 mùa\n• Thera Sauna 5 liệu pháp (Dry, Gemstone, Herbal, Igloo tuyết lạnh, Oxygen Therapy) & Thera High-Tech Center trị liệu xương khớp – phục hồi sức khỏe\n• Hệ dịch vụ Y tế & Trị liệu 24/7 tầng 1-2: Health Care 24/7 (phòng khám nội khu, bác sĩ/điều dưỡng trực, nút bấm khẩn cấp), Nhà hàng Thực dưỡng organic 24/7, Detox Lab 24/7, Oxy Healing Lounge, Thera Center xung điện, Thera Sound & Deep Sound\n• Tiện ích ngoài trời: Đường dạo Sakura Path, Zen Garden, Serenity Garden, Chòi nghỉ Torii, Galaxy Square, Green Lake\n• Rooftop Thera Home & Sân vườn mái Sora Onsen Park: Sky Garden, Sky Coffee, Sky Yoga, Starlight Path, Camping Garden, Cloud Coffee\n\n---\n🏢 Đơn vị phát triển: Công ty Cổ phần Tập đoàn Onsen Fuji\n📍 Vị trí dự án: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m)\n📌 Nguồn thông tin chính thức: Brochure Nam Ha Noi _ 260804.pdf (_view folder)\n📩 Đăng ký ngay để nhận trọn bộ mặt bằng, bảng giá & lịch tham quan dự án.",
+      "social_caption": "✨ MẶT BẰNG PHÂN KHU CAO TẦNG THERA HOME – TỔ HỢP CĂN HỘ TRỊ LIỆU CÓ CHĂM SÓC Y TẾ 24/7 PHÍA NAM HÀ NỘI\n\nTọa lạc trên quỹ đất 2,7 ha mặt đường QL 21B (lộ giới 73m), Phân khu Cao tầng Thera Home cung cấp 1040 căn hộ trị liệu cùng 82 căn shoptel khối đế — đón trọn nhu cầu an dưỡng đa thế hệ và lưu trú của đội ngũ y bác sĩ, chuyên gia.\n\n📐 CƠ CẤU DIỆN TÍCH CĂN HỘ THERA HOME:\n• Căn hộ Suite: 900 căn | 32,33m² – 38,52m²\n• Căn hộ Grand: 34 căn | 48,48m² – 68,21m²\n• Căn hộ Premier: 36 căn | 69,23m²\n• Căn hộ Premier+: 70 căn | 85,36m² – 86,54m²\n• Shoptel khối đế: 82 căn\n\n🏥 HỆ SINH THÁI CHĂM SÓC SỨC KHỎE & KHOÁNG NÓNG ĐẶC QUYỀN:\n• Sora Onsen Park — Tổ hợp trị liệu khoáng nóng cao cấp: Herbal/Pure/Icy/Hinoki/High-Tech Micro Bubble/Hydro Onsen, Botanic Bath, Thera Onsen Pool 4 mùa\n• Thera Sauna 5 liệu pháp (Dry, Gemstone, Herbal, Igloo tuyết lạnh, Oxygen Therapy) & Thera High-Tech Center trị liệu xương khớp – phục hồi sức khỏe\n• Hệ dịch vụ Y tế & Trị liệu 24/7 tầng 1-2: Health Care 24/7 (phòng khám nội khu, bác sĩ/điều dưỡng trực, nút bấm khẩn cấp), Nhà hàng Thực dưỡng organic 24/7, Detox Lab 24/7, Oxy Healing Lounge, Thera Center xung điện, Thera Sound & Deep Sound\n• Tiện ích ngoài trời: Đường dạo Sakura Path, Zen Garden, Serenity Garden, Chòi nghỉ Torii, Galaxy Square, Green Lake\n• Rooftop Thera Home & Sân vườn mái Sora Onsen Park: Sky Garden, Sky Coffee, Sky Yoga, Starlight Path, Camping Garden, Cloud Coffee\n\n📩 Inbox hoặc để lại SĐT ngay hôm nay để nhận bảng hàng đẹp & chính sách ưu đãi đợt đầu!\n#TheraHome #CanHoTriLieu #LynnTimesNamHaNoi #SoraOnsenPark #OnsenFuji #CanHoNamHaNoi"
+    },
+    {
+      "topic_key": "mat_bang_thap_tang",
+      "topic_label": "Mặt bằng Phân khu Thấp tầng Premier Villas",
+      "image_count": 3,
+      "sample_images": [
+        {
+          "id": "1vdV4mtJ56g1Eo_ZZI4G9-caQ4e1s0Rzn",
+          "name": "Mặt bằng khu thấp tầng + diện tích.jpg",
+          "folder_path": "3. Mặt bằng/Thấp tầng",
+          "drive_url": "https://drive.google.com/file/d/1vdV4mtJ56g1Eo_ZZI4G9-caQ4e1s0Rzn/view"
+        },
+        {
+          "id": "1Bee0l33NFX8TKktvjXyIAa3Xaq9bNoyw",
+          "name": "Mặt bằng khu thấp tầng-original.jpg",
+          "folder_path": "3. Mặt bằng/Thấp tầng",
+          "drive_url": "https://drive.google.com/file/d/1Bee0l33NFX8TKktvjXyIAa3Xaq9bNoyw/view"
+        },
+        {
+          "id": "1sr5soE_dEsymCsScs13FSFlsrldWDooz",
+          "name": "Mặt bằng khu thấp tầng.jpg",
+          "folder_path": "3. Mặt bằng/Thấp tầng",
+          "drive_url": "https://drive.google.com/file/d/1sr5soE_dEsymCsScs13FSFlsrldWDooz/view"
+        }
+      ],
+      "all_image_ids": [
+        "1vdV4mtJ56g1Eo_ZZI4G9-caQ4e1s0Rzn",
+        "1Bee0l33NFX8TKktvjXyIAa3Xaq9bNoyw",
+        "1sr5soE_dEsymCsScs13FSFlsrldWDooz"
+      ],
+      "san_bds_titles": [
+        "Mặt bằng Biệt thự & Shoptel Premier Villas Lynn Times Nam Hà Nội 90-170m², cách Bạch Mai CS2 2km",
+        "Bán Biệt thự Song lập & Liền kề Lynn Times Nam Hà Nội (120-170m²) – Làng trị liệu khoáng nóng Onsen",
+        "Quỹ căn Thấp tầng Premier Villas 130 căn – Shoptel 90m², Biệt thự 120-170m² mặt QL 21B lộ giới 73m"
+      ],
+      "website_article": "# CHI TIẾT MẶT BẰNG PHÂN KHU THẤP TẦNG PREMIER VILLAS – 130 TUYỆT TÁC BIỆT LẬP TẠI LYNN TIMES NAM HÀ NỘI\n\nPhân khu Thấp tầng Premier Villas có quy mô 3,2 ha, quy hoạch giới hạn chỉ 130 sản phẩm nằm bao quanh hệ công viên trung tâm Central Park, dòng suối trị liệu Healing Stream và tổ hợp Onsen Wellness Center.\n\n📐 CƠ CẤU SẢN PHẨM THEO MẶT BẰNG CHÍNH THỨC:\n• Biệt Thự Song Lập Premier Villas: 54 căn | 2 tầng | 120m² (8x15m)\n• Biệt Thự Liền Kề Grand Villas: 28 căn | 2 tầng | 120m² (8x15m)\n• Biệt Thự Song Lập Master Villas: 12 căn | 2 tầng | 170m² (10x17m)\n• Shoptel Thương Mại Elite Shop: 36 căn | 3 tầng | 90m² (6x15m)\n\n🌿 THIẾT KẾ CHUẨN PHÒNG DƯỠNG SINH THU NHỎ:\n• Mỗi căn villa như một phòng dưỡng sinh thu nhỏ với sân vườn riêng (linh hoạt cải tạo bể bơi/BBQ)\n• Kiến trúc mở tối giản chuẩn Nhật (gỗ, đá tự nhiên, thiết bị kháng khuẩn), đón nắng gió tự nhiên\n• Thiết kế thân thiện người cao tuổi & xe lăn: không bậc cấp, tay vịn hỗ trợ, sàn chống trơn, nút gọi y tế khẩn cấp 24/7\n\n♨️ TIỆN ÍCH TRỊ LIỆU NỘI KHU ĐẶC QUYỀN:\n• Central Park & Healing Stream\n• Thera Retreat & Spa (Thera Spa, xông hơi ướt Steam, đá muối Himalaya, gỗ Hinoki, thảo dược Herbal, xông lạnh Ice Sauna)\n• Onsen Wellness Center (Bể bơi khoáng nóng 4 mùa, Natural/Japanese/Vitality/Mizuburi Onsen, Foot Therapy)\n• Thera Garden (Vườn thiền 5 giác quan, thiền đá thạch anh, đi bộ chân trần trên sỏi, Yoga & Tai Chi)\n• Flavor Garden (BBQ, Tea Break, Picnic) & Green Space (sân khấu Acoustic ngoài trời)\n\n---\n🏢 Đơn vị phát triển: Công ty Cổ phần Tập đoàn Onsen Fuji\n📍 Vị trí dự án: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m)\n📌 Nguồn thông tin chính thức: Brochure Nam Ha Noi _ 260804.pdf (_view folder)\n📩 Đăng ký ngay để nhận trọn bộ mặt bằng, bảng giá & lịch tham quan dự án.",
+      "social_caption": "✨ CHI TIẾT MẶT BẰNG PHÂN KHU THẤP TẦNG PREMIER VILLAS – 130 TUYỆT TÁC BIỆT LẬP TẠI LYNN TIMES NAM HÀ NỘI\n\nPhân khu Thấp tầng Premier Villas có quy mô 3,2 ha, quy hoạch giới hạn chỉ 130 sản phẩm nằm bao quanh hệ công viên trung tâm Central Park, dòng suối trị liệu Healing Stream và tổ hợp Onsen Wellness Center.\n\n📐 CƠ CẤU SẢN PHẨM THEO MẶT BẰNG CHÍNH THỨC:\n• Biệt Thự Song Lập Premier Villas: 54 căn | 2 tầng | 120m² (8x15m)\n• Biệt Thự Liền Kề Grand Villas: 28 căn | 2 tầng | 120m² (8x15m)\n• Biệt Thự Song Lập Master Villas: 12 căn | 2 tầng | 170m² (10x17m)\n• Shoptel Thương Mại Elite Shop: 36 căn | 3 tầng | 90m² (6x15m)\n\n🌿 THIẾT KẾ CHUẨN PHÒNG DƯỠNG SINH THU NHỎ:\n• Mỗi căn villa như một phòng dưỡng sinh thu nhỏ với sân vườn riêng (linh hoạt cải tạo bể bơi/BBQ)\n• Kiến trúc mở tối giản chuẩn Nhật (gỗ, đá tự nhiên, thiết bị kháng khuẩn), đón nắng gió tự nhiên\n• Thiết kế thân thiện người cao tuổi & xe lăn: không bậc cấp, tay vịn hỗ trợ, sàn chống trơn, nút gọi y tế khẩn cấp 24/7\n\n📩 Inbox hoặc để lại SĐT ngay hôm nay để nhận bảng hàng đẹp & chính sách ưu đãi đợt đầu!\n#PremierVillas #BietThuNamHaNoi #LynnTimesNamHaNoi #ShoptelEliteShop #OnsenFuji #BatDongSanTriLieu"
+    },
+    {
+      "topic_key": "mat_bang_tien_ich",
+      "topic_label": "Mặt bằng Hệ sinh thái Tiện ích Trị liệu",
+      "image_count": 2,
+      "sample_images": [
+        {
+          "id": "1czVVOjPZucGvxgogJkTV7sXK9WL1DLqZ",
+          "name": "mặt bằng tiện ích + chú thích.png",
+          "folder_path": "3. Mặt bằng/Tiện ích",
+          "drive_url": "https://drive.google.com/file/d/1czVVOjPZucGvxgogJkTV7sXK9WL1DLqZ/view"
+        },
+        {
+          "id": "1aEE6o1zqeGAJjuTar_f9KjFj6_0GPbZJ",
+          "name": "mặt bằng tiện ích.jpg",
+          "folder_path": "3. Mặt bằng/Tiện ích",
+          "drive_url": "https://drive.google.com/file/d/1aEE6o1zqeGAJjuTar_f9KjFj6_0GPbZJ/view"
+        }
+      ],
+      "all_image_ids": [
+        "1czVVOjPZucGvxgogJkTV7sXK9WL1DLqZ",
+        "1aEE6o1zqeGAJjuTar_f9KjFj6_0GPbZJ"
+      ],
+      "san_bds_titles": [
+        "Khám phá Hệ tiện ích khoáng nóng Sora Onsen Park & Y tế 24/7 tại Lynn Times Onsen Retreat Nam Hà Nội",
+        "Làng trị liệu Lynn Times Nam Hà Nội >30% mảng xanh, bể khoáng nóng 4 mùa, 5 phòng Sauna & Detox Lab 24/7",
+        "Toàn cảnh mặt bằng tiện ích 3 trụ cột Y học – Tinh thần – Tự nhiên tại Lynn Times Nam Hà Nội"
+      ],
+      "website_article": "# HỆ SINH THÁI TIỆN ÍCH TRỊ LIỆU 3 TRỤ CỘT (Y HỌC – TINH THẦN – TỰ NHIÊN) TẠI LYNN TIMES NAM HÀ NỘI\n\nVới mật độ mảng xanh chiếm > 30% diện tích cây xanh & cảnh quan chuẩn Nhật Bản, Lynn Times Onsen Retreat Nam Hà Nội kết nối liền mạch hai phân khu Premier Villas và Thera Home trong một hệ giá trị chăm sóc sức khỏe chủ động toàn diện.\n\n♨️ TỔ HỢP KHOÁNG NÓNG & SAUNA:\n• Sora Onsen Park & Onsen Wellness Center: Natural Onsen, Japanese Onsen, Herbal Onsen, Hinoki Onsen, High-Tech Micro Bubble, Hydro Onsen và Bể bơi khoáng nóng 4 mùa.\n• Hệ thống Sauna 5 liệu pháp: xông khô truyền thống, đá muối Himalaya, đá quý, gỗ Hinoki, thảo dược, xông tuyết lạnh Igloo và phòng Oxy tươi.\n\n🩺 CHĂM SÓC Y HỌC & PHỤC HỒI 24/7:\n• Health Care 24/7 (phòng khám nội khu, bác sĩ – điều dưỡng trực, nút bấm khẩn cấp).\n• Nhà hàng Thực dưỡng organic 24/7 & Detox Lab 24/7 tư vấn phác đồ theo cơ địa.\n• Oxy Healing Lounge, Thera Center (xung điện trị liệu), Thera Sound (trị liệu âm thanh).\n\n🍃 KHÔNG GIAN THIỀN & CỘNG ĐỒNG:\n• Vườn thiền 5 giác quan Zen Garden & Thera Garden (thiền đá thạch anh, đi bộ chân trần trên sỏi, Yoga, Tai Chi), Sakura Path, Sky Garden & Camping Garden trên mái.\n\n---\n🏢 Đơn vị phát triển: Công ty Cổ phần Tập đoàn Onsen Fuji\n📍 Vị trí dự án: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m)\n📌 Nguồn thông tin chính thức: Brochure Nam Ha Noi _ 260804.pdf (_view folder)\n📩 Đăng ký ngay để nhận trọn bộ mặt bằng, bảng giá & lịch tham quan dự án.",
+      "social_caption": "✨ HỆ SINH THÁI TIỆN ÍCH TRỊ LIỆU 3 TRỤ CỘT (Y HỌC – TINH THẦN – TỰ NHIÊN) TẠI LYNN TIMES NAM HÀ NỘI\n\nVới mật độ mảng xanh chiếm > 30% diện tích cây xanh & cảnh quan chuẩn Nhật Bản, Lynn Times Onsen Retreat Nam Hà Nội kết nối liền mạch hai phân khu Premier Villas và Thera Home trong một hệ giá trị chăm sóc sức khỏe chủ động toàn diện.\n\n♨️ TỔ HỢP KHOÁNG NÓNG & SAUNA:\n• Sora Onsen Park & Onsen Wellness Center: Natural Onsen, Japanese Onsen, Herbal Onsen, Hinoki Onsen, High-Tech Micro Bubble, Hydro Onsen và Bể bơi khoáng nóng 4 mùa.\n• Hệ thống Sauna 5 liệu pháp: xông khô truyền thống, đá muối Himalaya, đá quý, gỗ Hinoki, thảo dược, xông tuyết lạnh Igloo và phòng Oxy tươi.\n\n🩺 CHĂM SÓC Y HỌC & PHỤC HỒI 24/7:\n• Health Care 24/7 (phòng khám nội khu, bác sĩ – điều dưỡng trực, nút bấm khẩn cấp).\n• Nhà hàng Thực dưỡng organic 24/7 & Detox Lab 24/7 tư vấn phác đồ theo cơ địa.\n• Oxy Healing Lounge, Thera Center (xung điện trị liệu), Thera Sound (trị liệu âm thanh).\n\n📩 Inbox hoặc để lại SĐT ngay hôm nay để nhận bảng hàng đẹp & chính sách ưu đãi đợt đầu!\n#TienIchLynnTimes #SoraOnsenPark #KhoangNongOnsen #SongKhoeChuDong #LynnTimesNamHaNoi"
+    },
+    {
+      "topic_key": "mat_bang_vi_tri",
+      "topic_label": "Bản đồ Vị trí & Kết nối Hạ tầng Nam Hà Nội",
+      "image_count": 3,
+      "sample_images": [
+        {
+          "id": "1urPW8yO_MUQ1W6atGjlQN5SsRX0Y4UTK",
+          "name": "map có nền.png",
+          "folder_path": "3. Mặt bằng/Map",
+          "drive_url": "https://drive.google.com/file/d/1urPW8yO_MUQ1W6atGjlQN5SsRX0Y4UTK/view"
+        },
+        {
+          "id": "1lZfmHutW2pVA0ar_HFzhIGh9qPPDHOgj",
+          "name": "map không nền.png",
+          "folder_path": "3. Mặt bằng/Map",
+          "drive_url": "https://drive.google.com/file/d/1lZfmHutW2pVA0ar_HFzhIGh9qPPDHOgj/view"
+        },
+        {
+          "id": "1aV4efNMNUAhMw7Z5wpvdOk0jA2qsjdbY",
+          "name": "road.png",
+          "folder_path": "3. Mặt bằng/Map",
+          "drive_url": "https://drive.google.com/file/d/1aV4efNMNUAhMw7Z5wpvdOk0jA2qsjdbY/view"
+        }
+      ],
+      "all_image_ids": [
+        "1urPW8yO_MUQ1W6atGjlQN5SsRX0Y4UTK",
+        "1lZfmHutW2pVA0ar_HFzhIGh9qPPDHOgj",
+        "1aV4efNMNUAhMw7Z5wpvdOk0jA2qsjdbY"
+      ],
+      "san_bds_titles": [
+        "Vị trí vàng Lynn Times Nam Hà Nội: Mặt đường QL 21B (73m), cách BV Bạch Mai CS2 2km, Việt Đức CS2 4km",
+        "Tâm điểm kết nối Y tế & KCN phía Nam Thủ đô – Lynn Times Onsen Retreat Nam Hà Nội (50km tới Hà Nội)",
+        "Bản đồ liên kết vùng Lynn Times Nam Hà Nội – Giao điểm 2 bệnh viện tuyến TW & 4 KCN lớn"
+      ],
+      "website_article": "# VỊ TRÍ CHIẾN LƯỢC LYNN TIMES NAM HÀ NỘI – LÀNG TRỊ LIỆU GIỮA TRUNG TÂM Y TẾ VÙNG THỦ ĐÔ\n\nTọa lạc tại Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m), dự án nằm ngay giao điểm hạ tầng huyết mạch kết nối Thủ đô và các tỉnh Đồng bằng Bắc Bộ.\n\n📍 LIÊN KẾT VÙNG ĐẮT GIÁ:\n• Cách Bệnh viện Bạch Mai cơ sở 2 chỉ 2km\n• Cách Bệnh viện Việt Đức cơ sở 2 chỉ 4km\n• Cách Trung tâm Phủ Lý 6km\n• Cách KCN Châu Sơn 9km, KCN Thanh Liêm 11km, KCN Đồng Văn 19km, KCN Thái Hà 21km\n• Cách Trung tâm hành chính Ninh Bình 40km\n• Cách Trung tâm TP. Hà Nội 50km\n\n💡 LỢI THẾ KÉP AN CƯ & KHAI THÁC:\n• Cận kề 2 bệnh viện tuyến Trung ương mang lại sự an tâm tuyệt đối cho người cao tuổi và gia đình đa thế hệ.\n• Đón nguồn cầu thuê lưu trú ổn định từ đội ngũ y bác sĩ, người nhà bệnh nhân và hàng chục nghìn chuyên gia tại 4 KCN lân cận.\n\n---\n🏢 Đơn vị phát triển: Công ty Cổ phần Tập đoàn Onsen Fuji\n📍 Vị trí dự án: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m)\n📌 Nguồn thông tin chính thức: Brochure Nam Ha Noi _ 260804.pdf (_view folder)\n📩 Đăng ký ngay để nhận trọn bộ mặt bằng, bảng giá & lịch tham quan dự án.",
+      "social_caption": "✨ VỊ TRÍ CHIẾN LƯỢC LYNN TIMES NAM HÀ NỘI – LÀNG TRỊ LIỆU GIỮA TRUNG TÂM Y TẾ VÙNG THỦ ĐÔ\n\nTọa lạc tại Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m), dự án nằm ngay giao điểm hạ tầng huyết mạch kết nối Thủ đô và các tỉnh Đồng bằng Bắc Bộ.\n\n📍 LIÊN KẾT VÙNG ĐẮT GIÁ:\n• Cách Bệnh viện Bạch Mai cơ sở 2 chỉ 2km\n• Cách Bệnh viện Việt Đức cơ sở 2 chỉ 4km\n• Cách Trung tâm Phủ Lý 6km\n• Cách KCN Châu Sơn 9km, KCN Thanh Liêm 11km, KCN Đồng Văn 19km, KCN Thái Hà 21km\n• Cách Trung tâm hành chính Ninh Bình 40km\n• Cách Trung tâm TP. Hà Nội 50km\n\n💡 LỢI THẾ KÉP AN CƯ & KHAI THÁC:\n• Cận kề 2 bệnh viện tuyến Trung ương mang lại sự an tâm tuyệt đối cho người cao tuổi và gia đình đa thế hệ.\n• Đón nguồn cầu thuê lưu trú ổn định từ đội ngũ y bác sĩ, người nhà bệnh nhân và hàng chục nghìn chuyên gia tại 4 KCN lân cận.\n\n📩 Inbox hoặc để lại SĐT ngay hôm nay để nhận bảng hàng đẹp & chính sách ưu đãi đợt đầu!\n#ViTriLynnTimes #BachMaiCoSo2 #VietDucCoSo2 #NamHaNoi #QL21B #DauTuBDS"
+    },
+    {
+      "topic_key": "phoi_canh_can_ho_mau",
+      "topic_label": "Phối cảnh & Nội thất Căn hộ mẫu Cao tầng Thera Home",
+      "image_count": 8,
+      "sample_images": [
+        {
+          "id": "184YEAIw_2k5QXq8miFAGZs7xG7tTMkDl",
+          "name": "2.effectsResult.jpg",
+          "folder_path": "2. Phối cảnh dự án/26.10.17_Thêm nút bấm",
+          "drive_url": "https://drive.google.com/file/d/184YEAIw_2k5QXq8miFAGZs7xG7tTMkDl/view"
+        },
+        {
+          "id": "1gxFG4QE7UvZirnMNMCAmIiAJpPvk1jjH",
+          "name": "3.effectsResult.jpg",
+          "folder_path": "2. Phối cảnh dự án/26.10.17_Thêm nút bấm",
+          "drive_url": "https://drive.google.com/file/d/1gxFG4QE7UvZirnMNMCAmIiAJpPvk1jjH/view"
+        },
+        {
+          "id": "1rC1XRyD3PELqtqOQJoVBZpEYh212IoAA",
+          "name": "5.effectsResult---Copy.jpg",
+          "folder_path": "2. Phối cảnh dự án/26.10.17_Thêm nút bấm",
+          "drive_url": "https://drive.google.com/file/d/1rC1XRyD3PELqtqOQJoVBZpEYh212IoAA/view"
+        },
+        {
+          "id": "1oXa5PmePUvEAnFjKWMKSoif7VIc9MfZF",
+          "name": "5.effectsResult.jpg",
+          "folder_path": "2. Phối cảnh dự án/26.10.17_Thêm nút bấm",
+          "drive_url": "https://drive.google.com/file/d/1oXa5PmePUvEAnFjKWMKSoif7VIc9MfZF/view"
+        },
+        {
+          "id": "1NSexrbpTBa8wy9sMTrQ8j9hGnnZxnzl4",
+          "name": "2.effectsResult.jpg",
+          "folder_path": "2. Phối cảnh dự án/Ảnh căn hộ mẫu cao tầng có nút bấm khẩn cấp",
+          "drive_url": "https://drive.google.com/file/d/1NSexrbpTBa8wy9sMTrQ8j9hGnnZxnzl4/view"
+        },
+        {
+          "id": "15TBzp03XVXxfRJHgBrqnlAzedxinl3Lw",
+          "name": "3.effectsResult.jpg",
+          "folder_path": "2. Phối cảnh dự án/Ảnh căn hộ mẫu cao tầng có nút bấm khẩn cấp",
+          "drive_url": "https://drive.google.com/file/d/15TBzp03XVXxfRJHgBrqnlAzedxinl3Lw/view"
+        },
+        {
+          "id": "1b6_8YSdugoCtNbRqxTs1HmOHlBVqEZCT",
+          "name": "5.effectsResult---Copy.jpg",
+          "folder_path": "2. Phối cảnh dự án/Ảnh căn hộ mẫu cao tầng có nút bấm khẩn cấp",
+          "drive_url": "https://drive.google.com/file/d/1b6_8YSdugoCtNbRqxTs1HmOHlBVqEZCT/view"
+        },
+        {
+          "id": "1OQnn8fdlLB9NH0l3iE1b3AdzG37e7fd8",
+          "name": "5.effectsResult.jpg",
+          "folder_path": "2. Phối cảnh dự án/Ảnh căn hộ mẫu cao tầng có nút bấm khẩn cấp",
+          "drive_url": "https://drive.google.com/file/d/1OQnn8fdlLB9NH0l3iE1b3AdzG37e7fd8/view"
+        }
+      ],
+      "all_image_ids": [
+        "184YEAIw_2k5QXq8miFAGZs7xG7tTMkDl",
+        "1gxFG4QE7UvZirnMNMCAmIiAJpPvk1jjH",
+        "1rC1XRyD3PELqtqOQJoVBZpEYh212IoAA",
+        "1oXa5PmePUvEAnFjKWMKSoif7VIc9MfZF",
+        "1NSexrbpTBa8wy9sMTrQ8j9hGnnZxnzl4",
+        "15TBzp03XVXxfRJHgBrqnlAzedxinl3Lw",
+        "1b6_8YSdugoCtNbRqxTs1HmOHlBVqEZCT",
+        "1OQnn8fdlLB9NH0l3iE1b3AdzG37e7fd8"
+      ],
+      "san_bds_titles": [
+        "Ngắm trọn Căn hộ mẫu Thera Home Lynn Times Nam Hà Nội – Kiến trúc Nhật tối giản, tích hợp Y tế 24/7",
+        "Bên trong Căn hộ trị liệu Thera Home (32-86m²): Vật liệu gỗ đá tự nhiên, chuẩn sống wellness Onsen Fuji",
+        "Mở bán Căn hộ trị liệu Thera Home Nam Hà Nội – Thiết kế chuẩn Nhật, nút gọi y tế 24/7, 2km Bạch Mai CS2"
+      ],
+      "website_article": "# CHẠM TỚI CHUẨN SỐNG AN DƯỠNG CHUẨN NHẬT BÊN TRONG CĂN HỘ MẪU THERA HOME – LYNN TIMES NAM HÀ NỘI\n\nLấy cảm hứng thiết kế từ xứ sở mặt trời mọc, mỗi căn hộ Thera Home là một chốn an trú cân bằng: không gian mở đón gió và ánh sáng tự nhiên, sử dụng chất liệu gỗ, đá tự nhiên và thiết bị kháng khuẩn an toàn cho sức khỏe.\n\n🏠 ĐA DẠNG LỰA CHỌN DIỆN TÍCH:\n• Căn hộ Suite: 900 căn | 32,33m² – 38,52m²\n• Căn hộ Grand: 34 căn | 48,48m² – 68,21m²\n• Căn hộ Premier: 36 căn | 69,23m²\n• Căn hộ Premier+: 70 căn | 85,36m² – 86,54m²\n\n🩺 ĐẶC QUYỀN CHĂM SÓC TOÀN DIỆN:\n• Tích hợp nút bấm kết nối y tế khẩn cấp 24/7 và hệ sinh thái Sora Onsen Park, Nhà hàng thực dưỡng, Detox Lab ngay thềm nhà.\n• Lý tưởng vừa để nghỉ dưỡng chăm sóc cha mẹ, vừa khai thác cho thuê dài hạn gần BV Bạch Mai CS2 (2km) & Việt Đức CS2 (4km).\n\n---\n🏢 Đơn vị phát triển: Công ty Cổ phần Tập đoàn Onsen Fuji\n📍 Vị trí dự án: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m)\n📌 Nguồn thông tin chính thức: Brochure Nam Ha Noi _ 260804.pdf (_view folder)\n📩 Đăng ký ngay để nhận trọn bộ mặt bằng, bảng giá & lịch tham quan dự án.",
+      "social_caption": "✨ CHẠM TỚI CHUẨN SỐNG AN DƯỠNG CHUẨN NHẬT BÊN TRONG CĂN HỘ MẪU THERA HOME – LYNN TIMES NAM HÀ NỘI\n\nLấy cảm hứng thiết kế từ xứ sở mặt trời mọc, mỗi căn hộ Thera Home là một chốn an trú cân bằng: không gian mở đón gió và ánh sáng tự nhiên, sử dụng chất liệu gỗ, đá tự nhiên và thiết bị kháng khuẩn an toàn cho sức khỏe.\n\n🏠 ĐA DẠNG LỰA CHỌN DIỆN TÍCH:\n• Căn hộ Suite: 900 căn | 32,33m² – 38,52m²\n• Căn hộ Grand: 34 căn | 48,48m² – 68,21m²\n• Căn hộ Premier: 36 căn | 69,23m²\n• Căn hộ Premier+: 70 căn | 85,36m² – 86,54m²\n\n🩺 ĐẶC QUYỀN CHĂM SÓC TOÀN DIỆN:\n• Tích hợp nút bấm kết nối y tế khẩn cấp 24/7 và hệ sinh thái Sora Onsen Park, Nhà hàng thực dưỡng, Detox Lab ngay thềm nhà.\n• Lý tưởng vừa để nghỉ dưỡng chăm sóc cha mẹ, vừa khai thác cho thuê dài hạn gần BV Bạch Mai CS2 (2km) & Việt Đức CS2 (4km).\n\n📩 Inbox hoặc để lại SĐT ngay hôm nay để nhận bảng hàng đẹp & chính sách ưu đãi đợt đầu!\n#CanHoMauTheraHome #NoiThatChuanNhat #LynnTimesNamHaNoi #CanHoTriLieu #OnsenFuji"
+    },
+    {
+      "topic_key": "phoi_canh_cao_tang",
+      "topic_label": "Phối cảnh Phân khu Cao tầng Thera Home",
+      "image_count": 22,
+      "sample_images": [
+        {
+          "id": "1x9Tgt18eBOtEtW2gnol_5YhB-k8eYs9M",
+          "name": "GDD1 (1)_Premier.png",
+          "folder_path": "2. Phối cảnh dự án/Cao tầng/Bóc mái cao tầng Hà Nam",
+          "drive_url": "https://drive.google.com/file/d/1x9Tgt18eBOtEtW2gnol_5YhB-k8eYs9M/view"
+        },
+        {
+          "id": "1jKEZSLz5_-B1MS5hba4jFpCOw7EN-SEd",
+          "name": "GDD2_Pre+.png",
+          "folder_path": "2. Phối cảnh dự án/Cao tầng/Bóc mái cao tầng Hà Nam",
+          "drive_url": "https://drive.google.com/file/d/1jKEZSLz5_-B1MS5hba4jFpCOw7EN-SEd/view"
+        },
+        {
+          "id": "1FL9vMDAAANkZxTpmKTqSgsgsdbEObJAb",
+          "name": "PK2_Grand.png",
+          "folder_path": "2. Phối cảnh dự án/Cao tầng/Bóc mái cao tầng Hà Nam",
+          "drive_url": "https://drive.google.com/file/d/1FL9vMDAAANkZxTpmKTqSgsgsdbEObJAb/view"
+        },
+        {
+          "id": "1nkl4GmtaP34jPd-Yg4_rzipLJkm81vMX",
+          "name": "PT3_Suite.png",
+          "folder_path": "2. Phối cảnh dự án/Cao tầng/Bóc mái cao tầng Hà Nam",
+          "drive_url": "https://drive.google.com/file/d/1nkl4GmtaP34jPd-Yg4_rzipLJkm81vMX/view"
+        },
+        {
+          "id": "1SB25Evjfdw2qFWJs3z_oDqf_JFzvkEvK",
+          "name": "PC01 TT ngay.jpg",
+          "folder_path": "2. Phối cảnh dự án/Cao tầng",
+          "drive_url": "https://drive.google.com/file/d/1SB25Evjfdw2qFWJs3z_oDqf_JFzvkEvK/view"
+        },
+        {
+          "id": "1leINC7i_tXtiy_8JWmjnzkEy2y60PRcS",
+          "name": "PC02 TT dem.jpg",
+          "folder_path": "2. Phối cảnh dự án/Cao tầng",
+          "drive_url": "https://drive.google.com/file/d/1leINC7i_tXtiy_8JWmjnzkEy2y60PRcS/view"
+        },
+        {
+          "id": "1Dc_h0oDDlXZNr6M2cWh7BnIhMJcv7bjY",
+          "name": "PC03 TT Topdown.png",
+          "folder_path": "2. Phối cảnh dự án/Cao tầng",
+          "drive_url": "https://drive.google.com/file/d/1Dc_h0oDDlXZNr6M2cWh7BnIhMJcv7bjY/view"
+        },
+        {
+          "id": "1RmlzLvbn6Rby3GEw83zT959DCrMGtmYY",
+          "name": "PC04 mat trc.jpg",
+          "folder_path": "2. Phối cảnh dự án/Cao tầng",
+          "drive_url": "https://drive.google.com/file/d/1RmlzLvbn6Rby3GEw83zT959DCrMGtmYY/view"
+        },
+        {
+          "id": "1XcvShNn7Dz5CCzJ1D7GTlrqn5Obo9xRR",
+          "name": "PC05 loi vao chinh.png",
+          "folder_path": "2. Phối cảnh dự án/Cao tầng",
+          "drive_url": "https://drive.google.com/file/d/1XcvShNn7Dz5CCzJ1D7GTlrqn5Obo9xRR/view"
+        },
+        {
+          "id": "1Ic261rnkXghB1bzSEHkSCP7M0Ox1VXMK",
+          "name": "PC06 cafe (1).png",
+          "folder_path": "2. Phối cảnh dự án/Cao tầng",
+          "drive_url": "https://drive.google.com/file/d/1Ic261rnkXghB1bzSEHkSCP7M0Ox1VXMK/view"
+        }
+      ],
+      "all_image_ids": [
+        "1x9Tgt18eBOtEtW2gnol_5YhB-k8eYs9M",
+        "1jKEZSLz5_-B1MS5hba4jFpCOw7EN-SEd",
+        "1FL9vMDAAANkZxTpmKTqSgsgsdbEObJAb",
+        "1nkl4GmtaP34jPd-Yg4_rzipLJkm81vMX",
+        "1SB25Evjfdw2qFWJs3z_oDqf_JFzvkEvK",
+        "1leINC7i_tXtiy_8JWmjnzkEy2y60PRcS",
+        "1Dc_h0oDDlXZNr6M2cWh7BnIhMJcv7bjY",
+        "1RmlzLvbn6Rby3GEw83zT959DCrMGtmYY",
+        "1XcvShNn7Dz5CCzJ1D7GTlrqn5Obo9xRR",
+        "1Ic261rnkXghB1bzSEHkSCP7M0Ox1VXMK",
+        "1P-E3b4MksInXtE5wnhAaKn_F709YEds1",
+        "1fh7zkypB_sTScgj2pOOfwldonYcFNquC",
+        "1DqWa7dhbL6dX9qMIev20Vxo5gMMiDaN8",
+        "1LznG6O8DWfqVfgHx-ixZruYMx6skqqOD",
+        "1K_TVyWYluptOh9ZY1BwJ9RQ2NOq2mUe9",
+        "1QFHVKx8IbFvOqYR7bSATF9Pn3B26q_kk",
+        "1V9urmQEnbTZm8Dz3fGVd_MNF-gmUEJ7G",
+        "1g06GI6vq0E9nNVEK7Ec4YexOVt_WKA3z",
+        "1CW61ur6cpk408KQRDpFkkF9G4D2N9vyU",
+        "1AHkxmFdiIp7k6lTMqn6SODYrodPZIjQC",
+        "1_2i7kWYDy4LOC9MAqiSEv19OTLnSiBsL",
+        "1sj1gfAD4KddGH-OeCuZiYHG6BfIaGzQq"
+      ],
+      "san_bds_titles": [
+        "Phối cảnh Tổ hợp Căn hộ trị liệu Thera Home Nam Hà Nội – Biểu tượng sống khỏe tích hợp Sora Onsen Park",
+        "Cận cảnh Thera Home Lynn Times Nam Hà Nội: 1.040 căn hộ trị liệu, 82 shoptel & Rooftop Sky Garden",
+        "Thera Home Onsen Fuji – Căn hộ nghỉ dưỡng khoáng nóng có bác sĩ trực 24/7 phía Nam Thủ đô"
+      ],
+      "website_article": "# PHỐI CẢNH PHÂN KHU CAO TẦNG THERA HOME – BIỂU TƯỢNG SỐNG TRỊ LIỆU GIỮA TRUNG TÂM Y TẾ VÙNG THỦ ĐÔ\n\nNằm trên trục QL 21B lộ giới 73m, Phân khu Cao tầng Thera Home (2,7 ha) kiến tạo chuẩn sống trị liệu hiện đại với 1.040 căn hộ trị liệu, 82 căn shoptel khối đế và tổ hợp khoáng nóng Sora Onsen Park ngay dưới chân tòa nhà.\n\n🌟 ĐIỂM NHẤN KIẾN TRÚC & TIỆN ÍCH:\n• Sora Onsen Park — Tổ hợp trị liệu khoáng nóng cao cấp: Herbal/Pure/Icy/Hinoki/High-Tech Micro Bubble/Hydro Onsen, Botanic Bath, Thera Onsen Pool 4 mùa\n• Thera Sauna 5 liệu pháp (Dry, Gemstone, Herbal, Igloo tuyết lạnh, Oxygen Therapy) & Thera High-Tech Center trị liệu xương khớp – phục hồi sức khỏe\n• Hệ dịch vụ Y tế & Trị liệu 24/7 tầng 1-2: Health Care 24/7 (phòng khám nội khu, bác sĩ/điều dưỡng trực, nút bấm khẩn cấp), Nhà hàng Thực dưỡng organic 24/7, Detox Lab 24/7, Oxy Healing Lounge, Thera Center xung điện, Thera Sound & Deep Sound\n• Tiện ích ngoài trời: Đường dạo Sakura Path, Zen Garden, Serenity Garden, Chòi nghỉ Torii, Galaxy Square, Green Lake\n\n📍 Cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km và Trung tâm Hà Nội 50km — vừa trọn vẹn nghỉ dưỡng, vừa thuận tiện kết nối.\n\n---\n🏢 Đơn vị phát triển: Công ty Cổ phần Tập đoàn Onsen Fuji\n📍 Vị trí dự án: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m)\n📌 Nguồn thông tin chính thức: Brochure Nam Ha Noi _ 260804.pdf (_view folder)\n📩 Đăng ký ngay để nhận trọn bộ mặt bằng, bảng giá & lịch tham quan dự án.",
+      "social_caption": "✨ PHỐI CẢNH PHÂN KHU CAO TẦNG THERA HOME – BIỂU TƯỢNG SỐNG TRỊ LIỆU GIỮA TRUNG TÂM Y TẾ VÙNG THỦ ĐÔ\n\nNằm trên trục QL 21B lộ giới 73m, Phân khu Cao tầng Thera Home (2,7 ha) kiến tạo chuẩn sống trị liệu hiện đại với 1.040 căn hộ trị liệu, 82 căn shoptel khối đế và tổ hợp khoáng nóng Sora Onsen Park ngay dưới chân tòa nhà.\n\n🌟 ĐIỂM NHẤN KIẾN TRÚC & TIỆN ÍCH:\n• Sora Onsen Park — Tổ hợp trị liệu khoáng nóng cao cấp: Herbal/Pure/Icy/Hinoki/High-Tech Micro Bubble/Hydro Onsen, Botanic Bath, Thera Onsen Pool 4 mùa\n• Thera Sauna 5 liệu pháp (Dry, Gemstone, Herbal, Igloo tuyết lạnh, Oxygen Therapy) & Thera High-Tech Center trị liệu xương khớp – phục hồi sức khỏe\n• Hệ dịch vụ Y tế & Trị liệu 24/7 tầng 1-2: Health Care 24/7 (phòng khám nội khu, bác sĩ/điều dưỡng trực, nút bấm khẩn cấp), Nhà hàng Thực dưỡng organic 24/7, Detox Lab 24/7, Oxy Healing Lounge, Thera Center xung điện, Thera Sound & Deep Sound\n• Tiện ích ngoài trời: Đường dạo Sakura Path, Zen Garden, Serenity Garden, Chòi nghỉ Torii, Galaxy Square, Green Lake\n\n📍 Cách BV Bạch Mai CS2 chỉ 2km, BV Việt Đức CS2 chỉ 4km và Trung tâm Hà Nội 50km — vừa trọn vẹn nghỉ dưỡng, vừa thuận tiện kết nối.\n\n📩 Inbox hoặc để lại SĐT ngay hôm nay để nhận bảng hàng đẹp & chính sách ưu đãi đợt đầu!\n#PhoiCanhTheraHome #LynnTimesNamHaNoi #CanHoKhoangNong #SoraOnsenPark #OnsenFuji"
+    },
+    {
+      "topic_key": "phoi_canh_thap_tang",
+      "topic_label": "Phối cảnh Phân khu Thấp tầng Premier Villas",
+      "image_count": 19,
+      "sample_images": [
+        {
+          "id": "19KZIzjjoQ1UQyjod-3VNCQ9MmEq284P7",
+          "name": "1.Topdown_FINAL.jpg",
+          "folder_path": "2. Phối cảnh dự án/Thấp tầng",
+          "drive_url": "https://drive.google.com/file/d/19KZIzjjoQ1UQyjod-3VNCQ9MmEq284P7/view"
+        },
+        {
+          "id": "1NoO9gGj_yFf9hPx-E31M2ontW2aS2uuA",
+          "name": "10.Be boi SL cam 2_FINAL.jpg",
+          "folder_path": "2. Phối cảnh dự án/Thấp tầng",
+          "drive_url": "https://drive.google.com/file/d/1NoO9gGj_yFf9hPx-E31M2ontW2aS2uuA/view"
+        },
+        {
+          "id": "1ycTjxv2E5ezVfVmdkvSeVZ5Qpoz_-f3k",
+          "name": "11.Be boi villa cam 1_FINAL.jpg",
+          "folder_path": "2. Phối cảnh dự án/Thấp tầng",
+          "drive_url": "https://drive.google.com/file/d/1ycTjxv2E5ezVfVmdkvSeVZ5Qpoz_-f3k/view"
+        },
+        {
+          "id": "1Bx_K-A6Jvd5pyoxunySlzeuk0ZcP7OuS",
+          "name": "12.Be boi song lap cam 3_FINAL.jpg",
+          "folder_path": "2. Phối cảnh dự án/Thấp tầng",
+          "drive_url": "https://drive.google.com/file/d/1Bx_K-A6Jvd5pyoxunySlzeuk0ZcP7OuS/view"
+        },
+        {
+          "id": "1X7uaReiihpukiuSzPixXuBUGBGFnufZQ",
+          "name": "13.Day pho BT_FINAL.jpg",
+          "folder_path": "2. Phối cảnh dự án/Thấp tầng",
+          "drive_url": "https://drive.google.com/file/d/1X7uaReiihpukiuSzPixXuBUGBGFnufZQ/view"
+        },
+        {
+          "id": "1C3KAO8_dfo8I6XU20WTBaqcOTi-_yn-U",
+          "name": "14.BBQ_FINAL.jpg",
+          "folder_path": "2. Phối cảnh dự án/Thấp tầng",
+          "drive_url": "https://drive.google.com/file/d/1C3KAO8_dfo8I6XU20WTBaqcOTi-_yn-U/view"
+        },
+        {
+          "id": "1SyfKzJ3MBu6HK0nSTT4RMXkykyP-_-kE",
+          "name": "15.Be boi tien ich_FINAL.jpg",
+          "folder_path": "2. Phối cảnh dự án/Thấp tầng",
+          "drive_url": "https://drive.google.com/file/d/1SyfKzJ3MBu6HK0nSTT4RMXkykyP-_-kE/view"
+        },
+        {
+          "id": "1F7Q6yIm20GeTeDUuDCI1ElI29L028Hd0",
+          "name": "16.Suoi _FINAL.jpg",
+          "folder_path": "2. Phối cảnh dự án/Thấp tầng",
+          "drive_url": "https://drive.google.com/file/d/1F7Q6yIm20GeTeDUuDCI1ElI29L028Hd0/view"
+        },
+        {
+          "id": "1-IYc8o_m103esLOYilJ01ZXPfB0EhKPQ",
+          "name": "17.Vuon-dao_FINAL-edit1.jpg",
+          "folder_path": "2. Phối cảnh dự án/Thấp tầng",
+          "drive_url": "https://drive.google.com/file/d/1-IYc8o_m103esLOYilJ01ZXPfB0EhKPQ/view"
+        },
+        {
+          "id": "1B0NzAeKkEM84BMbxziKVteash503fdnz",
+          "name": "18.Vuon thien_FINAL.jpg",
+          "folder_path": "2. Phối cảnh dự án/Thấp tầng",
+          "drive_url": "https://drive.google.com/file/d/1B0NzAeKkEM84BMbxziKVteash503fdnz/view"
+        }
+      ],
+      "all_image_ids": [
+        "19KZIzjjoQ1UQyjod-3VNCQ9MmEq284P7",
+        "1NoO9gGj_yFf9hPx-E31M2ontW2aS2uuA",
+        "1ycTjxv2E5ezVfVmdkvSeVZ5Qpoz_-f3k",
+        "1Bx_K-A6Jvd5pyoxunySlzeuk0ZcP7OuS",
+        "1X7uaReiihpukiuSzPixXuBUGBGFnufZQ",
+        "1C3KAO8_dfo8I6XU20WTBaqcOTi-_yn-U",
+        "1SyfKzJ3MBu6HK0nSTT4RMXkykyP-_-kE",
+        "1F7Q6yIm20GeTeDUuDCI1ElI29L028Hd0",
+        "1-IYc8o_m103esLOYilJ01ZXPfB0EhKPQ",
+        "1B0NzAeKkEM84BMbxziKVteash503fdnz",
+        "1uuwmxVJHH_y4skZ9gA9rAvtwQkOtfASi",
+        "1GsRss--Y0A91Xi2DdxPWjjfcS1ZjrEbQ",
+        "1OgrELKMWqnZZRXsqam0Ku58dZRXSaS8M",
+        "1e1dJ-Nm9xrF0uSthSLZfapYYEUU0KTen",
+        "11elQEoSNIGJsHPLBL8sk-YO8XY3U7G3y",
+        "1VhU6d37wakRh6xDKVDIU4mu1z777_mfz",
+        "1ywaHKlD5o47rAbN5sdOMFJ-JQSibbUGL",
+        "12nRUDCFp1rVLueAGEl4X0zjytLhSAcS_",
+        "1j_pdRxA1gvv2G2JqZiKZkOh2Gk96Aaoz"
+      ],
+      "san_bds_titles": [
+        "Phối cảnh Biệt thự khoáng nóng Premier Villas Lynn Times Nam Hà Nội – Sân vườn riêng, chuẩn Nhật 120-170m²",
+        "Sống dưỡng lành tại Premier Villas (130 căn giới hạn): Biệt thự 2 tầng & Shoptel 3 tầng cạnh BV Bạch Mai CS2",
+        "Cận cảnh kiến trúc Biệt thự Song lập & Shoptel Elite Shop – Lynn Times Onsen Retreat Nam Hà Nội"
+      ],
+      "website_article": "# PHỐI CẢNH PREMIER VILLAS – KHÔNG GIAN BIỆT LẬP DÀNH RIÊNG CHO CHỦ NHÂN TINH HOA TẠI LYNN TIMES NAM HÀ NỘI\n\nGiữa không gian xanh chiếm hơn 30% diện tích toàn khu, 130 căn biệt thự và shoptel phân khu Premier Villas (3,2ha) nổi bật với kiến trúc Nhật Bản tối giản, mộc mạc mà sang trọng.\n\n🏡 4 DÒNG SẢN PHẨM ĐẲNG CẤP:\n• Biệt Thự Song Lập Premier Villas: 54 căn | 2 tầng | 120m² (8x15m)\n• Biệt Thự Liền Kề Grand Villas: 28 căn | 2 tầng | 120m² (8x15m)\n• Biệt Thự Song Lập Master Villas: 12 căn | 2 tầng | 170m² (10x17m)\n• Shoptel Thương Mại Elite Shop: 36 căn | 3 tầng | 90m² (6x15m)\n\n✨ GIÁ TRỊ KHÁC BIỆT:\n• Mỗi căn villa như một phòng dưỡng sinh thu nhỏ với sân vườn riêng (linh hoạt cải tạo bể bơi/BBQ)\n• Kiến trúc mở tối giản chuẩn Nhật (gỗ, đá tự nhiên, thiết bị kháng khuẩn), đón nắng gió tự nhiên\n• Thiết kế thân thiện người cao tuổi & xe lăn: không bậc cấp, tay vịn hỗ trợ, sàn chống trơn, nút gọi y tế khẩn cấp 24/7\n\n---\n🏢 Đơn vị phát triển: Công ty Cổ phần Tập đoàn Onsen Fuji\n📍 Vị trí dự án: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m)\n📌 Nguồn thông tin chính thức: Brochure Nam Ha Noi _ 260804.pdf (_view folder)\n📩 Đăng ký ngay để nhận trọn bộ mặt bằng, bảng giá & lịch tham quan dự án.",
+      "social_caption": "✨ PHỐI CẢNH PREMIER VILLAS – KHÔNG GIAN BIỆT LẬP DÀNH RIÊNG CHO CHỦ NHÂN TINH HOA TẠI LYNN TIMES NAM HÀ NỘI\n\nGiữa không gian xanh chiếm hơn 30% diện tích toàn khu, 130 căn biệt thự và shoptel phân khu Premier Villas (3,2ha) nổi bật với kiến trúc Nhật Bản tối giản, mộc mạc mà sang trọng.\n\n🏡 4 DÒNG SẢN PHẨM ĐẲNG CẤP:\n• Biệt Thự Song Lập Premier Villas: 54 căn | 2 tầng | 120m² (8x15m)\n• Biệt Thự Liền Kề Grand Villas: 28 căn | 2 tầng | 120m² (8x15m)\n• Biệt Thự Song Lập Master Villas: 12 căn | 2 tầng | 170m² (10x17m)\n• Shoptel Thương Mại Elite Shop: 36 căn | 3 tầng | 90m² (6x15m)\n\n✨ GIÁ TRỊ KHÁC BIỆT:\n• Mỗi căn villa như một phòng dưỡng sinh thu nhỏ với sân vườn riêng (linh hoạt cải tạo bể bơi/BBQ)\n• Kiến trúc mở tối giản chuẩn Nhật (gỗ, đá tự nhiên, thiết bị kháng khuẩn), đón nắng gió tự nhiên\n• Thiết kế thân thiện người cao tuổi & xe lăn: không bậc cấp, tay vịn hỗ trợ, sàn chống trơn, nút gọi y tế khẩn cấp 24/7\n\n📩 Inbox hoặc để lại SĐT ngay hôm nay để nhận bảng hàng đẹp & chính sách ưu đãi đợt đầu!\n#PhoiCanhPremierVillas #BietThuKhoangNong #LynnTimesNamHaNoi #OnsenFuji #EliteShop"
+    },
+    {
+      "topic_key": "phoi_canh_tong_quan",
+      "topic_label": "Phối cảnh Tổng quan Lynn Times Onsen Retreat Nam Hà Nội",
+      "image_count": 3,
+      "sample_images": [
+        {
+          "id": "1JrQXTqxzDqrkuwyydsacUgbXrNXETNDK",
+          "name": "Bản sao của 8.Villa song lap_FINAL.jpg",
+          "folder_path": "2. Phối cảnh dự án/3 ảnh phối cảnh",
+          "drive_url": "https://drive.google.com/file/d/1JrQXTqxzDqrkuwyydsacUgbXrNXETNDK/view"
+        },
+        {
+          "id": "17tvU5VlJoOb_gqzdknzRD0VH2aw3XDUp",
+          "name": "Bản sao của PC01 TT ngay.jpg",
+          "folder_path": "2. Phối cảnh dự án/3 ảnh phối cảnh",
+          "drive_url": "https://drive.google.com/file/d/17tvU5VlJoOb_gqzdknzRD0VH2aw3XDUp/view"
+        },
+        {
+          "id": "139_8WdcsLVjuc3-FjpCzIg3q36qkzS_N",
+          "name": "Bản sao của PC06 cafe (1).png",
+          "folder_path": "2. Phối cảnh dự án/3 ảnh phối cảnh",
+          "drive_url": "https://drive.google.com/file/d/139_8WdcsLVjuc3-FjpCzIg3q36qkzS_N/view"
+        }
+      ],
+      "all_image_ids": [
+        "1JrQXTqxzDqrkuwyydsacUgbXrNXETNDK",
+        "17tvU5VlJoOb_gqzdknzRD0VH2aw3XDUp",
+        "139_8WdcsLVjuc3-FjpCzIg3q36qkzS_N"
+      ],
+      "san_bds_titles": [
+        "Tổng quan Lynn Times Onsen Retreat Nam Hà Nội (5,9ha) – Làng trị liệu khoáng nóng cạnh BV Bạch Mai CS2",
+        "Ra mắt Dự án Lynn Times Nam Hà Nội – Hơn 1.200 Biệt thự, Shoptel & Căn hộ trị liệu chuẩn Nhật Onsen Fuji",
+        "Lynn Times Onsen Retreat Nam Hà Nội: Quần thể BĐS trị liệu khoáng nóng & y tế 24/7 cửa ngõ phía Nam Thủ đô"
+      ],
+      "website_article": "# LYNN TIMES ONSEN RETREAT NAM HÀ NỘI – LÀNG TRỊ LIỆU GIỮA TRUNG TÂM Y TẾ VÙNG THỦ ĐÔ\n\nĐược phát triển bởi Công ty Cổ phần Tập đoàn Onsen Fuji, Lynn Times Onsen Retreat Nam Hà Nội quy mô 5,9 ha (>30% cây xanh & cảnh quan) mang đến hơn 1.200 sản phẩm bất động sản trị liệu lấy cảm hứng từ tinh hoa Onsen Nhật Bản.\n\n🏘️ HAI PHÂN KHU CỘNG HƯỞNG:\n• Premier Villas (3,2ha – 130 căn thấp tầng): Biệt thự Song lập 120–170m², Liền kề 120m², Shoptel 90m².\n• Thera Home (2,7ha – cao tầng): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n\n📍 VỊ TRÍ ĐẮT GIÁ:\n• Cách Bệnh viện Bạch Mai cơ sở 2 chỉ 2km\n• Cách Bệnh viện Việt Đức cơ sở 2 chỉ 4km\n• Cách Trung tâm Phủ Lý 6km\n• Cách KCN Châu Sơn 9km, KCN Thanh Liêm 11km, KCN Đồng Văn 19km, KCN Thái Hà 21km\n\n---\n🏢 Đơn vị phát triển: Công ty Cổ phần Tập đoàn Onsen Fuji\n📍 Vị trí dự án: Xã Liêm Hà, tỉnh Ninh Bình (Mặt đường QL 21B Phủ Lý – Mỹ Lộc, lộ giới 73m)\n📌 Nguồn thông tin chính thức: Brochure Nam Ha Noi _ 260804.pdf (_view folder)\n📩 Đăng ký ngay để nhận trọn bộ mặt bằng, bảng giá & lịch tham quan dự án.",
+      "social_caption": "✨ LYNN TIMES ONSEN RETREAT NAM HÀ NỘI – LÀNG TRỊ LIỆU GIỮA TRUNG TÂM Y TẾ VÙNG THỦ ĐÔ\n\nĐược phát triển bởi Công ty Cổ phần Tập đoàn Onsen Fuji, Lynn Times Onsen Retreat Nam Hà Nội quy mô 5,9 ha (>30% cây xanh & cảnh quan) mang đến hơn 1.200 sản phẩm bất động sản trị liệu lấy cảm hứng từ tinh hoa Onsen Nhật Bản.\n\n🏘️ HAI PHÂN KHU CỘNG HƯỞNG:\n• Premier Villas (3,2ha – 130 căn thấp tầng): Biệt thự Song lập 120–170m², Liền kề 120m², Shoptel 90m².\n• Thera Home (2,7ha – cao tầng): 1.040 căn hộ trị liệu có chăm sóc y tế 24/7 & 82 căn shoptel khối đế.\n\n📍 VỊ TRÍ ĐẮT GIÁ:\n• Cách Bệnh viện Bạch Mai cơ sở 2 chỉ 2km\n• Cách Bệnh viện Việt Đức cơ sở 2 chỉ 4km\n• Cách Trung tâm Phủ Lý 6km\n• Cách KCN Châu Sơn 9km, KCN Thanh Liêm 11km, KCN Đồng Văn 19km, KCN Thái Hà 21km\n\n📩 Inbox hoặc để lại SĐT ngay hôm nay để nhận bảng hàng đẹp & chính sách ưu đãi đợt đầu!\n#LynnTimesOnsenRetreat #LynnTimesNamHaNoi #OnsenFuji #LangTriLieu #BatDongSanNamHaNoi"
+    }
+  ]
+}
