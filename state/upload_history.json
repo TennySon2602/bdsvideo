@@ -1,6 +1,6 @@
 {
-  "next_slot_index": 2,
-  "last_post_at": "2026-12-23T19:16:56.562283+00:00",
+  "next_slot_index": 0,
+  "last_post_at": "2026-12-24T08:00:12.459589+00:00",
   "posts_log": [
     {
       "slot": "normal_video",
@@ -13,6 +13,12 @@
       "item": "Copy of BRAND 7 ( KHÔNG HOTLINE ).mov",
       "post_url": "https://www.facebook.com/reel/2854000595055451",
       "uploaded_at": "2026-12-23T19:16:56.562283+00:00"
+    },
+    {
+      "slot": "image_album",
+      "item": "Mặt bằng Phân khu Cao tầng Thera Home",
+      "post_url": "https://www.facebook.com/1564472036745686_122107243383587489",
+      "uploaded_at": "2026-12-24T08:00:12.459589+00:00"
     }
   ],
   "short_video_history": [
@@ -36,5 +42,15 @@
       "post_url": "https://www.facebook.com/1564472036745686/videos/2305396730410142"
     }
   ],
-  "image_post_history": []
+  "image_post_history": [
+    {
+      "topic_key": "mat_bang_cao_tang",
+      "topic_label": "Mặt bằng Phân khu Cao tầng Thera Home",
+      "photo_count": 5,
+      "uploaded_at": "2026-12-24T08:00:12.459576+00:00",
+      "destination": "facebook_photo_album",
+      "post_url": "https://www.facebook.com/1564472036745686_122107243383587489",
+      "first_comment_id": ""
+    }
+  ]
 }
