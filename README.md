@@ -43,5 +43,19 @@ Pipeline tự động quản lý, sinh nội dung chuẩn BĐS và điều phố
 .\.venv\Scripts\python.exe pipeline.py --mode dry-run
 ```
 
-## 4. Tùy chọn làm mới câu chữ bằng AI (không bắt buộc)
+## 4. Tự động đăng TikTok (Zernio / Upload-Post)
+
+Pipeline đã hỗ trợ sẵn workflow độc lập `.github/workflows/tiktok_auto_poster.yml` (lịch chống spam: **11:30** & **20:30** VN, cách nhau 9 giờ, tự luân phiên **Short Video không hotline → Album Ảnh Photo Mode → Video thường**, trạng thái riêng tại `state/tiktok_history.json`):
+
+```powershell
+# Kiểm tra kết nối TikTok
+.\.venv\Scripts\python.exe pipeline.py --mode tt-check
+
+# Chạy 1 lượt tự động luân phiên TikTok
+.\.venv\Scripts\python.exe pipeline.py --mode tt-auto --force
+```
+
+Chỉ cần thêm secret `ZERNIO_API_KEY` (từ https://zernio.com — có gói miễn phí) vào GitHub Secrets của repo `TennySon2602/bdsvideo`.
+
+## 5. Tùy chọn làm mới câu chữ bằng AI (không bắt buộc)
 Thiết lập biến môi trường `GEMINI_API_KEY` hoặc `OPENAI_API_KEY` nếu muốn sinh thêm biến thể mới cho mỗi lần chạy (vẫn neo chặt vào dữ liệu chuẩn trong `data/knowledge_base.json`).
