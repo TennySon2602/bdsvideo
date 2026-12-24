@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bds_ha_nam_phu_ly",
+    "name": "Hội Mua Bán Bất Động Sản Hà Nam – Phủ Lý (Thay link nhóm thật của bạn)",
+    "url": "https://www.facebook.com/search/groups/?q=bat%20dong%20san%20ha%20nam",
+    "allow_phone": true,
+    "preferred_angle": "dau_tu_benh_vien",
+    "notes": "Nhóm địa phương Hà Nam / Phủ Lý — nhấn mạnh khoảng cách 2km Bạch Mai CS2, 6km Phủ Lý"
+  },
+  {
+    "id": "bds_ninh_binh_nam_ha_noi",
+    "name": "Cộng Đồng Bất Động Sản Ninh Bình – Nam Hà Nội",
+    "url": "https://www.facebook.com/search/groups/?q=bat%20dong%20san%20ninh%20binh",
+    "allow_phone": true,
+    "preferred_angle": "mat_bang_quy_hoach",
+    "notes": "Nhóm khu vực Ninh Bình / Liêm Hà — nhấn mạnh quy hoạch 5,9ha mặt QL 21B 73m"
+  },
+  {
+    "id": "dau_tu_bds_mien_bac",
+    "name": "Diễn Đàn Đầu Tư Bất Động Sản Miền Bắc (Nhóm duyệt kỹ – không SĐT)",
+    "url": "https://www.facebook.com/search/groups/?q=dau%20tu%20bat%20dong%20san%20mien%20bac",
+    "allow_phone": false,
+    "preferred_angle": "cau_hoi_thao_luan",
+    "notes": "Nhóm lớn thường cấm để SĐT/link — dùng văn phong chia sẻ góc nhìn & hỏi thảo luận"
+  },
+  {
+    "id": "bds_nghi_duong_khoang_nong",
+    "name": "Hội Đầu Tư BĐS Nghỉ Dưỡng & Khoáng Nóng Ven Đô",
+    "url": "https://www.facebook.com/search/groups/?q=bat%20dong%20san%20nghi%20duong%20ven%20do",
+    "allow_phone": true,
+    "preferred_angle": "nghi_duong_onsen",
+    "notes": "Nhấn mạnh tinh hoa Onsen Nhật Bản, Sora Onsen Park, 5 phòng Sauna & chủ đầu tư Onsen Fuji"
+  },
+  {
+    "id": "mua_ban_nha_dat_ha_noi",
+    "name": "Hội Mua Bán Nhà Đất & Chung Cư Hà Nội (Không SĐT)",
+    "url": "https://www.facebook.com/search/groups/?q=mua%20ban%20nha%20dat%20ha%20noi",
+    "allow_phone": false,
+    "preferred_angle": "duong_gia_y_te",
+    "notes": "Tệp gia đình Hà Nội cách 50km — nhấn mạnh mua second-home chăm sóc bố mẹ, y tế 24/7"
+  },
+  {
+    "id": "dau_tu_shoptel_nha_pho",
+    "name": "Cộng Đồng Đầu Tư Shophouse – Shoptel & BĐS Dòng Tiền",
+    "url": "https://www.facebook.com/search/groups/?q=dau%20tu%20shophouse%20dong%20tien",
+    "allow_phone": true,
+    "preferred_angle": "shoptel_kinh_doanh",
+    "notes": "Nhấn mạnh Shoptel Elite Shop 90m² (3 tầng) & 82 Shoptel khối đế đón khách 2 BV + 4 KCN"
+  },
+  {
+    "id": "cho_thue_can_ho_chuyen_gia",
+    "name": "Đầu Tư Căn Hộ Cho Thuê – Dòng Tiền Ổn Định",
+    "url": "https://www.facebook.com/search/groups/?q=dau%20tu%20can%20ho%20cho%20thue",
+    "allow_phone": true,
+    "preferred_angle": "can_ho_vua_tui_tien",
+    "notes": "Nhấn mạnh 900 căn Suite 32–38m² Thera Home, dễ cho y bác sĩ & chuyên gia 4 KCN thuê"
+  },
+  {
+    "id": "review_du_an_bds_vn",
+    "name": "Review Dự Án Bất Động Sản Việt Nam (Thảo luận – Không SĐT)",
+    "url": "https://www.facebook.com/search/groups/?q=review%20du%20an%20bat%20dong%20san",
+    "allow_phone": false,
+    "preferred_angle": "tong_quan_cdt",
+    "notes": "Văn phong review khách quan dựa trên thông số thực tế Brochure để dễ qua duyệt Admin"
+  }
+]

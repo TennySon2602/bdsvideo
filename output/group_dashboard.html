@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bảng Đăng Hội Nhóm BĐS — Lynn Times Nam Hà Nội</title>
+<style>
+  :root {
+    --bg: #0f172a; --card: #1e293b; --muted: #94a3b8; --text: #f8fafc;
+    --accent: #38bdf8; --green: #22c55e; --amber: #f59e0b; --red: #ef4444; --border: #334155;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); }
+  header { background: linear-gradient(135deg, #0c4a6e, #1e293b); padding: 20px 28px; border-bottom: 1px solid var(--border); }
+  header h1 { margin: 0 0 6px; font-size: 22px; }
+  .sub { color: #cbd5e1; font-size: 13px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .badge { background: rgba(56,189,248,0.16); color: var(--accent); border: 1px solid rgba(56,189,248,0.35); padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+  .badge.green { background: rgba(34,197,94,0.16); color: #4ade80; border-color: rgba(34,197,94,0.35); }
+  .badge.amber { background: rgba(245,158,11,0.16); color: #fbbf24; border-color: rgba(245,158,11,0.35); }
+  .container { max-width: 1240px; margin: 0 auto; padding: 20px; }
+  .toolbar { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+  .toolbar-left, .toolbar-right { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  select, input[type="text"] { background: #0f172a; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; font-size: 14px; }
+  select { min-width: 300px; }
+  button { cursor: pointer; border: none; border-radius: 8px; padding: 9px 14px; font-size: 13px; font-weight: 600; transition: 0.15s; }
+  .btn-primary { background: var(--accent); color: #082f49; }
+  .btn-primary:hover { filter: brightness(1.1); }
+  .btn-green { background: var(--green); color: #052e16; }
+  .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
+  .btn-outline:hover { background: #334155; }
+  .btn-amber { background: var(--amber); color: #451a03; }
+  .btn-danger { background: rgba(239,68,68,0.18); color: #fca5a5; border: 1px solid rgba(239,68,68,0.4); }
+  .pacing-bar { background: rgba(245,158,11,0.12); border: 1px solid rgba(245,158,11,0.35); color: #fde68a; padding: 10px 16px; border-radius: 10px; margin-bottom: 18px; font-size: 13px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(520px, 1fr)); gap: 16px; }
+  @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .card.done { border-color: rgba(34,197,94,0.6); opacity: 0.85; }
+  .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  .card-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; }
+  .meta { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px; }
+  textarea.post-box { width: 100%; min-height: 215px; background: #0f172a; color: #e2e8f0; border: 1px solid var(--border); border-radius: 8px; padding: 12px; font-size: 13.5px; line-height: 1.5; font-family: inherit; resize: vertical; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .modal-bg { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.7); align-items: center; justify-content: center; z-index: 50; padding: 16px; }
+  .modal-bg.open { display: flex; }
+  .modal { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; width: 100%; max-width: 560px; display: flex; flex-direction: column; gap: 12px; }
+  .field { display: flex; flex-direction: column; gap: 5px; font-size: 13px; }
+  .toast { position: fixed; bottom: 20px; right: 20px; background: #16a34a; color: white; padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: 13px; display: none; z-index: 99; box-shadow: 0 8px 24px rgba(0,0,0,0.4); }
+</style>
+</head>
+<body>
+<header>
+  <h1>🏘️ Bảng Điều Khiển Đăng Hội Nhóm BĐS — Lynn Times Onsen Retreat Nam Hà Nội</h1>
+  <div class="sub">
+    <span class="badge">BẢN XEM TRƯỚC TĨNH (Chạy mo_bang_dang_nhom.bat để tải ảnh & lưu nhóm)</span>
+    <span class="badge green" id="progressBadge">Hôm nay: 0 nhóm</span>
+    <span class="badge amber">Khuyến nghị chống spam: 5–8 nhóm/ngày • nghỉ 2–3 phút/nhóm</span>
+  </div>
+</header>
+
+<div class="container">
+  <div class="toolbar">
+    <div class="toolbar-left">
+      <label style="font-size:13px;color:var(--muted)">Chủ đề đẩy hôm nay:</label>
+      <select id="topicSelect"></select>
+      <button class="btn-outline" id="btnShuffle">🔀 Đổi câu chữ mới</button>
+    </div>
+    <div class="toolbar-right">
+      <button class="btn-amber" id="btnPackImages">📦 Tải & Chuẩn bị bộ ảnh (Drive)</button>
+      <button class="btn-primary" id="btnAddGroup">+ Thêm / Sửa Nhóm BĐS</button>
+    </div>
+  </div>
+
+  <div class="pacing-bar" id="pacingBar">
+    <span>🛡️ <b>Mẹo đăng an toàn & duyệt cao:</b> Mỗi nhóm đã có góc viết riêng + tự ẩn SĐT ở nhóm cấm SĐT. Bấm <b>Copy bài</b> → <b>Mở Nhóm</b> → dán bài + kéo ảnh từ thư mục ảnh vào.</span>
+    <span id="cooldownTimer" style="font-weight:700"></span>
+  </div>
+
+  <div class="grid" id="cardsGrid"></div>
+</div>
+
+<!-- Modal Add/Edit Group -->
+<div class="modal-bg" id="groupModal">
+  <div class="modal">
+    <h3 style="margin:0" id="modalTitle">Thêm Nhóm Bất Động Sản</h3>
+    <input type="hidden" id="editGroupId" />
+    <div class="field">
+      <label>Tên nhóm Facebook</label>
+      <input type="text" id="gName" placeholder="VD: Hội Mua Bán Nhà Đất Hà Nam - Phủ Lý" />
+    </div>
+    <div class="field">
+      <label>Link nhóm Facebook (dán URL thật của nhóm)</label>
+      <input type="text" id="gUrl" placeholder="https://www.facebook.com/groups/..." />
+    </div>
+    <div class="field">
+      <label>Góc tiếp cận nội dung</label>
+      <select id="gAngle"></select>
+    </div>
+    <div class="field">
+      <label><input type="checkbox" id="gAllowPhone" checked /> Nhóm cho phép để Hotline / Zalo (0912 216 201)</label>
+    </div>
+    <div class="field">
+      <label>Ghi chú riêng (tùy chọn)</label>
+      <input type="text" id="gNotes" placeholder="VD: Admin duyệt lúc 19h, nên kèm 4 ảnh mặt bằng" />
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:6px">
+      <button class="btn-outline" id="btnCancelModal">Hủy</button>
+      <button class="btn-primary" id="btnSaveGroup">💾 Lưu nhóm</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const LIVE_SERVER = false;
+let PLAN = {"today": "2026-12-24", "selected_topic": {"key": "mat_bang_cao_tang", "label": "Mặt bằng Phân khu Cao tầng Thera Home", "kind": "images", "image_count": 5, "sample_images": [{"id": "16n3lfRhaHI14zHFOqBzofmJi30hOOXG0", "name": "Hà Nam - Mặt bằng Khối đế.jpg", "folder_path": "3. Mặt bằng/Cao tầng/Khối đế", "drive_url": "https://drive.google.com/file/d/16n3lfRhaHI14zHFOqBzofmJi30hOOXG0/view"}, {"id": "1ejat29YjM1LrUnY15AzlSiIMuHOtPnhf", "name": "Hà Nam - Mặt bằng tầng 2 web.jpg", "folder_path": "3. Mặt bằng/Cao tầng/Tầng 2", "drive_url": "https://drive.google.com/file/d/1ejat29YjM1LrUnY15AzlSiIMuHOtPnhf/view"}, {"id": "1Y-HggiZwt53_Fzs7ojC9PCWHlTzBxxYO", "name": "Hà Nam - Mặt bằng tầng 2.jpg", "folder_path": "3. Mặt bằng/Cao tầng/Tầng 2", "drive_url": "https://drive.google.com/file/d/1Y-HggiZwt53_Fzs7ojC9PCWHlTzBxxYO/view"}, {"id": "1naWe95xO95ZMCWkMSeUY9l3Orwx8d2Qh", "name": "Hà Nam - Mặt bằng tầng 3-10 web.jpg", "folder_path": "3. Mặt bằng/Cao tầng/Tầng 3-10", "drive_url": "https://drive.google.com/file/d/1naWe95xO95ZMCWkMSeUY9l3Orwx8d2Qh/view"}, {"id": "1VCi7G4UMRKnOjcmZo3dVeGtwhRSZf3q-", "name": "Hà Nam - Mặt bằng tầng 3-10.jpg", "folder_path": "3. Mặt bằng/Cao tầng/Tầng 3-10", "drive_url": "https://drive.google.com/file/d/1VCi7G4UMRKnOjcmZo3dVeGtwhRSZf3q-/view"}]}, "topics": [{"key": "latest_fanpage_post", "label": "Bài mới nhất trên Fanpage (short_video): Copy of BRAND 7 ( KHÔNG HOTLINE ).mov", "kind": "fanpage_share", "post_url": "https://www.facebook.com/reel/2854000595055451", "item_title": "Copy of BRAND 7 ( KHÔNG HOTLINE ).mov", "image_count": 0, "sample_images": []}, {"key": "mat_bang_cao_tang", "label": "Mặt bằng Phân khu Cao tầng Thera Home", "kind": "images", "image_count": 5, "sample_images": [{"id": "16n3lfRhaHI14zHFOqBzofmJi30hOOXG0", "name": "Hà Nam - Mặt bằng Khối đế.jpg", "folder_path": "3. Mặt bằng/Cao tầng/Khối đế", "drive_url": "https://drive.google.com/file/d/16n3lfRhaHI14zHFOqBzofmJi30hOOXG0/view"}, {"id": "1ejat29YjM1LrUnY15AzlSiIMuHOtPnhf", "name": "Hà Nam - Mặt bằng tầng 2 web.jpg", "folder_path": "3. Mặt bằng/Cao tầng/Tầng 2", "drive_url": "https://drive.google.com/file/d/1ejat29YjM1LrUnY15AzlSiIMuHOtPnhf/view"}, {"id": "1Y-HggiZwt53_Fzs7ojC9PCWHlTzBxxYO", "name": "Hà Nam - Mặt bằng tầng 2.jpg", "folder_path": "3. Mặt bằng/Cao tầng/Tầng 2", "drive_url": "https://drive.google.com/file/d/1Y-HggiZwt53_Fzs7ojC9PCWHlTzBxxYO/view"}, {"id": "1naWe95xO95ZMCWkMSeUY9l3Orwx8d2Qh", "name": "Hà Nam - Mặt bằng tầng 3-10 web.jpg", "folder_path": "3. Mặt bằng/Cao tầng/Tầng 3-10", "drive_url": "https://drive.google.com/file/d/1naWe95xO95ZMCWkMSeUY9l3Orwx8d2Qh/view"}, {"id": "1VCi7G4UMRKnOjcmZo3dVeGtwhRSZf3q-", "name": "Hà Nam - Mặt bằng tầng 3-10.jpg", "folder_path": "3. Mặt bằng/Cao tầng/Tầng 3-10", "drive_url": "https://drive.google.com/file/d/1VCi7G4UMRKnOjcmZo3dVeGtwhRSZf3q-/view"}]}, {"key": "mat_bang_thap_tang", "label": "Mặt bằng Phân khu Thấp tầng Premier Villas", "kind": "images", "image_count": 3, "sample_images": [{"id": "1vdV4mtJ56g1Eo_ZZI4G9-caQ4e1s0Rzn", "name": "Mặt bằng khu thấp tầng + diện tích.jpg", "folder_path": "3. Mặt bằng/Thấp tầng", "drive_url": "https://drive.google.com/file/d/1vdV4mtJ56g1Eo_ZZI4G9-caQ4e1s0Rzn/view"}, {"id": "1Bee0l33NFX8TKktvjXyIAa3Xaq9bNoyw", "name": "Mặt bằng khu thấp tầng-original.jpg", "folder_path": "3. Mặt bằng/Thấp tầng", "drive_url": "https://drive.google.com/file/d/1Bee0l33NFX8TKktvjXyIAa3Xaq9bNoyw/view"}, {"id": "1sr5soE_dEsymCsScs13FSFlsrldWDooz", "name": "Mặt bằng khu thấp tầng.jpg", "folder_path": "3. Mặt bằng/Thấp tầng", "drive_url": "https://drive.google.com/file/d/1sr5soE_dEsymCsScs13FSFlsrldWDooz/view"}]}, {"key": "mat_bang_tien_ich", "label": "Mặt bằng Hệ sinh thái Tiện ích Trị liệu", "kind": "images", "image_count": 2, "sample_images": [{"id": "1czVVOjPZucGvxgogJkTV7sXK9WL1DLqZ", "name": "mặt bằng tiện ích + chú thích.png", "folder_path": "3. Mặt bằng/Tiện ích", "drive_url": "https://drive.google.com/file/d/1czVVOjPZucGvxgogJkTV7sXK9WL1DLqZ/view"}, {"id": "1aEE6o1zqeGAJjuTar_f9KjFj6_0GPbZJ", "name": "mặt bằng tiện ích.jpg", "folder_path": "3. Mặt bằng/Tiện ích", "drive_url": "https://drive.google.com/file/d/1aEE6o1zqeGAJjuTar_f9KjFj6_0GPbZJ/view"}]}, {"key": "mat_bang_vi_tri", "label": "Bản đồ Vị trí & Kết nối Hạ tầng Nam Hà Nội", "kind": "images", "image_count": 3, "sample_images": [{"id": "1urPW8yO_MUQ1W6atGjlQN5SsRX0Y4UTK", "name": "map có nền.png", "folder_path": "3. Mặt bằng/Map", "drive_url": "https://drive.google.com/file/d/1urPW8yO_MUQ1W6atGjlQN5SsRX0Y4UTK/view"}, {"id": "1lZfmHutW2pVA0ar_HFzhIGh9qPPDHOgj", "name": "map không nền.png", "folder_path": "3. Mặt bằng/Map", "drive_url": "https://drive.google.com/file/d/1lZfmHutW2pVA0ar_HFzhIGh9qPPDHOgj/view"}, {"id": "1aV4efNMNUAhMw7Z5wpvdOk0jA2qsjdbY", "name": "road.png", "folder_path": "3. Mặt bằng/Map", "drive_url": "https://drive.google.com/file/d/1aV4efNMNUAhMw7Z5wpvdOk0jA2qsjdbY/view"}]}, {"key": "phoi_canh_can_ho_mau", "label": "Phối cảnh & Nội thất Căn hộ mẫu Cao tầng Thera Home", "kind": "images", "image_count": 8, "sample_images": [{"id": "184YEAIw_2k5QXq8miFAGZs7xG7tTMkDl", "name": "2.effectsResult.jpg", "folder_path": "2. Phối cảnh dự án/26.10.17_Thêm nút bấm", "drive_url": "https://drive.google.com/file/d/184YEAIw_2k5QXq8miFAGZs7xG7tTMkDl/view"}, {"id": "1gxFG4QE7UvZirnMNMCAmIiAJpPvk1jjH", "name": "3.effectsResult.jpg", "folder_path": "2. Phối cảnh dự án/26.10.17_Thêm nút bấm", "drive_url": "https://drive.google.com/file/d/1gxFG4QE7UvZirnMNMCAmIiAJpPvk1jjH/view"}, {"id": "1rC1XRyD3PELqtqOQJoVBZpEYh212IoAA", "name": "5.effectsResult---Copy.jpg", "folder_path": "2. Phối cảnh dự án/26.10.17_Thêm nút bấm", "drive_url": "https://drive.google.com/file/d/1rC1XRyD3PELqtqOQJoVBZpEYh212IoAA/view"}, {"id": "1oXa5PmePUvEAnFjKWMKSoif7VIc9MfZF", "name": "5.effectsResult.jpg", "folder_path": "2. Phối cảnh dự án/26.10.17_Thêm nút bấm", "drive_url": "https://drive.google.com/file/d/1oXa5PmePUvEAnFjKWMKSoif7VIc9MfZF/view"}, {"id": "1NSexrbpTBa8wy9sMTrQ8j9hGnnZxnzl4", "name": "2.effectsResult.jpg", "folder_path": "2. Phối cảnh dự án/Ảnh căn hộ mẫu cao tầng có nút bấm khẩn cấp", "drive_url": "https://drive.google.com/file/d/1NSexrbpTBa8wy9sMTrQ8j9hGnnZxnzl4/view"}, {"id": "15TBzp03XVXxfRJHgBrqnlAzedxinl3Lw", "name": "3.effectsResult.jpg", "folder_path": "2. Phối cảnh dự án/Ảnh căn hộ mẫu cao tầng có nút bấm khẩn cấp", "drive_url": "https://drive.google.com/file/d/15TBzp03XVXxfRJHgBrqnlAzedxinl3Lw/view"}, {"id": "1b6_8YSdugoCtNbRqxTs1HmOHlBVqEZCT", "name": "5.effectsResult---Copy.jpg", "folder_path": "2. Phối cảnh dự án/Ảnh căn hộ mẫu cao tầng có nút bấm khẩn cấp", "drive_url": "https://drive.google.com/file/d/1b6_8YSdugoCtNbRqxTs1HmOHlBVqEZCT/view"}, {"id": "1OQnn8fdlLB9NH0l3iE1b3AdzG37e7fd8", "name": "5.effectsResult.jpg", "folder_path": "2. Phối cảnh dự án/Ảnh căn hộ mẫu cao tầng có nút bấm khẩn cấp", "drive_url": "https://drive.google.com/file/d/1OQnn8fdlLB9NH0l3iE1b3AdzG37e7fd8/view"}]}, {"key": "phoi_canh_cao_tang", "label": "Phối cảnh Phân khu Cao tầng Thera Home", "kind": "images", "image_count": 22, "sample_images": [{"id": "1x9Tgt18eBOtEtW2gnol_5YhB-k8eYs9M", "name": "GDD1 (1)_Premier.png", "folder_path": "2. Phối cảnh dự án/Cao tầng/Bóc mái cao tầng Hà Nam", "drive_url": "https://drive.google.com/file/d/1x9Tgt18eBOtEtW2gnol_5YhB-k8eYs9M/view"}, {"id": "1jKEZSLz5_-B1MS5hba4jFpCOw7EN-SEd", "name": "GDD2_Pre+.png", "folder_path": "2. Phối cảnh dự án/Cao tầng/Bóc mái cao tầng Hà Nam", "drive_url": "https://drive.google.com/file/d/1jKEZSLz5_-B1MS5hba4jFpCOw7EN-SEd/view"}, {"id": "1FL9vMDAAANkZxTpmKTqSgsgsdbEObJAb", "name": "PK2_Grand.png", "folder_path": "2. Phối cảnh dự án/Cao tầng/Bóc mái cao tầng Hà Nam", "drive_url": "https://drive.google.com/file/d/1FL9vMDAAANkZxTpmKTqSgsgsdbEObJAb/view"}, {"id": "1nkl4GmtaP34jPd-Yg4_rzipLJkm81vMX", "name": "PT3_Suite.png", "folder_path": "2. Phối cảnh dự án/Cao tầng/Bóc mái cao tầng Hà Nam", "drive_url": "https://drive.google.com/file/d/1nkl4GmtaP34jPd-Yg4_rzipLJkm81vMX/view"}, {"id": "1SB25Evjfdw2qFWJs3z_oDqf_JFzvkEvK", "name": "PC01 TT ngay.jpg", "folder_path": "2. Phối cảnh dự án/Cao tầng", "drive_url": "https://drive.google.com/file/d/1SB25Evjfdw2qFWJs3z_oDqf_JFzvkEvK/view"}, {"id": "1leINC7i_tXtiy_8JWmjnzkEy2y60PRcS", "name": "PC02 TT dem.jpg", "folder_path": "2. Phối cảnh dự án/Cao tầng", "drive_url": "https://drive.google.com/file/d/1leINC7i_tXtiy_8JWmjnzkEy2y60PRcS/view"}, {"id": "1Dc_h0oDDlXZNr6M2cWh7BnIhMJcv7bjY", "name": "PC03 TT Topdown.png", "folder_path": "2. Phối cảnh dự án/Cao tầng", "drive_url": "https://drive.google.com/file/d/1Dc_h0oDDlXZNr6M2cWh7BnIhMJcv7bjY/view"}, {"id": "1RmlzLvbn6Rby3GEw83zT959DCrMGtmYY", "name": "PC04 mat trc.jpg", "folder_path": "2. Phối cảnh dự án/Cao tầng", "drive_url": "https://drive.google.com/file/d/1RmlzLvbn6Rby3GEw83zT959DCrMGtmYY/view"}, {"id": "1XcvShNn7Dz5CCzJ1D7GTlrqn5Obo9xRR", "name": "PC05 loi vao chinh.png", "folder_path": "2. Phối cảnh dự án/Cao tầng", "drive_url": "https://drive.google.com/file/d/1XcvShNn7Dz5CCzJ1D7GTlrqn5Obo9xRR/view"}, {"id": "1Ic261rnkXghB1bzSEHkSCP7M0Ox1VXMK", "name": "PC06 cafe (1).png", "folder_path": "2. Phối cảnh dự án/Cao tầng", "drive_url": "https://drive.google.com/file/d/1Ic261rnkXghB1bzSEHkSCP7M0Ox1VXMK/view"}]}, {"key": "phoi_canh_thap_tang", "label": "Phối cảnh Phân khu Thấp tầng Premier Villas", "kind": "images", "image_count": 19, "sample_images": [{"id": "19KZIzjjoQ1UQyjod-3VNCQ9MmEq284P7", "name": "1.Topdown_FINAL.jpg", "folder_path": "2. Phối cảnh dự án/Thấp tầng", "drive_url": "https://drive.google.com/file/d/19KZIzjjoQ1UQyjod-3VNCQ9MmEq284P7/view"}, {"id": "1NoO9gGj_yFf9hPx-E31M2ontW2aS2uuA", "name": "10.Be boi SL cam 2_FINAL.jpg", "folder_path": "2. Phối cảnh dự án/Thấp tầng", "drive_url": "https://drive.google.com/file/d/1NoO9gGj_yFf9hPx-E31M2ontW2aS2uuA/view"}, {"id": "1ycTjxv2E5ezVfVmdkvSeVZ5Qpoz_-f3k", "name": "11.Be boi villa cam 1_FINAL.jpg", "folder_path": "2. Phối cảnh dự án/Thấp tầng", "drive_url": "https://drive.google.com/file/d/1ycTjxv2E5ezVfVmdkvSeVZ5Qpoz_-f3k/view"}, {"id": "1Bx_K-A6Jvd5pyoxunySlzeuk0ZcP7OuS", "name": "12.Be boi song lap cam 3_FINAL.jpg", "folder_path": "2. Phối cảnh dự án/Thấp tầng", "drive_url": "https://drive.google.com/file/d/1Bx_K-A6Jvd5pyoxunySlzeuk0ZcP7OuS/view"}, {"id": "1X7uaReiihpukiuSzPixXuBUGBGFnufZQ", "name": "13.Day pho BT_FINAL.jpg", "folder_path": "2. Phối cảnh dự án/Thấp tầng", "drive_url": "https://drive.google.com/file/d/1X7uaReiihpukiuSzPixXuBUGBGFnufZQ/view"}, {"id": "1C3KAO8_dfo8I6XU20WTBaqcOTi-_yn-U", "name": "14.BBQ_FINAL.jpg", "folder_path": "2. Phối cảnh dự án/Thấp tầng", "drive_url": "https://drive.google.com/file/d/1C3KAO8_dfo8I6XU20WTBaqcOTi-_yn-U/view"}, {"id": "1SyfKzJ3MBu6HK0nSTT4RMXkykyP-_-kE", "name": "15.Be boi tien ich_FINAL.jpg", "folder_path": "2. Phối cảnh dự án/Thấp tầng", "drive_url": "https://drive.google.com/file/d/1SyfKzJ3MBu6HK0nSTT4RMXkykyP-_-kE/view"}, {"id": "1F7Q6yIm20GeTeDUuDCI1ElI29L028Hd0", "name": "16.Suoi _FINAL.jpg", "folder_path": "2. Phối cảnh dự án/Thấp tầng", "drive_url": "https://drive.google.com/file/d/1F7Q6yIm20GeTeDUuDCI1ElI29L028Hd0/view"}, {"id": "1-IYc8o_m103esLOYilJ01ZXPfB0EhKPQ", "name": "17.Vuon-dao_FINAL-edit1.jpg", "folder_path": "2. Phối cảnh dự án/Thấp tầng", "drive_url": "https://drive.google.com/file/d/1-IYc8o_m103esLOYilJ01ZXPfB0EhKPQ/view"}, {"id": "1B0NzAeKkEM84BMbxziKVteash503fdnz", "name": "18.Vuon thien_FINAL.jpg", "folder_path": "2. Phối cảnh dự án/Thấp tầng", "drive_url": "https://drive.google.com/file/d/1B0NzAeKkEM84BMbxziKVteash503fdnz/view"}]}, {"key": "phoi_canh_tong_quan", "label": "Phối cảnh Tổng quan Lynn Times Onsen Retreat Nam Hà Nội", "kind": "images", "image_count": 3, "sample_images": [{"id": "1JrQXTqxzDqrkuwyydsacUgbXrNXETNDK", "name": "Bản sao của 8.Villa song lap_FINAL.jpg", "folder_path": "2. Phối cảnh dự án/3 ảnh phối cảnh", "drive_url": "https://drive.google.com/file/d/1JrQXTqxzDqrkuwyydsacUgbXrNXETNDK/view"}, {"id": "17tvU5VlJoOb_gqzdknzRD0VH2aw3XDUp", "name": "Bản sao của PC01 TT ngay.jpg", "folder_path": "2. Phối cảnh dự án/3 ảnh phối cảnh", "drive_url": "https://drive.google.com/file/d/17tvU5VlJoOb_gqzdknzRD0VH2aw3XDUp/view"}, {"id": "139_8WdcsLVjuc3-FjpCzIg3q36qkzS_N", "name": "Bản sao của PC06 cafe (1).png", "folder_path": "2. Phối cảnh dự án/3 ảnh phối cảnh", "drive_url": "https://drive.google.com/file/d/139_8WdcsLVjuc3-FjpCzIg3q36qkzS_N/view"}]}], "angles": {"dau_tu_benh_vien": "Đầu tư đón sóng 2 BV tuyến TW (Bạch Mai CS2 – Việt Đức CS2)", "mat_bang_quy_hoach": "Chia sẻ mặt bằng & cơ cấu sản phẩm chi tiết", "cau_hoi_thao_luan": "Hỏi thảo luận cộng đồng (tỷ lệ duyệt & comment cao nhất)", "nghi_duong_onsen": "Nghỉ dưỡng khoáng nóng Onsen chuẩn Nhật", "duong_gia_y_te": "Mua an dưỡng cho bố mẹ – Y tế 24/7", "shoptel_kinh_doanh": "Shoptel kinh doanh mặt đường QL 21B & 4 KCN", "can_ho_vua_tui_tien": "Căn hộ Suite 32–38m² dễ khai thác cho thuê", "tong_quan_cdt": "Review khách quan quy mô 5,9ha & CĐT Onsen Fuji"}, "posted_today_count": 0, "cards": [{"group": {"id": "bds_ha_nam_phu_ly", "name": "Hội Mua Bán Bất Động Sản Hà Nam – Phủ Lý (Thay link nhóm thật của bạn)", "url": "https://www.facebook.com/search/groups/?q=bat%20dong%20san%20ha%20nam", "allow_phone": true, "preferred_angle": "dau_tu_benh_vien", "notes": "Nhóm địa phương Hà Nam / Phủ Lý — nhấn mạnh khoảng cách 2km Bạch Mai CS2, 6km Phủ Lý"}, "angle_label": "Đầu tư đón sóng 2 BV tuyến TW (Bạch Mai CS2 – Việt Đức CS2)", "post_text": "🔥 GÓC NHÌN ĐẦU TƯ NAM HÀ NỘI: Cách BV Bạch Mai CS2 chỉ 2km & Việt Đức CS2 chỉ 4km đang có quỹ căn BĐS trị liệu chuẩn Nhật rất đáng chú ý!\n\n🏢 Thông số phân khu Cao tầng Thera Home (2,7 ha – 1040 căn hộ trị liệu + 82 shoptel):\n• Căn hộ Suite: 900 căn | 32,33m² – 38,52m²\n• Căn hộ Grand: 34 căn | 48,48m² – 68,21m²\n• Căn hộ Premier: 36 căn | 69,23m²\n• Căn hộ Premier+: 70 căn | 85,36m² – 86,54m²\n\n📩 Anh/chị cần bộ Brochure PDF nét gốc, mặt bằng chi tiết & bảng giá mới nhất cứ comment bên dưới hoặc nhắn trực tiếp:\n📞 Hotline / Zalo: 0912 216 201 (+84 91 221 62 01)\n💬 Zalo nhanh: https://zalo.me/0912216201\n\n#LynnTimesNamHaNoi #OnsenFuji #BatDongSanNamHaNoi #BachMaiCoSo2", "char_count": 667, "posted_today": false, "pack_dir": "", "pack_photo_count": 0}, {"group": {"id": "bds_ninh_binh_nam_ha_noi", "name": "Cộng Đồng Bất Động Sản Ninh Bình – Nam Hà Nội", "url": "https://www.facebook.com/search/groups/?q=bat%20dong%20san%20ninh%20binh", "allow_phone": true, "preferred_angle": "mat_bang_quy_hoach", "notes": "Nhóm khu vực Ninh Bình / Liêm Hà — nhấn mạnh quy hoạch 5,9ha mặt QL 21B 73m"}, "angle_label": "Chia sẻ mặt bằng & cơ cấu sản phẩm chi tiết", "post_text": "🗺️ Tổng hợp mặt bằng quy hoạch 2 phân khu Premier Villas & Thera Home (hơn 1.200 sản phẩm) mặt đường QL 21B lộ giới 73m để anh/chị dễ so sánh:\n\n🏢 Thông số phân khu Cao tầng Thera Home (2,7 ha – 1040 căn hộ trị liệu + 82 shoptel):\n• Căn hộ Suite: 900 căn | 32,33m² – 38,52m²\n• Căn hộ Grand: 34 căn | 48,48m² – 68,21m²\n• Căn hộ Premier: 36 căn | 69,23m²\n• Căn hộ Premier+: 70 căn | 85,36m² – 86,54m²\n\n👉 Em có sẵn trọn bộ file mặt bằng từng tầng, quỹ căn đẹp & lịch hỗ trợ xem thực tế dự án.\n📞 Liên hệ / Zalo: 0912 216 201 (+84 91 221 62 01) | https://zalo.me/0912216201\n\n#LynnTimesOnsenRetreat #PremierVillas #TheraHome #BatDongSanTriLieu", "char_count": 636, "posted_today": false, "pack_dir": "", "pack_photo_count": 0}, {"group": {"id": "dau_tu_bds_mien_bac", "name": "Diễn Đàn Đầu Tư Bất Động Sản Miền Bắc (Nhóm duyệt kỹ – không SĐT)", "url": "https://www.facebook.com/search/groups/?q=dau%20tu%20bat%20dong%20san%20mien%20bac", "allow_phone": false, "preferred_angle": "cau_hoi_thao_luan", "notes": "Nhóm lớn thường cấm để SĐT/link — dùng văn phong chia sẻ góc nhìn & hỏi thảo luận"}, "angle_label": "Hỏi thảo luận cộng đồng (tỷ lệ duyệt & comment cao nhất)", "post_text": "🧐 Giữa phân khu Thấp tầng Premier Villas (130 căn biệt thự/shoptel) và Căn hộ trị liệu Thera Home (32–86m²), theo các anh/chị dòng nào dễ thanh khoản hơn trong 2–3 năm tới khi khu y tế vận hành mạnh?\n\n🏢 Thông số phân khu Cao tầng Thera Home (2,7 ha – 1040 căn hộ trị liệu + 82 shoptel):\n• Căn hộ Suite: 900 căn | 32,33m² – 38,52m²\n• Căn hộ Grand: 34 căn | 48,48m² – 68,21m²\n• Căn hộ Premier: 36 căn | 69,23m²\n• Căn hộ Premier+: 70 căn | 85,36m² – 86,54m²\n\n🤝 Rất mong nhận thêm đánh giá thực tế từ các anh/chị trong nhóm. Cần bộ thông số chi tiết từng phân khu cứ comment 'Quan tâm' em gửi qua tin nhắn nhé!\n\n#LynnTimesNamHaNoi #BatDongSanNamHaNoi #DauTuBDS", "char_count": 656, "posted_today": false, "pack_dir": "", "pack_photo_count": 0}, {"group": {"id": "bds_nghi_duong_khoang_nong", "name": "Hội Đầu Tư BĐS Nghỉ Dưỡng & Khoáng Nóng Ven Đô", "url": "https://www.facebook.com/search/groups/?q=bat%20dong%20san%20nghi%20duong%20ven%20do", "allow_phone": true, "preferred_angle": "nghi_duong_onsen", "notes": "Nhấn mạnh tinh hoa Onsen Nhật Bản, Sora Onsen Park, 5 phòng Sauna & chủ đầu tư Onsen Fuji"}, "angle_label": "Nghỉ dưỡng khoáng nóng Onsen chuẩn Nhật", "post_text": "♨️ Không cần đi xa hàng trăm km – ngay cửa ngõ Nam Hà Nội (cách Thủ đô 50km) sắp có trọn một 'Làng trị liệu khoáng nóng chuẩn Nhật' Lynn Times Onsen Retreat!\n\n🏢 Thông số phân khu Cao tầng Thera Home (2,7 ha – 1040 căn hộ trị liệu + 82 shoptel):\n• Căn hộ Suite: 900 căn | 32,33m² – 38,52m²\n• Căn hộ Grand: 34 căn | 48,48m² – 68,21m²\n• Căn hộ Premier: 36 căn | 69,23m²\n• Căn hộ Premier+: 70 căn | 85,36m² – 86,54m²\n\n📩 Anh/chị cần bộ Brochure PDF nét gốc, mặt bằng chi tiết & bảng giá mới nhất cứ comment bên dưới hoặc nhắn trực tiếp:\n📞 Hotline / Zalo: 0912 216 201 (+84 91 221 62 01)\n💬 Zalo nhanh: https://zalo.me/0912216201\n\n#LynnTimesNamHaNoi #OnsenFuji #BatDongSanNamHaNoi #BachMaiCoSo2", "char_count": 687, "posted_today": false, "pack_dir": "", "pack_photo_count": 0}, {"group": {"id": "mua_ban_nha_dat_ha_noi", "name": "Hội Mua Bán Nhà Đất & Chung Cư Hà Nội (Không SĐT)", "url": "https://www.facebook.com/search/groups/?q=mua%20ban%20nha%20dat%20ha%20noi", "allow_phone": false, "preferred_angle": "duong_gia_y_te", "notes": "Tệp gia đình Hà Nội cách 50km — nhấn mạnh mua second-home chăm sóc bố mẹ, y tế 24/7"}, "angle_label": "Mua an dưỡng cho bố mẹ – Y tế 24/7", "post_text": "🏥 Điểm em ấn tượng nhất ở dự án này: lối đi không bậc cấp thân thiện xe lăn & người cao tuổi, sàn chống trơn, có nút gọi hỗ trợ y tế khẩn cấp 24/7 ngay trong nhà, lại cách BV Bạch Mai CS2 chỉ 2km!\n\n🏢 Thông số phân khu Cao tầng Thera Home (2,7 ha – 1040 căn hộ trị liệu + 82 shoptel):\n• Căn hộ Suite: 900 căn | 32,33m² – 38,52m²\n• Căn hộ Grand: 34 căn | 48,48m² – 68,21m²\n• Căn hộ Premier: 36 căn | 69,23m²\n• Căn hộ Premier+: 70 căn | 85,36m² – 86,54m²\n\n📩 Mình có sẵn trọn bộ mặt bằng chi tiết & tài liệu dự án (do quy định nhóm mình không để SĐT trên bài). Anh/chị nào quan tâm cứ để lại bình luận hoặc inbox mình gửi ngay ạ!\n\n#LynnTimesNamHaNoi #BatDongSanNamHaNoi #DauTuBDS", "char_count": 675, "posted_today": false, "pack_dir": "", "pack_photo_count": 0}, {"group": {"id": "dau_tu_shoptel_nha_pho", "name": "Cộng Đồng Đầu Tư Shophouse – Shoptel & BĐS Dòng Tiền", "url": "https://www.facebook.com/search/groups/?q=dau%20tu%20shophouse%20dong%20tien", "allow_phone": true, "preferred_angle": "shoptel_kinh_doanh", "notes": "Nhấn mạnh Shoptel Elite Shop 90m² (3 tầng) & 82 Shoptel khối đế đón khách 2 BV + 4 KCN"}, "angle_label": "Shoptel kinh doanh mặt đường QL 21B & 4 KCN", "post_text": "📈 Shoptel 3 tầng thiết kế tách biệt: tầng trệt kinh doanh ẩm thực / cafe / dịch vụ chăm sóc sức khỏe, tầng trên lối đi riêng vừa ở vừa khai thác lưu trú.\n\n🏢 Thông số phân khu Cao tầng Thera Home (2,7 ha – 1040 căn hộ trị liệu + 82 shoptel):\n• Căn hộ Suite: 900 căn | 32,33m² – 38,52m²\n• Căn hộ Grand: 34 căn | 48,48m² – 68,21m²\n• Căn hộ Premier: 36 căn | 69,23m²\n• Căn hộ Premier+: 70 căn | 85,36m² – 86,54m²\n\n📩 Comment 'Mặt bằng' hoặc kết nối Zalo để em gửi full tài liệu chuẩn CĐT ngay ạ:\n📞 Hotline / Zalo: 0912 216 201 (+84 91 221 62 01)\n💬 https://zalo.me/0912216201\n\n#DauTuBDS #NamHaNoi #KhoangNongOnsen #BatDongSanNinhBinh", "char_count": 627, "posted_today": false, "pack_dir": "", "pack_photo_count": 0}, {"group": {"id": "cho_thue_can_ho_chuyen_gia", "name": "Đầu Tư Căn Hộ Cho Thuê – Dòng Tiền Ổn Định", "url": "https://www.facebook.com/search/groups/?q=dau%20tu%20can%20ho%20cho%20thue", "allow_phone": true, "preferred_angle": "can_ho_vua_tui_tien", "notes": "Nhấn mạnh 900 căn Suite 32–38m² Thera Home, dễ cho y bác sĩ & chuyên gia 4 KCN thuê"}, "angle_label": "Căn hộ Suite 32–38m² dễ khai thác cho thuê", "post_text": "🏢 Dòng căn hộ diện tích gọn đẹp (Suite 32,33m² – 38,52m²) tại Thera Home Nam Hà Nội rất hợp cho nhà đầu tư vốn vừa muốn khai thác cho thuê dài hạn!\n\n🏢 Thông số phân khu Cao tầng Thera Home (2,7 ha – 1040 căn hộ trị liệu + 82 shoptel):\n• Căn hộ Suite: 900 căn | 32,33m² – 38,52m²\n• Căn hộ Grand: 34 căn | 48,48m² – 68,21m²\n• Căn hộ Premier: 36 căn | 69,23m²\n• Căn hộ Premier+: 70 căn | 85,36m² – 86,54m²\n\n📩 Anh/chị cần bộ Brochure PDF nét gốc, mặt bằng chi tiết & bảng giá mới nhất cứ comment bên dưới hoặc nhắn trực tiếp:\n📞 Hotline / Zalo: 0912 216 201 (+84 91 221 62 01)\n💬 Zalo nhanh: https://zalo.me/0912216201\n\n#LynnTimesNamHaNoi #OnsenFuji #BatDongSanNamHaNoi #BachMaiCoSo2", "char_count": 677, "posted_today": false, "pack_dir": "", "pack_photo_count": 0}, {"group": {"id": "review_du_an_bds_vn", "name": "Review Dự Án Bất Động Sản Việt Nam (Thảo luận – Không SĐT)", "url": "https://www.facebook.com/search/groups/?q=review%20du%20an%20bat%20dong%20san", "allow_phone": false, "preferred_angle": "tong_quan_cdt", "notes": "Văn phong review khách quan dựa trên thông số thực tế Brochure để dễ qua duyệt Admin"}, "angle_label": "Review khách quan quy mô 5,9ha & CĐT Onsen Fuji", "post_text": "🔍 Tóm tắt 5 điểm đáng chú ý nhất của quần thể 5,9ha Lynn Times Nam Hà Nội trước khi anh/chị đi xem thực tế:\n\n🏢 Thông số phân khu Cao tầng Thera Home (2,7 ha – 1040 căn hộ trị liệu + 82 shoptel):\n• Căn hộ Suite: 900 căn | 32,33m² – 38,52m²\n• Căn hộ Grand: 34 căn | 48,48m² – 68,21m²\n• Căn hộ Premier: 36 căn | 69,23m²\n• Căn hộ Premier+: 70 căn | 85,36m² – 86,54m²\n\n📩 Mình có sẵn trọn bộ mặt bằng chi tiết & tài liệu dự án (do quy định nhóm mình không để SĐT trên bài). Anh/chị nào quan tâm cứ để lại bình luận hoặc inbox mình gửi ngay ạ!\n\n#LynnTimesNamHaNoi #BatDongSanNamHaNoi #DauTuBDS", "char_count": 586, "posted_today": false, "pack_dir": "", "pack_photo_count": 0}]};
+let SEED = 0;
+let cooldownEnd = 0;
+
+function showToast(msg, isErr=false) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.style.background = isErr ? '#dc2626' : '#16a34a';
+  el.style.display = 'block';
+  setTimeout(() => el.style.display = 'none', 2800);
+}
+
+function startCooldown(seconds=120) {
+  cooldownEnd = Date.now() + seconds * 1000;
+}
+
+setInterval(() => {
+  const el = document.getElementById('cooldownTimer');
+  if (!cooldownEnd) { el.textContent = ''; return; }
+  const left = Math.max(0, Math.ceil((cooldownEnd - Date.now()) / 1000));
+  if (left > 0) {
+    const m = Math.floor(left / 60), s = left % 60;
+    el.textContent = `⏳ Nên nghỉ ${m}:${String(s).padStart(2,'0')} trước khi đăng nhóm tiếp theo`;
+  } else {
+    el.textContent = '✅ Đã đủ giãn cách, sẵn sàng đăng nhóm tiếp theo!';
+  }
+}, 1000);
+
+function renderAll() {
+  const sel = document.getElementById('topicSelect');
+  sel.innerHTML = PLAN.topics.map(t =>
+    `<option value="${t.key}" ${t.key === PLAN.selected_topic.key ? 'selected' : ''}>${t.label} ${t.image_count ? '(' + t.image_count + ' ảnh)' : ''}</option>`
+  ).join('');
+
+  const angleSel = document.getElementById('gAngle');
+  angleSel.innerHTML = Object.entries(PLAN.angles).map(([k, v]) => `<option value="${k}">${v}</option>`).join('');
+
+  document.getElementById('progressBadge').textContent = `Hôm nay: ${PLAN.posted_today_count} / ${PLAN.cards.length} nhóm`;
+
+  const grid = document.getElementById('cardsGrid');
+  grid.innerHTML = PLAN.cards.map((c, i) => `
+    <div class="card ${c.posted_today ? 'done' : ''}">
+      <div class="card-head">
+        <div>
+          <div class="card-title">${i + 1}. ${c.group.name}</div>
+          <div class="meta">
+            <span class="badge">${c.angle_label}</span>
+            <span class="badge ${c.group.allow_phone ? 'green' : 'amber'}">${c.group.allow_phone ? '📞 Có Hotline/Zalo' : '🚫 Ẩn SĐT (nhóm duyệt kỹ)'}</span>
+            ${c.pack_photo_count ? `<span class="badge green">🖼️ ${c.pack_photo_count} ảnh sẵn sàng</span>` : ''}
+            ${c.posted_today ? '<span class="badge green">✅ Đã đăng hôm nay</span>' : ''}
+          </div>
+        </div>
+        <div style="display:flex;gap:6px">
+          <button class="btn-outline" style="padding:5px 9px" onclick="openEditModal('${c.group.id}')">✏️</button>
+          <button class="btn-danger" style="padding:5px 9px" onclick="deleteGroup('${c.group.id}')">🗑️</button>
+        </div>
+      </div>
+      <textarea class="post-box" id="txt_${i}">${c.post_text}</textarea>
+      <div class="actions">
+        <button class="btn-primary" onclick="copyText(${i}, this)">📋 Copy nội dung</button>
+        <a href="${c.group.url}" target="_blank" rel="noopener" style="text-decoration:none">
+          <button class="btn-outline" type="button">🔗 Mở Nhóm Facebook</button>
+        </a>
+        ${c.pack_dir ? `<button class="btn-amber" onclick="openFolder('${c.group.id}')">📁 Mở thư mục ảnh</button>` : ''}
+        <button class="btn-green" onclick="markPosted('${c.group.id}')">✅ Đánh dấu Đã đăng</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+async function copyText(idx, btn) {
+  const val = document.getElementById('txt_' + idx).value;
+  await navigator.clipboard.writeText(val);
+  const old = btn.textContent;
+  btn.textContent = '✅ Đã copy!';
+  showToast('Đã copy bài viết! Dán (Ctrl+V) vào nhóm Facebook.');
+  setTimeout(() => btn.textContent = old, 1800);
+}
+
+async function refreshPlan(topicKey) {
+  if (!LIVE_SERVER) { showToast('Chạy file mo_bang_dang_nhom.bat để đổi chủ đề & tải ảnh trực tiếp!', true); return; }
+  const r = await fetch(`/api/plan?topic=${encodeURIComponent(topicKey)}&seed=${SEED}`);
+  PLAN = await r.json();
+  renderAll();
+}
+
+document.getElementById('topicSelect').addEventListener('change', e => refreshPlan(e.target.value));
+document.getElementById('btnShuffle').addEventListener('click', () => { SEED += 1; refreshPlan(PLAN.selected_topic.key); showToast('Đã đổi biến thể câu chữ mới cho tất cả các nhóm!'); });
+
+document.getElementById('btnPackImages').addEventListener('click', async () => {
+  if (!LIVE_SERVER) { showToast('Hãy mở qua mo_bang_dang_nhom.bat để tự động tải ảnh từ Drive!', true); return; }
+  showToast('Đang tải & nén bộ ảnh từ Google Drive cho từng nhóm...');
+  const r = await fetch('/api/pack-images', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({ topic: PLAN.selected_topic.key, photos_per_group: 4 })
+  });
+  const d = await r.json();
+  if (!r.ok) { showToast(d.error || 'Lỗi tải ảnh', true); return; }
+  showToast(`Đã chuẩn bị xong bộ ảnh riêng cho ${Object.keys(d.folders || {}).length} nhóm!`);
+  await refreshPlan(PLAN.selected_topic.key);
+});
+
+async function openFolder(groupId) {
+  if (!LIVE_SERVER) return;
+  await fetch('/api/open-folder', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({ topic: PLAN.selected_topic.key, group_id: groupId })
+  });
+}
+
+async function markPosted(groupId) {
+  if (!LIVE_SERVER) { showToast('Chạy mo_bang_dang_nhom.bat để lưu lịch sử đã đăng!', true); return; }
+  const r = await fetch('/api/mark-posted', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({ group_id: groupId, topic: PLAN.selected_topic.key })
+  });
+  if (r.ok) {
+    startCooldown(150);
+    showToast('Đã lưu trạng thái Đã đăng! Nghỉ ~2 phút trước khi đăng nhóm tiếp theo nhé.');
+    await refreshPlan(PLAN.selected_topic.key);
+  }
+}
+
+function openEditModal(groupId=null) {
+  const m = document.getElementById('groupModal');
+  if (groupId) {
+    const card = PLAN.cards.find(c => c.group.id === groupId);
+    const g = card.group;
+    document.getElementById('modalTitle').textContent = 'Chỉnh sửa Nhóm BĐS';
+    document.getElementById('editGroupId').value = g.id;
+    document.getElementById('gName').value = g.name;
+    document.getElementById('gUrl').value = g.url;
+    document.getElementById('gAngle').value = g.preferred_angle;
+    document.getElementById('gAllowPhone').checked = !!g.allow_phone;
+    document.getElementById('gNotes').value = g.notes || '';
+  } else {
+    document.getElementById('modalTitle').textContent = 'Thêm Nhóm Bất Động Sản Mới';
+    document.getElementById('editGroupId').value = '';
+    document.getElementById('gName').value = '';
+    document.getElementById('gUrl').value = '';
+    document.getElementById('gAllowPhone').checked = true;
+    document.getElementById('gNotes').value = '';
+  }
+  m.classList.add('open');
+}
+
+document.getElementById('btnAddGroup').addEventListener('click', () => openEditModal(null));
+document.getElementById('btnCancelModal').addEventListener('click', () => document.getElementById('groupModal').classList.remove('open'));
+
+document.getElementById('btnSaveGroup').addEventListener('click', async () => {
+  if (!LIVE_SERVER) { showToast('Mở bằng mo_bang_dang_nhom.bat để lưu thay đổi nhóm!', true); return; }
+  const payload = {
+    id: document.getElementById('editGroupId').value || undefined,
+    name: document.getElementById('gName').value.trim(),
+    url: document.getElementById('gUrl').value.trim(),
+    preferred_angle: document.getElementById('gAngle').value,
+    allow_phone: document.getElementById('gAllowPhone').checked,
+    notes: document.getElementById('gNotes').value.trim(),
+  };
+  if (!payload.name || !payload.url) { showToast('Vui lòng nhập Tên nhóm và Link nhóm!', true); return; }
+  const r = await fetch('/api/save-group', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify(payload)
+  });
+  if (r.ok) {
+    document.getElementById('groupModal').classList.remove('open');
+    showToast('Đã lưu thông tin nhóm!');
+    await refreshPlan(PLAN.selected_topic.key);
+  }
+});
+
+async function deleteGroup(groupId) {
+  if (!LIVE_SERVER) return;
+  if (!confirm('Xóa nhóm này khỏi danh sách?')) return;
+  await fetch('/api/delete-group', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({ id: groupId })
+  });
+  showToast('Đã xóa nhóm.');
+  await refreshPlan(PLAN.selected_topic.key);
+}
+
+renderAll();
+</script>
+</body>
+</html>

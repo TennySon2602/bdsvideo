@@ -57,5 +57,16 @@ Pipeline đã hỗ trợ sẵn workflow độc lập `.github/workflows/tiktok_a
 
 Chỉ cần thêm secret `ZERNIO_API_KEY` (từ https://zernio.com — có gói miễn phí) vào GitHub Secrets của repo `TennySon2602/bdsvideo`.
 
-## 5. Tùy chọn làm mới câu chữ bằng AI (không bắt buộc)
+## 5. Đăng bài vào Hội Nhóm BĐS Facebook (An toàn 100% — Group Content Kit)
+
+Vì Meta đã ngừng hỗ trợ `publish_to_groups` từ 2024, pipeline trang bị **Bảng điều khiển 1-Click cho Hội nhóm** (`group_content_kit.py`) giúp sinh nội dung biến thể khác nhau cho từng nhóm BĐS, tự ẩn SĐT ở nhóm cấm SĐT, tự tải & chia bộ ảnh nén riêng từng nhóm và đếm giờ giãn cách chống spam:
+
+- **Cách mở nhanh trên Windows:** Nhấp đúp file **`mo_bang_dang_nhom.bat`** (tự mở trình duyệt tại `http://127.0.0.1:8765`).
+- Hoặc chạy bằng lệnh:
+```powershell
+.\.venv\Scripts\python.exe group_content_kit.py --mode serve
+```
+- File lưu danh sách nhóm BĐS của bạn: `data/facebook_groups.json` (có thể thêm/sửa trực tiếp trên giao diện web).
+
+## 6. Tùy chọn làm mới câu chữ bằng AI (không bắt buộc)
 Thiết lập biến môi trường `GEMINI_API_KEY` hoặc `OPENAI_API_KEY` nếu muốn sinh thêm biến thể mới cho mỗi lần chạy (vẫn neo chặt vào dữ liệu chuẩn trong `data/knowledge_base.json`).
