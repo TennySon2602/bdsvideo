@@ -1,6 +1,6 @@
 {
-  "next_slot_index": 2,
-  "last_post_at": "2026-12-24T11:50:51.526933+00:00",
+  "next_slot_index": 0,
+  "last_post_at": "2026-12-24T19:41:17.014519+00:00",
   "posts_log": [
     {
       "slot": "short_video",
@@ -13,6 +13,12 @@
       "item": "Mặt bằng Phân khu Cao tầng Thera Home",
       "post_id": "6b2d07171e01220552087151",
       "uploaded_at": "2026-12-24T11:50:51.526933+00:00"
+    },
+    {
+      "slot": "normal_video",
+      "item": "Bản Tin Truyền Hình VTV: Tiềm Năng Bất Động Sản Trị Liệu Khoáng Nóng Lynn Times Onsen Retreat Nam Hà Nội",
+      "post_id": "6b2d7559b16a1400e7281fda",
+      "uploaded_at": "2026-12-24T19:41:17.014519+00:00"
     }
   ],
   "short_video_history": [
@@ -26,7 +32,16 @@
       "post_url": "6b2c900dc30bf4dc319f32b6"
     }
   ],
-  "normal_video_history": [],
+  "normal_video_history": [
+    {
+      "id": "1cZ783iVcv-MG85uYznAE4rtWg5JwqylZ",
+      "name": "ban-tin-vtv.mp4",
+      "title": "Bản Tin Truyền Hình VTV: Tiềm Năng Bất Động Sản Trị Liệu Khoáng Nóng Lynn Times Onsen Retreat Nam Hà Nội",
+      "uploaded_at": "2026-12-24T19:41:17.014491+00:00",
+      "destination": "tiktok_video",
+      "post_id": "6b2d7559b16a1400e7281fda"
+    }
+  ],
   "image_post_history": [
     {
       "topic_key": "mat_bang_cao_tang",
