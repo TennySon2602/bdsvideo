@@ -55,9 +55,17 @@ DEFAULT_HOTLINE_MODE = "no_hotline"
 
 # Strict alternating posting order: Video thường -> Short -> Ảnh
 ROTATION_ORDER = ("normal_video", "short_video", "image_album")
+TIKTOK_ROTATION_ORDER = ("short_video", "image_album", "normal_video")
 
-# Anti-spam safety guardrails for Facebook Page
+# Anti-spam safety guardrails
 MIN_POST_INTERVAL_HOURS = 4.0
+TIKTOK_MIN_POST_INTERVAL_HOURS = 6.0
+
+# State file paths
+CATALOG_PATH = DATA_DIR / "drive_catalog.json"
+KNOWLEDGE_BASE_PATH = DATA_DIR / "knowledge_base.json"
+HISTORY_PATH = STATE_DIR / "upload_history.json"
+TIKTOK_HISTORY_PATH = STATE_DIR / "tiktok_history.json"
 
 # First Comment settings (waits naturally after publishing before dropping 1 rotating comment)
 ENABLE_FIRST_COMMENT = True
@@ -72,7 +80,3 @@ CONTACT_ZALO_URL = "https://zalo.me/0912216201"
 # Max image size (MB) before auto-compression for web/social uploads
 MAX_IMAGE_UPLOAD_MB = 6.0
 MAX_IMAGE_DIMENSION = 2048
-
-CATALOG_PATH = DATA_DIR / "drive_catalog.json"
-KNOWLEDGE_BASE_PATH = DATA_DIR / "knowledge_base.json"
-HISTORY_PATH = STATE_DIR / "upload_history.json"

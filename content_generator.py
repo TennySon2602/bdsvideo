@@ -489,6 +489,62 @@ def generate_first_comment(
 
 
 # ---------------------------------------------------------------------------
+# 2C. TIKTOK-SAFE CAPTION GENERATOR (NO EXTERNAL LINKS -> ZERO SHADOWBAN RISK)
+# ---------------------------------------------------------------------------
+
+def generate_tiktok_caption(
+    slot: str,
+    title: str = "",
+    topic_key: str = "",
+    rotation_seed: int = 0,
+) -> str:
+    """Build a TikTok-safe caption (directs to Bio / TikTok DM instead of raw Zalo/phone links)."""
+    tags_short = "#LynnTimesNamHaNoi #OnsenFuji #BatDongSanNamHaNoi #KhoangNongOnsen #BatDongSanTriLieu #DauTuBDS"
+    ctas = [
+        "📩 Nhắn tin TikTok hoặc xem thông tin trên Bio để nhận trọn bộ Mặt bằng & Bảng giá nhé!",
+        "💬 Bình luận hoặc bấm vào Bio để nhận Brochure PDF & quỹ căn đẹp nhất!",
+        "👉 Quan tâm Premier Villas hay Căn hộ Thera Home? Nhắn tin trực tiếp hoặc xem Bio nhé!",
+    ]
+    cta = ctas[rotation_seed % len(ctas)]
+
+    if slot == "short_video":
+        hooks = [
+            "Làng trị liệu khoáng nóng Onsen chuẩn Nhật ngay cửa ngõ Nam Hà Nội – cách BV Bạch Mai CS2 chỉ 2km!",
+            "Sống khỏe mỗi ngày giữa hệ sinh thái khoáng nóng Sora Onsen Park & chăm sóc Y tế 24/7 tại Lynn Times Nam Hà Nội.",
+            "Cơ hội an cư dưỡng lành & đầu tư đón đầu hạ tầng QL 21B (lộ giới 73m) phía Nam Thủ đô!",
+            "Khám phá chuẩn sống trị liệu Thân – Tâm – Trí tại Lynn Times Onsen Retreat Nam Hà Nội (5,9ha).",
+            "Chỉ 2km tới BV Bạch Mai CS2, 4km tới Việt Đức CS2 – Quần thể BĐS trị liệu hơn 1.200 sản phẩm từ Onsen Fuji.",
+        ]
+        return f"{hooks[rotation_seed % len(hooks)]}\n\n{cta}\n\n{tags_short}"
+
+    if slot == "normal_video":
+        clean_title = title.strip() or "Lynn Times Onsen Retreat Nam Hà Nội – Làng Trị Liệu Giữa Trung Tâm Y Tế Vùng Thủ Đô"
+        return (
+            f"✨ {clean_title}\n\n"
+            f"• Quy mô 5,9ha (>30% mảng xanh chuẩn Nhật), mặt QL 21B lộ giới 73m\n"
+            f"• 2km tới BV Bạch Mai CS2 | 4km tới BV Việt Đức CS2 | 50km tới Hà Nội\n"
+            f"• Premier Villas (130 căn thấp tầng) & Thera Home (1.040 căn hộ trị liệu Y tế 24/7)\n\n"
+            f"{cta}\n\n{tags_short}"
+        )
+
+    # image_album (TikTok Photo Carousel)
+    low = topic_key.lower()
+    if "thap_tang" in low:
+        summary = "Phân khu Thấp tầng Premier Villas (3,2ha – 130 căn): Biệt thự Song lập 120–170m², Liền kề 120m², Shoptel 90m² (3 tầng)."
+    elif "cao_tang" in low or "can_ho_mau" in low:
+        summary = "Phân khu Cao tầng Thera Home: 1.040 căn hộ trị liệu (32–86m²) & 82 shoptel khối đế, tích hợp Sora Onsen Park & Y tế 24/7."
+    elif "vi_tri" in low:
+        summary = "Vị trí mặt QL 21B (lộ giới 73m), xã Liêm Hà, Ninh Bình – 2km BV Bạch Mai CS2, 4km Việt Đức CS2, kết nối 4 KCN lớn."
+    elif "tien_ich" in low:
+        summary = "Hệ sinh thái 3 trụ cột Y học – Tinh thần – Tự nhiên: Khoáng nóng 4 mùa, 5 phòng Sauna, Detox Lab & Health Care 24/7."
+    else:
+        summary = "Tổng quan Lynn Times Onsen Retreat Nam Hà Nội (5,9ha) – Làng trị liệu khoáng nóng giữa trung tâm y tế vùng Thủ đô."
+
+    header = title.strip() or "Lynn Times Onsen Retreat Nam Hà Nội"
+    return f"📸 {header}\n\n{summary}\n\n{cta}\n\n{tags_short}"
+
+
+# ---------------------------------------------------------------------------
 # 3. OPTIONAL LLM ENHANCEMENT (GEMINI / OPENAI) FOR FRESH VARIATIONS
 # ---------------------------------------------------------------------------
 

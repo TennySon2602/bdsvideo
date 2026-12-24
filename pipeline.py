@@ -38,11 +38,15 @@ from config import (
     OUTPUT_DIR,
     ROTATION_ORDER,
     SHORT_DEDUP_WINDOW,
+    TIKTOK_HISTORY_PATH,
+    TIKTOK_MIN_POST_INTERVAL_HOURS,
+    TIKTOK_ROTATION_ORDER,
 )
 from content_generator import (
     generate_first_comment,
     generate_image_posts,
     generate_normal_video_content,
+    generate_tiktok_caption,
     load_knowledge_base,
 )
 from dedup_scheduler import (
@@ -60,6 +64,11 @@ from facebook_uploader import (
     upload_facebook_photo_album,
     upload_facebook_reel,
     upload_facebook_video,
+)
+from tiktok_uploader import (
+    check_tiktok_connection,
+    upload_tiktok_photo_carousel,
+    upload_tiktok_video,
 )
 
 
@@ -118,7 +127,11 @@ def optimize_image_if_needed(img_path: Path) -> Path:
     return out_path
 
 
-def _check_anti_spam_cooldown(history: dict[str, Any], force: bool = False) -> tuple[bool, str]:
+def _check_anti_spam_cooldown(
+    history: dict[str, Any],
+    force: bool = False,
+    min_hours: float = MIN_POST_INTERVAL_HOURS,
+) -> tuple[bool, str]:
     if force:
         return True, "Bypass cooldown (--force)."
     last_ts = history.get("last_post_at")
@@ -129,10 +142,10 @@ def _check_anti_spam_cooldown(history: dict[str, Any], force: bool = False) -> t
     except ValueError:
         return True, "No valid previous timestamp."
     elapsed_hours = (datetime.now(timezone.utc) - last_dt).total_seconds() / 3600.0
-    if elapsed_hours < MIN_POST_INTERVAL_HOURS:
+    if elapsed_hours < min_hours:
         return (
             False,
-            f"Anti-spam guard: bai gan nhat moi dang {elapsed_hours:.2f}h truoc (< {MIN_POST_INTERVAL_HOURS}h). Bo qua luot nay.",
+            f"Anti-spam guard: bai gan nhat moi dang {elapsed_hours:.2f}h truoc (< {min_hours}h). Bo qua luot nay.",
         )
     return True, f"OK ({elapsed_hours:.2f}h since last post)."
 
@@ -559,6 +572,229 @@ def run_fb_auto(
     raise ValueError(f"Unknown slot: {slot}")
 
 
+# ---------------------------------------------------------------------------
+# TIKTOK AUTO-POSTING RUNNERS (INDEPENDENT STATE IN state/tiktok_history.json)
+# ---------------------------------------------------------------------------
+
+def _finalize_tiktok_state(
+    history: dict[str, Any],
+    slot: str,
+    title_or_name: str,
+    post_id: str,
+    advance_rotation: bool = False,
+) -> None:
+    now_iso = datetime.now(timezone.utc).isoformat()
+    history["last_post_at"] = now_iso
+    history.setdefault("posts_log", []).append(
+        {
+            "slot": slot,
+            "item": title_or_name,
+            "post_id": post_id,
+            "uploaded_at": now_iso,
+        }
+    )
+    if advance_rotation:
+        cur = int(history.get("next_slot_index", 0))
+        history["next_slot_index"] = (cur + 1) % len(TIKTOK_ROTATION_ORDER)
+    save_history(history, path=TIKTOK_HISTORY_PATH)
+
+
+def run_tt_short(
+    catalog: dict[str, Any],
+    hotline_mode: str,
+    candidate_id: str | None = None,
+    privacy_level: str = "PUBLIC_TO_EVERYONE",
+    cleanup: bool = True,
+    advance_rotation: bool = False,
+) -> dict[str, Any]:
+    history = load_history(path=TIKTOK_HISTORY_PATH)
+    decision = select_next_short_video(
+        catalog["short_videos"],
+        history,
+        candidate_id=candidate_id,
+        hotline_mode=hotline_mode,
+        window=SHORT_DEDUP_WINDOW,
+    )
+    vid = decision["selected"]
+    ext = Path(vid["name"]).suffix or ".mp4"
+    local_file = DOWNLOAD_DIR / "tiktok_shorts" / f"{vid['id']}{ext}"
+    seed = len(history.get("posts_log", []))
+    caption = generate_tiktok_caption(slot="short_video", rotation_seed=seed)
+
+    print(f"[TikTok Short] Selected: {vid['name']} ({decision['reason']})", flush=True)
+    print(f"[TikTok Short] Downloading from Drive -> {local_file} ...", flush=True)
+    download_drive_file(vid["id"], local_file)
+
+    try:
+        res = upload_tiktok_video(local_file, caption=caption, privacy_level=privacy_level)
+    finally:
+        if cleanup and local_file.exists():
+            local_file.unlink()
+
+    record_short_upload(vid, history, destination="tiktok_video", post_url=res.get("post_id", ""))
+    _finalize_tiktok_state(history, "short_video", vid["name"], res.get("post_id", ""), advance_rotation=advance_rotation)
+    result = {"platform": "tiktok", "slot": "short_video", "decision": decision, "publish_result": res}
+    print(json.dumps(result, ensure_ascii=False, indent=2), flush=True)
+    return result
+
+
+def run_tt_normal(
+    catalog: dict[str, Any],
+    index: int | None = None,
+    privacy_level: str = "PUBLIC_TO_EVERYONE",
+    cleanup: bool = True,
+    advance_rotation: bool = False,
+) -> dict[str, Any]:
+    kb = load_knowledge_base()
+    history = load_history(path=TIKTOK_HISTORY_PATH)
+    normals = catalog["normal_videos"]
+    vid = normals[index] if index is not None else _pick_least_recently_posted(normals, history.get("normal_video_history", []), key="id")
+
+    content = generate_normal_video_content(vid, kb)
+    seed = len(history.get("posts_log", []))
+    caption = generate_tiktok_caption(slot="normal_video", title=content["title"], rotation_seed=seed)
+
+    ext = Path(vid["name"]).suffix or ".mp4"
+    local_file = DOWNLOAD_DIR / "tiktok_normal" / f"{vid['id']}{ext}"
+    print(f"[TikTok Normal Video] Selected: {vid['name']}", flush=True)
+    print(f"[TikTok Normal Video] Downloading from Drive -> {local_file} ...", flush=True)
+    download_drive_file(vid["id"], local_file)
+
+    try:
+        res = upload_tiktok_video(local_file, caption=caption, privacy_level=privacy_level)
+    finally:
+        if cleanup and local_file.exists():
+            local_file.unlink()
+
+    history.setdefault("normal_video_history", []).append(
+        {
+            "id": vid["id"],
+            "name": vid["name"],
+            "title": content["title"],
+            "uploaded_at": datetime.now(timezone.utc).isoformat(),
+            "destination": "tiktok_video",
+            "post_id": res.get("post_id", ""),
+        }
+    )
+    _finalize_tiktok_state(history, "normal_video", content["title"], res.get("post_id", ""), advance_rotation=advance_rotation)
+    result = {"platform": "tiktok", "slot": "normal_video", "title": content["title"], "publish_result": res}
+    print(json.dumps(result, ensure_ascii=False, indent=2), flush=True)
+    return result
+
+
+def run_tt_images(
+    catalog: dict[str, Any],
+    topic: str | None = None,
+    max_photos: int = 6,
+    privacy_level: str = "PUBLIC_TO_EVERYONE",
+    cleanup: bool = True,
+    advance_rotation: bool = False,
+) -> dict[str, Any]:
+    kb = load_knowledge_base()
+    history = load_history(path=TIKTOK_HISTORY_PATH)
+    posts = generate_image_posts(catalog["images_mat_bang"], catalog["images_phoi_canh"], kb)
+
+    if topic:
+        match = next((p for p in posts if p["topic_key"] == topic), None)
+        if not match:
+            raise SystemExit(f"Topic '{topic}' not found. Available: {[p['topic_key'] for p in posts]}")
+    else:
+        match = _pick_least_recently_posted(posts, history.get("image_post_history", []), key="topic_key")
+
+    prev_times = sum(1 for r in history.get("image_post_history", []) if r.get("topic_key") == match["topic_key"])
+    title = match["san_bds_titles"][prev_times % len(match["san_bds_titles"])]
+    caption = generate_tiktok_caption(
+        slot="image_album",
+        title=title,
+        topic_key=match["topic_key"],
+        rotation_seed=len(history.get("posts_log", [])),
+    )
+
+    all_imgs = match["sample_images"]
+    if len(all_imgs) > max_photos:
+        offset = (prev_times * max_photos) % len(all_imgs)
+        selected_imgs = (all_imgs[offset:] + all_imgs[:offset])[:max_photos]
+    else:
+        selected_imgs = all_imgs[:max_photos]
+
+    downloaded: list[Path] = []
+    print(f"[TikTok Photo Carousel] Topic: {match['topic_label']} ({len(selected_imgs)} photos)", flush=True)
+    for img in selected_imgs:
+        ext = Path(img["name"]).suffix or ".jpg"
+        raw_path = DOWNLOAD_DIR / "tiktok_images" / match["topic_key"] / f"{img['id']}{ext}"
+        print(f"  Downloading {img['name']} ...", flush=True)
+        download_drive_file(img["id"], raw_path)
+        downloaded.append(raw_path)
+
+    try:
+        res = upload_tiktok_photo_carousel(downloaded, caption=caption, privacy_level=privacy_level)
+    finally:
+        if cleanup:
+            for p in downloaded:
+                if p.exists():
+                    p.unlink()
+
+    history.setdefault("image_post_history", []).append(
+        {
+            "topic_key": match["topic_key"],
+            "topic_label": match["topic_label"],
+            "photo_count": len(downloaded),
+            "uploaded_at": datetime.now(timezone.utc).isoformat(),
+            "destination": "tiktok_photo_carousel",
+            "post_id": res.get("post_id", ""),
+        }
+    )
+    _finalize_tiktok_state(history, "image_album", match["topic_label"], res.get("post_id", ""), advance_rotation=advance_rotation)
+    result = {"platform": "tiktok", "slot": "image_album", "topic": match["topic_label"], "publish_result": res}
+    print(json.dumps(result, ensure_ascii=False, indent=2), flush=True)
+    return result
+
+
+def run_tt_auto(
+    catalog: dict[str, Any],
+    hotline_mode: str,
+    slot_override: str = "auto",
+    max_photos: int = 6,
+    privacy_level: str = "PUBLIC_TO_EVERYONE",
+    jitter_max_seconds: int = 0,
+    force: bool = False,
+    cleanup: bool = True,
+) -> dict[str, Any]:
+    """Execute TikTok alternating rotation: Short -> Photo Carousel -> Normal Video."""
+    history = load_history(path=TIKTOK_HISTORY_PATH)
+    ok, guard_msg = _check_anti_spam_cooldown(history, force=force, min_hours=TIKTOK_MIN_POST_INTERVAL_HOURS)
+    if not ok:
+        print(f"[TikTok Anti-Spam] {guard_msg}", flush=True)
+        return {"skipped": True, "reason": guard_msg}
+
+    if jitter_max_seconds > 0:
+        delay = random.randint(20, jitter_max_seconds)
+        print(f"[TikTok Anti-Spam] Applying natural posting jitter: waiting {delay}s...", flush=True)
+        time.sleep(delay)
+
+    if slot_override == "auto":
+        slot_idx = int(history.get("next_slot_index", 0)) % len(TIKTOK_ROTATION_ORDER)
+        slot = TIKTOK_ROTATION_ORDER[slot_idx]
+        advance = True
+    else:
+        slot = slot_override
+        advance = False
+
+    print(f"[TikTok Auto Rotation] Executing slot: {slot} (next_slot_index={history.get('next_slot_index', 0)})", flush=True)
+
+    if slot == "short_video":
+        return run_tt_short(
+            catalog, hotline_mode=hotline_mode, privacy_level=privacy_level, cleanup=cleanup, advance_rotation=advance
+        )
+    if slot == "image_album":
+        return run_tt_images(
+            catalog, max_photos=max_photos, privacy_level=privacy_level, cleanup=cleanup, advance_rotation=advance
+        )
+    if slot == "normal_video":
+        return run_tt_normal(catalog, privacy_level=privacy_level, cleanup=cleanup, advance_rotation=advance)
+    raise ValueError(f"Unknown TikTok slot: {slot}")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Lynn Times Nam Ha Noi Real Estate Auto-Posting Pipeline")
     parser.add_argument(
@@ -573,6 +809,11 @@ def main() -> None:
             "fb-normal",
             "fb-images",
             "fb-comment",
+            "tt-check",
+            "tt-auto",
+            "tt-short",
+            "tt-normal",
+            "tt-images",
         ],
         default="dry-run",
     )
@@ -583,8 +824,9 @@ def main() -> None:
     parser.add_argument("--caption", default="", help="Optional caption for short video reel (blank = upload straight)")
     parser.add_argument("--index", type=int, default=None, help="Index of normal video (default: least recently posted)")
     parser.add_argument("--topic", default=None, help="Image topic key (default: least recently posted)")
-    parser.add_argument("--max-photos", type=int, default=5, help="Max photos per Facebook album post")
+    parser.add_argument("--max-photos", type=int, default=5, help="Max photos per album/carousel post")
     parser.add_argument("--jitter-max-seconds", type=int, default=0, help="Random anti-spam delay before posting")
+    parser.add_argument("--tt-privacy", default="PUBLIC_TO_EVERYONE", help="TikTok privacy level")
     parser.add_argument("--object-id", default=None, help="Facebook Video/Post ID for --mode fb-comment")
     parser.add_argument("--no-first-comment", action="store_true", help="Skip auto first comment after posting")
     parser.add_argument("--force", action="store_true", help="Bypass anti-spam minimum interval guard (manual trigger)")
@@ -594,6 +836,10 @@ def main() -> None:
 
     if args.mode == "fb-check":
         run_fb_check()
+        return
+
+    if args.mode == "tt-check":
+        print(json.dumps(check_tiktok_connection(), ensure_ascii=False, indent=2))
         return
 
     if args.mode == "fb-comment":
@@ -675,6 +921,43 @@ def main() -> None:
             max_photos=args.max_photos,
             cleanup=not args.keep_downloads,
             enable_comment=enable_comment,
+        )
+        return
+
+    if args.mode == "tt-auto":
+        run_tt_auto(
+            catalog,
+            hotline_mode=args.hotline,
+            slot_override=args.slot,
+            max_photos=args.max_photos,
+            privacy_level=args.tt_privacy,
+            jitter_max_seconds=args.jitter_max_seconds,
+            force=args.force,
+            cleanup=not args.keep_downloads,
+        )
+        return
+
+    if args.mode == "tt-short":
+        run_tt_short(
+            catalog,
+            hotline_mode=args.hotline,
+            candidate_id=args.candidate_id,
+            privacy_level=args.tt_privacy,
+            cleanup=not args.keep_downloads,
+        )
+        return
+
+    if args.mode == "tt-normal":
+        run_tt_normal(catalog, index=args.index, privacy_level=args.tt_privacy, cleanup=not args.keep_downloads)
+        return
+
+    if args.mode == "tt-images":
+        run_tt_images(
+            catalog,
+            topic=args.topic,
+            max_photos=args.max_photos,
+            privacy_level=args.tt_privacy,
+            cleanup=not args.keep_downloads,
         )
         return
 
