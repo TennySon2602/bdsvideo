@@ -1,8 +1,25 @@
 {
-  "next_slot_index": 0,
-  "last_post_at": "",
-  "posts_log": [],
-  "short_video_history": [],
+  "next_slot_index": 1,
+  "last_post_at": "2026-12-24T03:23:05.561204+00:00",
+  "posts_log": [
+    {
+      "slot": "short_video",
+      "item": "Copy of BRAND 7 ( KHÔNG HOTLINE ).mov",
+      "post_id": "6b2c900dc30bf4dc319f32b6",
+      "uploaded_at": "2026-12-24T03:23:05.561204+00:00"
+    }
+  ],
+  "short_video_history": [
+    {
+      "id": "1T312l5rkcNUk66qgVsMIDofvD3uKUtHY",
+      "name": "Copy of BRAND 7 ( KHÔNG HOTLINE ).mov",
+      "script_key": "brand 7",
+      "hotline_variant": "no_hotline",
+      "uploaded_at": "2026-12-24T03:23:05.561108+00:00",
+      "destination": "tiktok_video",
+      "post_url": "6b2c900dc30bf4dc319f32b6"
+    }
+  ],
   "normal_video_history": [],
   "image_post_history": []
 }
