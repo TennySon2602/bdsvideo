@@ -1,6 +1,6 @@
 {
-  "next_slot_index": 1,
-  "last_post_at": "2026-12-25T11:44:46.563471+00:00",
+  "next_slot_index": 2,
+  "last_post_at": "2026-12-25T19:29:54.212902+00:00",
   "posts_log": [
     {
       "slot": "short_video",
@@ -25,6 +25,12 @@
       "item": "Copy of BRAND 8 ( KHÔNG HOTLINE ).mov",
       "post_id": "6b2e5727b45f27e2cb49fc52",
       "uploaded_at": "2026-12-25T11:44:46.563471+00:00"
+    },
+    {
+      "slot": "image_album",
+      "item": "Mặt bằng Phân khu Thấp tầng Premier Villas",
+      "post_id": "6b2ec42eb4a29b9970571c4c",
+      "uploaded_at": "2026-12-25T19:29:54.212902+00:00"
     }
   ],
   "short_video_history": [
@@ -65,6 +71,14 @@
       "uploaded_at": "2026-12-24T11:50:51.526915+00:00",
       "destination": "tiktok_photo_carousel",
       "post_id": "6b2d07171e01220552087151"
+    },
+    {
+      "topic_key": "mat_bang_thap_tang",
+      "topic_label": "Mặt bằng Phân khu Thấp tầng Premier Villas",
+      "photo_count": 3,
+      "uploaded_at": "2026-12-25T19:29:54.212883+00:00",
+      "destination": "tiktok_photo_carousel",
+      "post_id": "6b2ec42eb4a29b9970571c4c"
     }
   ]
 }
