@@ -1,6 +1,6 @@
 {
-  "next_slot_index": 0,
-  "last_post_at": "2026-12-24T19:41:17.014519+00:00",
+  "next_slot_index": 1,
+  "last_post_at": "2026-12-25T11:44:46.563471+00:00",
   "posts_log": [
     {
       "slot": "short_video",
@@ -19,6 +19,12 @@
       "item": "Bản Tin Truyền Hình VTV: Tiềm Năng Bất Động Sản Trị Liệu Khoáng Nóng Lynn Times Onsen Retreat Nam Hà Nội",
       "post_id": "6b2d7559b16a1400e7281fda",
       "uploaded_at": "2026-12-24T19:41:17.014519+00:00"
+    },
+    {
+      "slot": "short_video",
+      "item": "Copy of BRAND 8 ( KHÔNG HOTLINE ).mov",
+      "post_id": "6b2e5727b45f27e2cb49fc52",
+      "uploaded_at": "2026-12-25T11:44:46.563471+00:00"
     }
   ],
   "short_video_history": [
@@ -30,6 +36,15 @@
       "uploaded_at": "2026-12-24T03:23:05.561108+00:00",
       "destination": "tiktok_video",
       "post_url": "6b2c900dc30bf4dc319f32b6"
+    },
+    {
+      "id": "1h9HrwCBqDhx-PCejIIbd5JkBHXwhpAiu",
+      "name": "Copy of BRAND 8 ( KHÔNG HOTLINE ).mov",
+      "script_key": "brand 8",
+      "hotline_variant": "no_hotline",
+      "uploaded_at": "2026-12-25T11:44:46.563445+00:00",
+      "destination": "tiktok_video",
+      "post_url": "6b2e5727b45f27e2cb49fc52"
     }
   ],
   "normal_video_history": [
