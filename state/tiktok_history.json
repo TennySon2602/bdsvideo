@@ -1,6 +1,6 @@
 {
-  "next_slot_index": 0,
-  "last_post_at": "2026-12-28T13:34:04.809539+00:00",
+  "next_slot_index": 1,
+  "last_post_at": "2026-12-28T23:32:35.661368+00:00",
   "posts_log": [
     {
       "slot": "short_video",
@@ -37,6 +37,12 @@
       "item": "Bản Tin VTV3: Lynn Times Onsen Retreat Nam Hà Nội – Làng Trị Liệu Khoáng Nóng Cạnh BV Bạch Mai & Việt Đức CS2",
       "post_id": "6b326542c12fda7737c0ce77",
       "uploaded_at": "2026-12-28T13:34:04.809539+00:00"
+    },
+    {
+      "slot": "short_video",
+      "item": "Copy of brand 9 không hotline.mp4",
+      "post_id": "6b32f18c33def3afe9594870",
+      "uploaded_at": "2026-12-28T23:32:35.661368+00:00"
     }
   ],
   "short_video_history": [
@@ -57,6 +63,15 @@
       "uploaded_at": "2026-12-25T11:44:46.563445+00:00",
       "destination": "tiktok_video",
       "post_url": "6b2e5727b45f27e2cb49fc52"
+    },
+    {
+      "id": "1vWzk8I9U1N9V03MMBds0NKiegpX9mrSL",
+      "name": "Copy of brand 9 không hotline.mp4",
+      "script_key": "brand 9",
+      "hotline_variant": "no_hotline",
+      "uploaded_at": "2026-12-28T23:32:35.661353+00:00",
+      "destination": "tiktok_video",
+      "post_url": "6b32f18c33def3afe9594870"
     }
   ],
   "normal_video_history": [
