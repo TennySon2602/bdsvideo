@@ -1,6 +1,6 @@
 {
-  "next_slot_index": 2,
-  "last_post_at": "2026-12-25T19:29:54.212902+00:00",
+  "next_slot_index": 0,
+  "last_post_at": "2026-12-28T13:34:04.809539+00:00",
   "posts_log": [
     {
       "slot": "short_video",
@@ -31,6 +31,12 @@
       "item": "Mặt bằng Phân khu Thấp tầng Premier Villas",
       "post_id": "6b2ec42eb4a29b9970571c4c",
       "uploaded_at": "2026-12-25T19:29:54.212902+00:00"
+    },
+    {
+      "slot": "normal_video",
+      "item": "Bản Tin VTV3: Lynn Times Onsen Retreat Nam Hà Nội – Làng Trị Liệu Khoáng Nóng Cạnh BV Bạch Mai & Việt Đức CS2",
+      "post_id": "6b326542c12fda7737c0ce77",
+      "uploaded_at": "2026-12-28T13:34:04.809539+00:00"
     }
   ],
   "short_video_history": [
@@ -61,6 +67,14 @@
       "uploaded_at": "2026-12-24T19:41:17.014491+00:00",
       "destination": "tiktok_video",
       "post_id": "6b2d7559b16a1400e7281fda"
+    },
+    {
+      "id": "14xPUqsYWH0cGQYKsVdCxeo8B3b7tdBir",
+      "name": "BẢN TIN VTV3 DỰ ÁN LYNN TIMES NAM HÀ NỘI logo.mp4",
+      "title": "Bản Tin VTV3: Lynn Times Onsen Retreat Nam Hà Nội – Làng Trị Liệu Khoáng Nóng Cạnh BV Bạch Mai & Việt Đức CS2",
+      "uploaded_at": "2026-12-28T13:34:04.809509+00:00",
+      "destination": "tiktok_video",
+      "post_id": "6b326542c12fda7737c0ce77"
     }
   ],
   "image_post_history": [
