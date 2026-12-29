@@ -1,6 +1,6 @@
 {
-  "next_slot_index": 1,
-  "last_post_at": "2026-12-28T23:32:35.661368+00:00",
+  "next_slot_index": 2,
+  "last_post_at": "2026-12-29T12:56:11.498796+00:00",
   "posts_log": [
     {
       "slot": "short_video",
@@ -43,6 +43,12 @@
       "item": "Copy of brand 9 không hotline.mp4",
       "post_id": "6b32f18c33def3afe9594870",
       "uploaded_at": "2026-12-28T23:32:35.661368+00:00"
+    },
+    {
+      "slot": "image_album",
+      "item": "Mặt bằng Hệ sinh thái Tiện ích Trị liệu",
+      "post_id": "6b33ade611e26095a3e64792",
+      "uploaded_at": "2026-12-29T12:56:11.498796+00:00"
     }
   ],
   "short_video_history": [
@@ -108,6 +114,14 @@
       "uploaded_at": "2026-12-25T19:29:54.212883+00:00",
       "destination": "tiktok_photo_carousel",
       "post_id": "6b2ec42eb4a29b9970571c4c"
+    },
+    {
+      "topic_key": "mat_bang_tien_ich",
+      "topic_label": "Mặt bằng Hệ sinh thái Tiện ích Trị liệu",
+      "photo_count": 2,
+      "uploaded_at": "2026-12-29T12:56:11.498767+00:00",
+      "destination": "tiktok_photo_carousel",
+      "post_id": "6b33ade611e26095a3e64792"
     }
   ]
 }
