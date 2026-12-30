@@ -1,6 +1,6 @@
 {
-  "next_slot_index": 1,
-  "last_post_at": "2026-12-30T12:09:10.073930+00:00",
+  "next_slot_index": 2,
+  "last_post_at": "2026-12-30T20:27:21.351510+00:00",
   "posts_log": [
     {
       "slot": "short_video",
@@ -61,6 +61,12 @@
       "item": "Copy of Lynn Times onsen retreas nam hà nội _sale 11 - không hotline.mp4",
       "post_id": "6b34f45c5698a942289fc789",
       "uploaded_at": "2026-12-30T12:09:10.073930+00:00"
+    },
+    {
+      "slot": "image_album",
+      "item": "Bản đồ Vị trí & Kết nối Hạ tầng Nam Hà Nội",
+      "post_id": "6b3569244d73fe4815b3c8e1",
+      "uploaded_at": "2026-12-30T20:27:21.351510+00:00"
     }
   ],
   "short_video_history": [
@@ -151,6 +157,14 @@
       "uploaded_at": "2026-12-29T12:56:11.498767+00:00",
       "destination": "tiktok_photo_carousel",
       "post_id": "6b33ade611e26095a3e64792"
+    },
+    {
+      "topic_key": "mat_bang_vi_tri",
+      "topic_label": "Bản đồ Vị trí & Kết nối Hạ tầng Nam Hà Nội",
+      "photo_count": 3,
+      "uploaded_at": "2026-12-30T20:27:21.351494+00:00",
+      "destination": "tiktok_photo_carousel",
+      "post_id": "6b3569244d73fe4815b3c8e1"
     }
   ]
 }
