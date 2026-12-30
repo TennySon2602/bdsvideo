@@ -1,6 +1,6 @@
 {
-  "next_slot_index": 0,
-  "last_post_at": "2026-12-29T20:59:42.953973+00:00",
+  "next_slot_index": 1,
+  "last_post_at": "2026-12-30T12:09:10.073930+00:00",
   "posts_log": [
     {
       "slot": "short_video",
@@ -55,6 +55,12 @@
       "item": "Bảo Chứng Năng Lực Vận Hành Tập Đoàn Onsen Fuji – Khẳng Định Giá Trị Bền Vững Lynn Times Onsen Retreat Nam Hà Nội",
       "post_id": "6b341f30ce0b58a4d6946491",
       "uploaded_at": "2026-12-29T20:59:42.953973+00:00"
+    },
+    {
+      "slot": "short_video",
+      "item": "Copy of Lynn Times onsen retreas nam hà nội _sale 11 - không hotline.mp4",
+      "post_id": "6b34f45c5698a942289fc789",
+      "uploaded_at": "2026-12-30T12:09:10.073930+00:00"
     }
   ],
   "short_video_history": [
@@ -84,6 +90,15 @@
       "uploaded_at": "2026-12-28T23:32:35.661353+00:00",
       "destination": "tiktok_video",
       "post_url": "6b32f18c33def3afe9594870"
+    },
+    {
+      "id": "1kAsRh5cAGprdpLOpQ5ypPlvM04O2VLDZ",
+      "name": "Copy of Lynn Times onsen retreas nam hà nội _sale 11 - không hotline.mp4",
+      "script_key": "lynn times onsen retreas nam hà nội _sale 11",
+      "hotline_variant": "no_hotline",
+      "uploaded_at": "2026-12-30T12:09:10.073907+00:00",
+      "destination": "tiktok_video",
+      "post_url": "6b34f45c5698a942289fc789"
     }
   ],
   "normal_video_history": [
