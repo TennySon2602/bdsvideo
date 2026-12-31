@@ -1,6 +1,6 @@
 {
-  "next_slot_index": 2,
-  "last_post_at": "2026-12-30T20:27:21.351510+00:00",
+  "next_slot_index": 0,
+  "last_post_at": "2026-12-31T12:38:04.985298+00:00",
   "posts_log": [
     {
       "slot": "short_video",
@@ -67,6 +67,12 @@
       "item": "Bản đồ Vị trí & Kết nối Hạ tầng Nam Hà Nội",
       "post_id": "6b3569244d73fe4815b3c8e1",
       "uploaded_at": "2026-12-30T20:27:21.351510+00:00"
+    },
+    {
+      "slot": "normal_video",
+      "item": "Trải Nghiệm Tiện Ích Khoáng Nóng Onsen Chuẩn Nhật – Bảo Chứng Chất Lượng Vận Hành Tại Lynn Times Nam Hà Nội",
+      "post_id": "6b364c9e4a8ec8a2edc307e5",
+      "uploaded_at": "2026-12-31T12:38:04.985298+00:00"
     }
   ],
   "short_video_history": [
@@ -131,6 +137,14 @@
       "uploaded_at": "2026-12-29T20:59:42.953945+00:00",
       "destination": "tiktok_video",
       "post_id": "6b341f30ce0b58a4d6946491"
+    },
+    {
+      "id": "1C4bI2QKXBTDBT_FLsJhc9W_BtLaxIWda",
+      "name": "Trải nghiệm tiện ích khoáng nóng.mp4",
+      "title": "Trải Nghiệm Tiện Ích Khoáng Nóng Onsen Chuẩn Nhật – Bảo Chứng Chất Lượng Vận Hành Tại Lynn Times Nam Hà Nội",
+      "uploaded_at": "2026-12-31T12:38:04.985263+00:00",
+      "destination": "tiktok_video",
+      "post_id": "6b364c9e4a8ec8a2edc307e5"
     }
   ],
   "image_post_history": [
