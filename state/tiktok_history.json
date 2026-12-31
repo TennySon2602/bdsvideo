@@ -1,6 +1,6 @@
 {
-  "next_slot_index": 0,
-  "last_post_at": "2026-12-31T12:38:04.985298+00:00",
+  "next_slot_index": 1,
+  "last_post_at": "2026-12-31T20:40:31.789040+00:00",
   "posts_log": [
     {
       "slot": "short_video",
@@ -73,6 +73,12 @@
       "item": "Trải Nghiệm Tiện Ích Khoáng Nóng Onsen Chuẩn Nhật – Bảo Chứng Chất Lượng Vận Hành Tại Lynn Times Nam Hà Nội",
       "post_id": "6b364c9e4a8ec8a2edc307e5",
       "uploaded_at": "2026-12-31T12:38:04.985298+00:00"
+    },
+    {
+      "slot": "short_video",
+      "item": "Copy of Lynn Times onsen retreas nam hà nội _sale 12 không hotline.mp4",
+      "post_id": "6b36bdb74149f793b79ed849",
+      "uploaded_at": "2026-12-31T20:40:31.789040+00:00"
     }
   ],
   "short_video_history": [
@@ -111,6 +117,15 @@
       "uploaded_at": "2026-12-30T12:09:10.073907+00:00",
       "destination": "tiktok_video",
       "post_url": "6b34f45c5698a942289fc789"
+    },
+    {
+      "id": "1gIrLmD7K3l8AbH8dGp_utpnWqEtIC_1T",
+      "name": "Copy of Lynn Times onsen retreas nam hà nội _sale 12 không hotline.mp4",
+      "script_key": "lynn times onsen retreas nam hà nội _sale 12",
+      "hotline_variant": "no_hotline",
+      "uploaded_at": "2026-12-31T20:40:31.789017+00:00",
+      "destination": "tiktok_video",
+      "post_url": "6b36bdb74149f793b79ed849"
     }
   ],
   "normal_video_history": [
