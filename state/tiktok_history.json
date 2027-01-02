@@ -1,6 +1,6 @@
 {
-  "next_slot_index": 0,
-  "last_post_at": "2027-01-01T21:03:03.701731+00:00",
+  "next_slot_index": 1,
+  "last_post_at": "2027-01-02T11:41:53.844487+00:00",
   "posts_log": [
     {
       "slot": "short_video",
@@ -91,6 +91,12 @@
       "item": "TVC Chính Thức 2026: Lynn Times Onsen Retreat Nam Hà Nội – Bất Động Sản Trị Liệu Đột Phá Phía Nam Thủ Đô",
       "post_id": "6b38147e6da2893ebe92be3f",
       "uploaded_at": "2027-01-01T21:03:03.701731+00:00"
+    },
+    {
+      "slot": "short_video",
+      "item": "Copy of Lynn Times onsen retreas nam hà nội _sale 13 ( không hotline).mp4",
+      "post_id": "6b38e27599f92d99ea5f4d03",
+      "uploaded_at": "2027-01-02T11:41:53.844487+00:00"
     }
   ],
   "short_video_history": [
@@ -138,6 +144,15 @@
       "uploaded_at": "2026-12-31T20:40:31.789017+00:00",
       "destination": "tiktok_video",
       "post_url": "6b36bdb74149f793b79ed849"
+    },
+    {
+      "id": "17ecwalEjtedE1Ny0RkFbHbCgiIOCbQ_b",
+      "name": "Copy of Lynn Times onsen retreas nam hà nội _sale 13 ( không hotline).mp4",
+      "script_key": "lynn times onsen retreas nam hà nội _sale 13",
+      "hotline_variant": "no_hotline",
+      "uploaded_at": "2027-01-02T11:41:53.844467+00:00",
+      "destination": "tiktok_video",
+      "post_url": "6b38e27599f92d99ea5f4d03"
     }
   ],
   "normal_video_history": [
