@@ -1,6 +1,6 @@
 {
-  "next_slot_index": 1,
-  "last_post_at": "2027-01-02T11:41:53.844487+00:00",
+  "next_slot_index": 2,
+  "last_post_at": "2027-01-02T19:03:54.473304+00:00",
   "posts_log": [
     {
       "slot": "short_video",
@@ -97,6 +97,12 @@
       "item": "Copy of Lynn Times onsen retreas nam hà nội _sale 13 ( không hotline).mp4",
       "post_id": "6b38e27599f92d99ea5f4d03",
       "uploaded_at": "2027-01-02T11:41:53.844487+00:00"
+    },
+    {
+      "slot": "image_album",
+      "item": "Phối cảnh Phân khu Cao tầng Thera Home",
+      "post_id": "6b394a15feb14999b3d24b08",
+      "uploaded_at": "2027-01-02T19:03:54.473304+00:00"
     }
   ],
   "short_video_history": [
@@ -237,6 +243,14 @@
       "uploaded_at": "2027-01-01T13:02:54.124161+00:00",
       "destination": "tiktok_photo_carousel",
       "post_id": "6b37a3f824ed9f15cf4499f7"
+    },
+    {
+      "topic_key": "phoi_canh_cao_tang",
+      "topic_label": "Phối cảnh Phân khu Cao tầng Thera Home",
+      "photo_count": 6,
+      "uploaded_at": "2027-01-02T19:03:54.473278+00:00",
+      "destination": "tiktok_photo_carousel",
+      "post_id": "6b394a15feb14999b3d24b08"
     }
   ]
 }
